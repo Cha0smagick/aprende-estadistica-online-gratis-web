@@ -58,13 +58,13 @@
           item.appendChild(choices);
         } else if(q.type==="numeric"){
           inputWrap=el("div",{class:"numeric-input"});
-          const inp=el("input",{type:"text",placeholder:window.t("numericPlaceholder")});
+          const inp=el("input",{type:"text",placeholder:window.t("numericPlaceholder"),"aria-labelledby":promptId});
           inp.dataset.qid=q.id;
           inputWrap.appendChild(inp);
           item.appendChild(inputWrap);
         } else if(q.type==="short"){
           inputWrap=el("div",{class:"numeric-input"});
-          const inp=el("input",{type:"text",placeholder:window.t("shortPlaceholder")||"Escribe la respuesta"});
+          const inp=el("input",{type:"text",placeholder:window.t("shortPlaceholder")||"Escribe la respuesta","aria-labelledby":promptId});
           inp.dataset.qid=q.id;
           inputWrap.appendChild(inp);
           item.appendChild(inputWrap);
@@ -73,7 +73,7 @@
           q.choices.forEach((ch,idx)=>{
             const row=el("div",{class:"numeric-input"});
             row.appendChild(el("span",{},[window.SITE_LANG==="en"?ch.en:ch.es]));
-            const inp=el("input",{type:"number",min:1,max:q.choices.length,style:"width:60px"});
+            const inp=el("input",{type:"number",min:1,max:q.choices.length,style:"width:60px","aria-labelledby":promptId});
             inp.dataset.idx=idx;
             row.appendChild(inp);
             wrap.appendChild(row);

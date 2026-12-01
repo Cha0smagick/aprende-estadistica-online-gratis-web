@@ -1,0 +1,116 @@
+id	IR	FE	AR	evidencia
+F0-L1	1	0	1	distinguir la estadística descriptiva de la inferencial
+F0-L2	1	0	2	por qué son dos disciplinas inversas
+F0-L3	1	1	1	usar con precisión cuatro palabras que se confunden
+F0-L4	1	0	2	saber qué se puede concluir con cada uno
+F0-L5	1	0	2	desmontar los mitos más frecuentes
+F1-L1	1	0	1	contar el origen histórico de la estadística
+F1-L2	1	0	2	por qué se convirtió en la distribución central
+F1-L3	1	0	2	por qué dos tradiciones distintas acabaron mezcladas
+F1-L4	0	1	2	por qué ha ganado terreno en las últimas décadas
+F1-L5	0	0	2	distinguir predicción de inferencia causal
+A0-L1	2	1	1	distinguir una cantidad de su representación numérica
+A0-L2	1	2	1	distinguir puntos porcentuales de variación relativa
+A0-L3	1	2	0	convertir a notación científica
+A0-L4	1	2	1	decidir cuánta precisión tiene sentido reportar
+A0-L5	1	2	1	saber cuándo usar cada una
+A0-L6	2	1	1	distinguir porcentajes por fila de porcentajes por columna
+A0-L7	1	2	1	comparar grupos de tamaños distintos sin engañarte
+A0-L8	1	1	2	comprobar que un cálculo tiene sentido antes de creerlo
+A1-L1	1	0	2	por qué una muestra pequeña bien elegida puede ser mejor
+A1-L2	1	1	1	clasificar cualquier variable en cualitativa o cuantitativa
+A1-L3	1	1	2	saber qué operaciones y estadísticos permite cada una
+A1-L4	1	0	2	evaluar de dónde salen los datos antes de analizarlos
+A1-L5	1	2	1	convertir una hoja de cálculo desordenada en un dataset ordenado
+A1-L6	0	1	2	decidir si una muestra representa a la población
+A2-L1	2	2	0	resumir cualquier variable categórica o discreta
+A2-L2	2	1	1	construir y leer un histograma sin engañarte
+A2-L3	2	1	1	sin confundir tendencia con estacionalidad
+A2-L4	2	1	1	identificar el «pocos vitales»
+A2-L5	2	0	2	detectar un gráfico que engaña aunque los datos sean verdaderos
+A2-L6	2	0	1	describir dirección, forma y fuerza
+A3-L1	0	2	2	por qué la media es el punto de equilibrio
+A3-L2	0	2	2	explicar con tus propias palabras qué significa
+A3-L3	2	1	1	identificar la moda de un conjunto de datos
+A3-L4	0	2	1	por qué el peso cambia el resultado
+A3-L5	0	1	2	decidir en un caso concreto qué medida de tendencia central usar
+A3-L6	2	0	2	comparar media, mediana y moda en el mismo
+A4-L1	1	2	0	calcular el rango de un conjunto de datos
+A4-L2	1	2	1	calcular la varianza poblacional
+A4-L3	0	2	1	calcular el coeficiente de variación
+A4-L4	0	2	1	calcular la desviación absoluta mediana
+A4-L5	0	1	2	si usas el divisor
+A5-L1	1	2	0	calcular los cuartiles
+A5-L2	1	2	1	interpretar qué significa
+A5-L3	1	2	1	saber qué significa su signo
+A5-L4	0	2	1	enunciar la regla empírica
+A5-L5	2	1	1	construir un diagrama de caja
+A6-L1	1	2	1	interpretar el signo de la covarianza
+A6-L2	1	2	2	qué significa que r sea cercano a 1
+A6-L3	0	2	1	convertir una lista de valores en rangos
+A6-L4	1	2	1	predice el valor de una variable respuesta
+A6-L5	1	0	2	una correlación alta no implica que una variable
+A6-L6	1	2	1	calcular los residuos de esa recta
+B0-L1	1	2	1	calcular la probabilidad de un evento
+B1-L1	0	2	1	explicar por qué esa resta funciona
+B1-L2	0	2	1	decidir si dos eventos son independientes
+B2-L1	1	2	0	reconocer cuándo un problema se descompone en etapas
+B2-L2	0	2	0	calcular el número de formas de ordenar n objetos
+B2-L3	0	2	1	explicar por qué se divide el número de permutaciones
+B3-L1	2	2	0	convertir un experimento en etapas en un árbol
+B3-L2	1	2	1	reconocer una partición
+B4-L1	0	2	1	identificar el prior, la verosimilitud, la evidencia y el posterior
+B4-L2	2	2	1	sin confundir sus métricas
+B5-L1	1	2	1	construir la distribución de probabilidad
+B5-L2	1	2	0	comprobar que cada probabilidad está entre 0 y 1
+B5-L3	0	2	1	interpretarlo como promedio a largo plazo
+B5-L4	0	2	1	calcular Var(X) con la definición
+B6-L1	0	2	1	escribir su función de masa
+B6-L2	1	2	1	reconocer cuándo un problema es binomial
+B6-L3	0	2	1	reconocer cuándo un conteo se modela con Poisson
+B6-L4	0	2	0	identificar la población N, el número de éxitos K
+B7-L1	2	2	1	interpretar f(x) como una altura cuya área da probabilidad
+B7-L2	1	2	1	estandarizar con Z
+B7-L3	0	2	1	calcular P(X>x) y P(a<X<b) con la función de supervivencia
+B8-L1	0	2	1	explicar de dónde sale la ventaja del casino
+B8-L2	0	2	0	calcular las probabilidades del craps
+B8-L3	0	1	2	por qué la martingala no convierte un juego negativo en positivo
+B8-L4	2	1	1	distinguirlo de la volatilidad
+B8-L5	0	1	2	por qué ninguna estrategia cambia el signo del valor esperado
+B9-L1	1	0	2	reconocer los sesgos cognitivos
+B9-L2	0	1	2	medir si funciona con un experimento
+B9-L3	1	2	1	calcular el contenido de información de un resultado
+B9-L4	0	2	1	calcular la ganancia de información de una variable
+C0-L1	0	0	2	justificar cuándo merece la pena medir a toda la población
+C0-L2	1	0	2	por qué ninguno de ellos se corrige aumentando la muestra
+C0-L3	0	1	2	justificar la elección
+C0-L4	0	2	1	calcular el tamaño de muestra necesario
+C1-L1	1	0	2	explicar por qué el primero es fijo y el segundo aleatorio
+C1-L2	0	1	2	qué dice el teorema central del límite, qué no dice
+C1-L3	1	2	1	explicar en qué se diferencia de la desviación estándar
+C2-L1	2	1	2	qué significa exactamente el 95 % y qué no significa
+C2-L2	0	2	1	construir un intervalo de confianza para la media poblacional
+C2-L3	0	2	1	saber cuándo la aproximación normal es aceptable
+C3-L1	0	1	2	explicar por qué la nula se plantea como igualdad
+C3-L2	0	1	2	interpretarlo sin caer en las frases habituales que lo deforman
+C3-L3	0	1	2	por qué no se pueden minimizar ambos a la vez
+C4-L1	0	2	2	saber cuándo esa prueba es legítima y cuándo no
+C4-L2	0	2	1	por qué sustituye a la prueba
+C4-L3	0	2	1	por qué la segunda es la opción sensata por defecto
+C4-L4	0	2	1	por qué hacerlo como si fueran dos grupos independientes es un error
+C4-L5	0	2	2	por qué un valor p pequeño no dice que el efecto sea importante
+C5-L1	0	2	1	saber cuándo esa aproximación deja de ser válida
+C5-L2	0	2	1	por qué esa agrupación es la pieza clave
+C6-L1	1	2	1	construir la tabla de frecuencias observadas y esperadas
+C6-L2	2	2	1	construir las frecuencias esperadas a partir de los totales marginales
+C7-L1	0	1	2	por qué no basta con hacer varias pruebas
+C7-L2	1	2	0	construir la tabla de ANOVA
+C7-L3	1	1	2	distinguir cuál es el más importante y cuál se puede tolerar
+C7-L4	0	2	2	explicar el problema de las comparaciones múltiples
+C8-L1	1	2	1	interpretar la pendiente como cambio medio por unidad
+C8-L2	1	2	2	explicar por qué el segundo es siempre más ancho
+C8-L3	1	1	2	diagnosticar si un modelo de regresión lineal es adecuado
+C8-L4	2	0	2	leer cada coeficiente manteniendo las demás variables constantes
+C9-L1	0	2	2	distinguir análisis confirmatorio y exploratorio
+C9-L2	2	2	2	llevar un análisis completo de principio a fin
+C9-L3	1	0	1	identificar tus puntos débiles

@@ -6538,7 +6538,11 @@ export default {
               "xp": 10,
               "answers": [
                 "linealidad independencia normalidad varianza igual",
-                "linealidad, independencia, normalidad, varianza constante"
+                "linealidad, independencia, normalidad, varianza constante",
+                "linealidad independencia normalidad homocedasticidad",
+                "linealidad independencia normalidad y homocedasticidad",
+                "linealidad independencia normalidad y varianza constante",
+                "linealidad independencia de los errores normalidad varianza constante"
               ],
               "explain": {
                 "es": "Si respondiste otra combinación, has olvidado alguno de los cuatro. El acrónimo es una ayuda mnemotécnica, no una teoría: cada supuesto se comprueba con un gráfico distinto. La independencia se garantiza con el diseño; los otros tres se diagnostican con residuos."

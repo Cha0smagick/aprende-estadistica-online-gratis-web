@@ -5344,7 +5344,7 @@ export default {
                 "es": "Datos 10, 20, 30: ¿qué valor x hace que la media sea 25?",
                 "en": "Data 10, 20, 30: what x makes mean 25?"
               },
-              "answer": 45,
+              "answer": 40,
               "tol": 0.01,
               "hint": {
                 "es": "Plantea la media de los cuatro valores e iguala a 25."

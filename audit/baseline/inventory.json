@@ -1,0 +1,2228 @@
+{
+  "generatedAt": "2026-12-01T17:32:39.390Z",
+  "gitTag": "audit-baseline",
+  "total": {
+    "lessons": 115,
+    "modules": 29,
+    "words": 303701,
+    "exercises": 481,
+    "byType": {
+      "short": 0,
+      "truefalse": 0,
+      "mcq": 0,
+      "numeric": 0
+    }
+  },
+  "rows": [
+    {
+      "course": "fundamentos",
+      "module": "F0",
+      "moduleTitle": "F0 - Introduccion a la estadistica",
+      "lessonId": "F0-L1",
+      "slug": "que-es-la-estadistica",
+      "title": "Que es la estadistica",
+      "minutes": 10,
+      "words": 2502,
+      "chars": 15966,
+      "exercises": 3,
+      "types": [
+        "short",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "fundamentos",
+      "module": "F0",
+      "moduleTitle": "F0 - Introduccion a la estadistica",
+      "lessonId": "F0-L2",
+      "slug": "estadistica-vs-probabilidad",
+      "title": "Estadistica vs probabilidad",
+      "minutes": 10,
+      "words": 2501,
+      "chars": 16061,
+      "exercises": 3,
+      "types": [
+        "short",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "fundamentos",
+      "module": "F0",
+      "moduleTitle": "F0 - Introduccion a la estadistica",
+      "lessonId": "F0-L3",
+      "slug": "poblacion-muestra-parametro",
+      "title": "Poblacion, muestra, parametro y estadistico",
+      "minutes": 11,
+      "words": 2534,
+      "chars": 15951,
+      "exercises": 3,
+      "types": [
+        "short",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "fundamentos",
+      "module": "F0",
+      "moduleTitle": "F0 - Introduccion a la estadistica",
+      "lessonId": "F0-L4",
+      "slug": "tipos-de-estudios",
+      "title": "Tipos de estudios",
+      "minutes": 10,
+      "words": 2500,
+      "chars": 16605,
+      "exercises": 3,
+      "types": [
+        "short",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "fundamentos",
+      "module": "F0",
+      "moduleTitle": "F0 - Introduccion a la estadistica",
+      "lessonId": "F0-L5",
+      "slug": "mitos-de-la-estadistica",
+      "title": "Mitos de la estadistica",
+      "minutes": 10,
+      "words": 2500,
+      "chars": 15935,
+      "exercises": 3,
+      "types": [
+        "short",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "fundamentos",
+      "module": "F1",
+      "moduleTitle": "F1 - Historia de la estadistica",
+      "lessonId": "F1-L1",
+      "slug": "origenes",
+      "title": "Orígenes: censos y juegos",
+      "minutes": 10,
+      "words": 2504,
+      "chars": 16469,
+      "exercises": 3,
+      "types": [
+        "short",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "fundamentos",
+      "module": "F1",
+      "moduleTitle": "F1 - Historia de la estadistica",
+      "lessonId": "F1-L2",
+      "slug": "gauss-laplace",
+      "title": "Gauss y Laplace: la normal",
+      "minutes": 11,
+      "words": 2513,
+      "chars": 15866,
+      "exercises": 3,
+      "types": [
+        "short",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "fundamentos",
+      "module": "F1",
+      "moduleTitle": "F1 - Historia de la estadistica",
+      "lessonId": "F1-L3",
+      "slug": "fisher-y-la-inferencia",
+      "title": "Fisher y la inferencia moderna",
+      "minutes": 11,
+      "words": 2500,
+      "chars": 15939,
+      "exercises": 3,
+      "types": [
+        "short",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "fundamentos",
+      "module": "F1",
+      "moduleTitle": "F1 - Historia de la estadistica",
+      "lessonId": "F1-L4",
+      "slug": "bayes-y-la-revolucion",
+      "title": "Bayes y la revolucion bayesiana",
+      "minutes": 10,
+      "words": 2501,
+      "chars": 16448,
+      "exercises": 3,
+      "types": [
+        "short",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "fundamentos",
+      "module": "F1",
+      "moduleTitle": "F1 - Historia de la estadistica",
+      "lessonId": "F1-L5",
+      "slug": "big-data-y-ml",
+      "title": "Big data, ML y el futuro",
+      "minutes": 11,
+      "words": 2500,
+      "chars": 16748,
+      "exercises": 3,
+      "types": [
+        "short",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A0",
+      "moduleTitle": "A0 — Aritmética mínima vital",
+      "lessonId": "A0-L1",
+      "slug": "que-es-un-numero",
+      "title": "¿Qué es un número?",
+      "minutes": 12,
+      "words": 2500,
+      "chars": 15194,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "numeric",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A0",
+      "moduleTitle": "A0 — Aritmética mínima vital",
+      "lessonId": "A0-L2",
+      "slug": "fracciones-decimales-porcentajes",
+      "title": "Fracciones, decimales y porcentajes",
+      "minutes": 14,
+      "words": 2500,
+      "chars": 15927,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "numeric"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A0",
+      "moduleTitle": "A0 — Aritmética mínima vital",
+      "lessonId": "A0-L3",
+      "slug": "ordenes-magnitud-notacion-cientifica",
+      "title": "Órdenes de magnitud y notación científica",
+      "minutes": 12,
+      "words": 2501,
+      "chars": 15831,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "numeric",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A0",
+      "moduleTitle": "A0 — Aritmética mínima vital",
+      "lessonId": "A0-L4",
+      "slug": "redondeo-precision",
+      "title": "Redondeo y precisión",
+      "minutes": 10,
+      "words": 2501,
+      "chars": 15794,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "numeric",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A0",
+      "moduleTitle": "A0 — Aritmética mínima vital",
+      "lessonId": "A0-L5",
+      "slug": "sumas-medias-ponderadas",
+      "title": "Sumas y medias ponderadas",
+      "minutes": 12,
+      "words": 2501,
+      "chars": 15395,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "numeric"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A0",
+      "moduleTitle": "A0 — Aritmética mínima vital",
+      "lessonId": "A0-L6",
+      "slug": "leer-una-tabla",
+      "title": "Leer una tabla",
+      "minutes": 10,
+      "words": 2501,
+      "chars": 15449,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "numeric",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A0",
+      "moduleTitle": "A0 — Aritmética mínima vital",
+      "lessonId": "A0-L7",
+      "slug": "proporciones-y-tasas",
+      "title": "Proporciones y tasas",
+      "minutes": 11,
+      "words": 2501,
+      "chars": 15631,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "numeric"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A0",
+      "moduleTitle": "A0 — Aritmética mínima vital",
+      "lessonId": "A0-L8",
+      "slug": "unidades-sentido-comun",
+      "title": "Unidades y sentido común",
+      "minutes": 10,
+      "words": 2500,
+      "chars": 15714,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "numeric",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A1",
+      "moduleTitle": "A1 — Datos y variables",
+      "lessonId": "A1-L1",
+      "slug": "poblacion-y-muestra",
+      "title": "Población y muestra",
+      "minutes": 11,
+      "words": 2501,
+      "chars": 15977,
+      "exercises": 5,
+      "types": [
+        "numeric",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A1",
+      "moduleTitle": "A1 — Datos y variables",
+      "lessonId": "A1-L2",
+      "slug": "tipos-de-variables",
+      "title": "Tipos de variables",
+      "minutes": 12,
+      "words": 2500,
+      "chars": 16488,
+      "exercises": 5,
+      "types": [
+        "short",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A1",
+      "moduleTitle": "A1 — Datos y variables",
+      "lessonId": "A1-L3",
+      "slug": "escalas-de-medicion",
+      "title": "Escalas de medición",
+      "minutes": 12,
+      "words": 2501,
+      "chars": 15667,
+      "exercises": 5,
+      "types": [
+        "short",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A1",
+      "moduleTitle": "A1 — Datos y variables",
+      "lessonId": "A1-L4",
+      "slug": "fuentes-de-datos",
+      "title": "Fuentes de datos",
+      "minutes": 10,
+      "words": 2500,
+      "chars": 16548,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A1",
+      "moduleTitle": "A1 — Datos y variables",
+      "lessonId": "A1-L5",
+      "slug": "hoja-de-datos-limpia",
+      "title": "Hoja de datos limpia",
+      "minutes": 10,
+      "words": 2502,
+      "chars": 15805,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A1",
+      "moduleTitle": "A1 — Datos y variables",
+      "lessonId": "A1-L6",
+      "slug": "representatividad",
+      "title": "Representatividad",
+      "minutes": 10,
+      "words": 2500,
+      "chars": 16417,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A2",
+      "moduleTitle": "A2 — Tablas y gráficos",
+      "lessonId": "A2-L1",
+      "slug": "frecuencias",
+      "title": "Frecuencias absolutas, relativas y acumuladas",
+      "minutes": 11,
+      "words": 2506,
+      "chars": 15395,
+      "exercises": 5,
+      "types": [
+        "numeric",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A2",
+      "moduleTitle": "A2 — Tablas y gráficos",
+      "lessonId": "A2-L2",
+      "slug": "histogramas",
+      "title": "Histogramas y bins",
+      "minutes": 12,
+      "words": 2502,
+      "chars": 15854,
+      "exercises": 5,
+      "types": [
+        "numeric",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A2",
+      "moduleTitle": "A2 — Tablas y gráficos",
+      "lessonId": "A2-L3",
+      "slug": "series-temporales",
+      "title": "Series temporales",
+      "minutes": 11,
+      "words": 2508,
+      "chars": 15581,
+      "exercises": 5,
+      "types": [
+        "numeric",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A2",
+      "moduleTitle": "A2 — Tablas y gráficos",
+      "lessonId": "A2-L4",
+      "slug": "diagrama-de-pareto",
+      "title": "Diagrama de Pareto",
+      "minutes": 10,
+      "words": 2500,
+      "chars": 15655,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A2",
+      "moduleTitle": "A2 — Tablas y gráficos",
+      "lessonId": "A2-L5",
+      "slug": "como-mienten-los-graficos",
+      "title": "Cómo mienten los gráficos",
+      "minutes": 11,
+      "words": 2530,
+      "chars": 15586,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A2",
+      "moduleTitle": "A2 — Tablas y gráficos",
+      "lessonId": "A2-L6",
+      "slug": "graficos-bivariados",
+      "title": "Gráficos bivariados",
+      "minutes": 11,
+      "words": 2523,
+      "chars": 16096,
+      "exercises": 5,
+      "types": [
+        "short",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A3",
+      "moduleTitle": "A3 — Tendencia central",
+      "lessonId": "A3-L1",
+      "slug": "media-aritmetica",
+      "title": "La media aritmética",
+      "minutes": 12,
+      "words": 5156,
+      "chars": 31984,
+      "exercises": 5,
+      "types": [
+        "numeric",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A3",
+      "moduleTitle": "A3 — Tendencia central",
+      "lessonId": "A3-L2",
+      "slug": "mediana",
+      "title": "La mediana",
+      "minutes": 11,
+      "words": 4375,
+      "chars": 26047,
+      "exercises": 5,
+      "types": [
+        "numeric",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A3",
+      "moduleTitle": "A3 — Tendencia central",
+      "lessonId": "A3-L3",
+      "slug": "moda",
+      "title": "La moda",
+      "minutes": 10,
+      "words": 3885,
+      "chars": 22943,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "numeric",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A3",
+      "moduleTitle": "A3 — Tendencia central",
+      "lessonId": "A3-L4",
+      "slug": "media-ponderada-y-geometrica",
+      "title": "Media ponderada, geométrica y armónica",
+      "minutes": 11,
+      "words": 3716,
+      "chars": 24961,
+      "exercises": 5,
+      "types": [
+        "numeric",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A3",
+      "moduleTitle": "A3 — Tendencia central",
+      "lessonId": "A3-L5",
+      "slug": "cuando-usar-cada-media",
+      "title": "Cuándo usar cada media",
+      "minutes": 10,
+      "words": 3410,
+      "chars": 21665,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A3",
+      "moduleTitle": "A3 — Tendencia central",
+      "lessonId": "A3-L6",
+      "slug": "relacion-media-mediana",
+      "title": "Relación entre media y mediana",
+      "minutes": 10,
+      "words": 3395,
+      "chars": 22436,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "numeric",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A4",
+      "moduleTitle": "A4 — Dispersión",
+      "lessonId": "A4-L1",
+      "slug": "rango-e-iqr",
+      "title": "Rango e IQR",
+      "minutes": 10,
+      "words": 3479,
+      "chars": 20358,
+      "exercises": 5,
+      "types": [
+        "numeric",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A4",
+      "moduleTitle": "A4 — Dispersión",
+      "lessonId": "A4-L2",
+      "slug": "varianza-y-desviacion",
+      "title": "Varianza y desviación estándar",
+      "minutes": 12,
+      "words": 2800,
+      "chars": 19595,
+      "exercises": 5,
+      "types": [
+        "numeric",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A4",
+      "moduleTitle": "A4 — Dispersión",
+      "lessonId": "A4-L3",
+      "slug": "coeficiente-de-variacion",
+      "title": "Coeficiente de variación",
+      "minutes": 10,
+      "words": 2682,
+      "chars": 16815,
+      "exercises": 5,
+      "types": [
+        "numeric",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A4",
+      "moduleTitle": "A4 — Dispersión",
+      "lessonId": "A4-L4",
+      "slug": "desviacion-absoluta-mediana",
+      "title": "Desviación absoluta mediana (MAD",
+      "minutes": 9,
+      "words": 3025,
+      "chars": 18633,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "numeric",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A4",
+      "moduleTitle": "A4 — Dispersión",
+      "lessonId": "A4-L5",
+      "slug": "varianza-poblacional-muestral",
+      "title": "Varianza poblacional vs muestral",
+      "minutes": 10,
+      "words": 2538,
+      "chars": 17910,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A5",
+      "moduleTitle": "A5 — Posición y forma",
+      "lessonId": "A5-L1",
+      "slug": "cuartiles-y-percentiles",
+      "title": "Cuartiles y percentiles",
+      "minutes": 11,
+      "words": 2958,
+      "chars": 17929,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "numeric",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A5",
+      "moduleTitle": "A5 — Posición y forma",
+      "lessonId": "A5-L2",
+      "slug": "z-scores",
+      "title": "Puntuación z",
+      "minutes": 11,
+      "words": 2628,
+      "chars": 17850,
+      "exercises": 5,
+      "types": [
+        "numeric",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A5",
+      "moduleTitle": "A5 — Posición y forma",
+      "lessonId": "A5-L3",
+      "slug": "asimetria-y-curtosis",
+      "title": "Asimetría y curtosis",
+      "minutes": 11,
+      "words": 2948,
+      "chars": 19718,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A5",
+      "moduleTitle": "A5 — Posición y forma",
+      "lessonId": "A5-L4",
+      "slug": "regla-empirica",
+      "title": "Regla empírica (68-95-99,7",
+      "minutes": 10,
+      "words": 2768,
+      "chars": 17989,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "numeric",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A5",
+      "moduleTitle": "A5 — Posición y forma",
+      "lessonId": "A5-L5",
+      "slug": "boxplots",
+      "title": "Diagramas de caja (boxplots",
+      "minutes": 10,
+      "words": 2667,
+      "chars": 15895,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A6",
+      "moduleTitle": "A6 — Dos variables",
+      "lessonId": "A6-L1",
+      "slug": "covarianza",
+      "title": "Covarianza",
+      "minutes": 11,
+      "words": 2515,
+      "chars": 16607,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A6",
+      "moduleTitle": "A6 — Dos variables",
+      "lessonId": "A6-L2",
+      "slug": "correlacion-de-pearson",
+      "title": "Correlación de Pearson",
+      "minutes": 12,
+      "words": 2534,
+      "chars": 16618,
+      "exercises": 5,
+      "types": [
+        "numeric",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A6",
+      "moduleTitle": "A6 — Dos variables",
+      "lessonId": "A6-L3",
+      "slug": "correlacion-de-spearman",
+      "title": "Correlación de Spearman",
+      "minutes": 10,
+      "words": 2673,
+      "chars": 16359,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A6",
+      "moduleTitle": "A6 — Dos variables",
+      "lessonId": "A6-L4",
+      "slug": "regresion-lineal-simple",
+      "title": "Regresión lineal simple",
+      "minutes": 12,
+      "words": 2555,
+      "chars": 18142,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A6",
+      "moduleTitle": "A6 — Dos variables",
+      "lessonId": "A6-L5",
+      "slug": "correlacion-no-es-causalidad",
+      "title": "Correlación ≠ causalidad",
+      "minutes": 10,
+      "words": 2515,
+      "chars": 16462,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short",
+        "truefalse"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "descriptiva",
+      "module": "A6",
+      "moduleTitle": "A6 — Dos variables",
+      "lessonId": "A6-L6",
+      "slug": "regresion-a-ojo",
+      "title": "Ajuste a ojo y bondad del ajuste",
+      "minutes": 10,
+      "words": 2582,
+      "chars": 15660,
+      "exercises": 5,
+      "types": [
+        "short",
+        "truefalse"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B0",
+      "moduleTitle": "B0 - Azar desde cero",
+      "lessonId": "B0-L1",
+      "slug": "experimento-y-espacio-muestral",
+      "title": "Experimento aleatorio y espacio muestral",
+      "minutes": 10,
+      "words": 2627,
+      "chars": 17200,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B1",
+      "moduleTitle": "B1 - Reglas de probabilidad",
+      "lessonId": "B1-L1",
+      "slug": "complemento-y-union",
+      "title": "Complemento y union",
+      "minutes": 10,
+      "words": 3379,
+      "chars": 20364,
+      "exercises": 3,
+      "types": [
+        "mcq"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B1",
+      "moduleTitle": "B1 - Reglas de probabilidad",
+      "lessonId": "B1-L2",
+      "slug": "interseccion-e-independencia",
+      "title": "Interseccion e independencia",
+      "minutes": 11,
+      "words": 3062,
+      "chars": 20279,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B2",
+      "moduleTitle": "B2 - Conteo y poker",
+      "lessonId": "B2-L1",
+      "slug": "principio-multiplicativo",
+      "title": "Principio multiplicativo",
+      "minutes": 10,
+      "words": 2925,
+      "chars": 18281,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B2",
+      "moduleTitle": "B2 - Conteo y poker",
+      "lessonId": "B2-L2",
+      "slug": "permutaciones",
+      "title": "Permutaciones",
+      "minutes": 11,
+      "words": 2524,
+      "chars": 16370,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B2",
+      "moduleTitle": "B2 - Conteo y poker",
+      "lessonId": "B2-L3",
+      "slug": "combinaciones",
+      "title": "Combinaciones",
+      "minutes": 11,
+      "words": 2509,
+      "chars": 16216,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B3",
+      "moduleTitle": "B3 - Probabilidad condicional",
+      "lessonId": "B3-L1",
+      "slug": "arboles-de-probabilidad",
+      "title": "Arboles de probabilidad",
+      "minutes": 10,
+      "words": 2504,
+      "chars": 15640,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B3",
+      "moduleTitle": "B3 - Probabilidad condicional",
+      "lessonId": "B3-L2",
+      "slug": "probabilidad-total",
+      "title": "Probabilidad total",
+      "minutes": 11,
+      "words": 2546,
+      "chars": 15481,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B4",
+      "moduleTitle": "B4 - Teorema de Bayes",
+      "lessonId": "B4-L1",
+      "slug": "teorema-de-bayes",
+      "title": "Teorema de Bayes",
+      "minutes": 12,
+      "words": 2586,
+      "chars": 16706,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B4",
+      "moduleTitle": "B4 - Teorema de Bayes",
+      "lessonId": "B4-L2",
+      "slug": "tests-medicos",
+      "title": "Tests medicos y falsos positivos",
+      "minutes": 11,
+      "words": 2555,
+      "chars": 16916,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B5",
+      "moduleTitle": "B5 - Variables aleatorias discretas",
+      "lessonId": "B5-L1",
+      "slug": "variable-aleatoria",
+      "title": "Variable aleatoria",
+      "minutes": 10,
+      "words": 2566,
+      "chars": 16826,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B5",
+      "moduleTitle": "B5 - Variables aleatorias discretas",
+      "lessonId": "B5-L2",
+      "slug": "funcion-de-masa",
+      "title": "Funcion de masa de probabilidad",
+      "minutes": 10,
+      "words": 2507,
+      "chars": 15695,
+      "exercises": 3,
+      "types": [
+        "mcq"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B5",
+      "moduleTitle": "B5 - Variables aleatorias discretas",
+      "lessonId": "B5-L3",
+      "slug": "esperanza",
+      "title": "Esperanza (valor esperado)",
+      "minutes": 11,
+      "words": 2507,
+      "chars": 15641,
+      "exercises": 3,
+      "types": [
+        "mcq"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B5",
+      "moduleTitle": "B5 - Variables aleatorias discretas",
+      "lessonId": "B5-L4",
+      "slug": "varianza-de-va",
+      "title": "Varianza de una v.a.",
+      "minutes": 11,
+      "words": 2508,
+      "chars": 16480,
+      "exercises": 3,
+      "types": [
+        "mcq"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B6",
+      "moduleTitle": "B6 - Distribuciones discretas",
+      "lessonId": "B6-L1",
+      "slug": "bernoulli",
+      "title": "Distribucion de Bernoulli",
+      "minutes": 9,
+      "words": 2510,
+      "chars": 15613,
+      "exercises": 3,
+      "types": [
+        "mcq"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B6",
+      "moduleTitle": "B6 - Distribuciones discretas",
+      "lessonId": "B6-L2",
+      "slug": "binomial",
+      "title": "Distribucion Binomial",
+      "minutes": 12,
+      "words": 2500,
+      "chars": 16197,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B6",
+      "moduleTitle": "B6 - Distribuciones discretas",
+      "lessonId": "B6-L3",
+      "slug": "poisson",
+      "title": "Distribucion de Poisson",
+      "minutes": 11,
+      "words": 2500,
+      "chars": 16141,
+      "exercises": 3,
+      "types": [
+        "mcq"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B6",
+      "moduleTitle": "B6 - Distribuciones discretas",
+      "lessonId": "B6-L4",
+      "slug": "hipergeometrica",
+      "title": "Distribucion Hipergeometrica",
+      "minutes": 11,
+      "words": 2504,
+      "chars": 16376,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B7",
+      "moduleTitle": "B7 - Distribuciones continuas",
+      "lessonId": "B7-L1",
+      "slug": "densidad-de-probabilidad",
+      "title": "Densidad de probabilidad",
+      "minutes": 10,
+      "words": 2504,
+      "chars": 15619,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B7",
+      "moduleTitle": "B7 - Distribuciones continuas",
+      "lessonId": "B7-L2",
+      "slug": "normal",
+      "title": "Distribucion Normal",
+      "minutes": 12,
+      "words": 2500,
+      "chars": 16090,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B7",
+      "moduleTitle": "B7 - Distribuciones continuas",
+      "lessonId": "B7-L3",
+      "slug": "exponencial",
+      "title": "Distribucion Exponencial",
+      "minutes": 10,
+      "words": 2500,
+      "chars": 15861,
+      "exercises": 3,
+      "types": [
+        "mcq"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B8",
+      "moduleTitle": "B8 — Casino avanzado",
+      "lessonId": "B8-L1",
+      "slug": "ev-ruleta",
+      "title": "Valor esperado de la ruleta",
+      "minutes": 11,
+      "words": 2501,
+      "chars": 15316,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B8",
+      "moduleTitle": "B8 — Casino avanzado",
+      "lessonId": "B8-L2",
+      "slug": "craps",
+      "title": "Craps: dados y probabilidades",
+      "minutes": 11,
+      "words": 2505,
+      "chars": 14569,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B8",
+      "moduleTitle": "B8 — Casino avanzado",
+      "lessonId": "B8-L3",
+      "slug": "martingala-y-ruina",
+      "title": "Martingala y ruina del jugador",
+      "minutes": 11,
+      "words": 2508,
+      "chars": 15403,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B8",
+      "moduleTitle": "B8 — Casino avanzado",
+      "lessonId": "B8-L4",
+      "slug": "tragamonedas-rtp",
+      "title": "Tragamonedas y RTP",
+      "minutes": 10,
+      "words": 2501,
+      "chars": 14956,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B8",
+      "moduleTitle": "B8 — Casino avanzado",
+      "lessonId": "B8-L5",
+      "slug": "juego-responsable",
+      "title": "Juego responsable",
+      "minutes": 10,
+      "words": 2500,
+      "chars": 15634,
+      "exercises": 5,
+      "types": [
+        "mcq"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B9",
+      "moduleTitle": "B9 - Psicologia del consumo y entropia",
+      "lessonId": "B9-L1",
+      "slug": "sesgos-cognitivos",
+      "title": "Sesgos cognitivos en el consumo",
+      "minutes": 11,
+      "words": 2502,
+      "chars": 16061,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B9",
+      "moduleTitle": "B9 - Psicologia del consumo y entropia",
+      "lessonId": "B9-L2",
+      "slug": "nudges",
+      "title": "Nudges y arquitectura de la eleccion",
+      "minutes": 10,
+      "words": 2500,
+      "chars": 16020,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B9",
+      "moduleTitle": "B9 - Psicologia del consumo y entropia",
+      "lessonId": "B9-L3",
+      "slug": "entropia-shannon",
+      "title": "Entropia de Shannon",
+      "minutes": 11,
+      "words": 2500,
+      "chars": 16071,
+      "exercises": 3,
+      "types": [
+        "mcq"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "probabilidad",
+      "module": "B9",
+      "moduleTitle": "B9 - Psicologia del consumo y entropia",
+      "lessonId": "B9-L4",
+      "slug": "entropia-y-aprendizaje",
+      "title": "Entropia y aprendizaje",
+      "minutes": 10,
+      "words": 2500,
+      "chars": 15937,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C0",
+      "moduleTitle": "C0 — Muestras y sesgos",
+      "lessonId": "C0-L1",
+      "slug": "censo-vs-muestra",
+      "title": "Censo vs muestra",
+      "minutes": 10,
+      "words": 2807,
+      "chars": 17654,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C0",
+      "moduleTitle": "C0 — Muestras y sesgos",
+      "lessonId": "C0-L2",
+      "slug": "sesgos",
+      "title": "Sesgos en el muestreo",
+      "minutes": 11,
+      "words": 2737,
+      "chars": 17713,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C0",
+      "moduleTitle": "C0 — Muestras y sesgos",
+      "lessonId": "C0-L3",
+      "slug": "tipos-de-muestreo",
+      "title": "Tipos de muestreo",
+      "minutes": 11,
+      "words": 2548,
+      "chars": 16779,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C0",
+      "moduleTitle": "C0 — Muestras y sesgos",
+      "lessonId": "C0-L4",
+      "slug": "tamaño-de-muestra",
+      "title": "Tamaño de muestra",
+      "minutes": 10,
+      "words": 2500,
+      "chars": 16221,
+      "exercises": 5,
+      "types": [
+        "mcq"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C1",
+      "moduleTitle": "C1 - Distribuciones muestrales",
+      "lessonId": "C1-L1",
+      "slug": "estadistico-vs-parametro",
+      "title": "Estadistico vs parametro",
+      "minutes": 10,
+      "words": 2500,
+      "chars": 17112,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C1",
+      "moduleTitle": "C1 - Distribuciones muestrales",
+      "lessonId": "C1-L2",
+      "slug": "teorema-central-del-limite",
+      "title": "Teorema Central del Limite (TCL)",
+      "minutes": 12,
+      "words": 2500,
+      "chars": 16729,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C1",
+      "moduleTitle": "C1 - Distribuciones muestrales",
+      "lessonId": "C1-L3",
+      "slug": "error-estandar",
+      "title": "Error estandar",
+      "minutes": 11,
+      "words": 2500,
+      "chars": 17077,
+      "exercises": 3,
+      "types": [
+        "mcq"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C2",
+      "moduleTitle": "C2 - Intervalos de confianza",
+      "lessonId": "C2-L1",
+      "slug": "concepto-de-ic",
+      "title": "Concepto de intervalo de confianza",
+      "minutes": 11,
+      "words": 2500,
+      "chars": 16180,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C2",
+      "moduleTitle": "C2 - Intervalos de confianza",
+      "lessonId": "C2-L2",
+      "slug": "ic-media",
+      "title": "IC para la media",
+      "minutes": 12,
+      "words": 2505,
+      "chars": 17042,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C2",
+      "moduleTitle": "C2 - Intervalos de confianza",
+      "lessonId": "C2-L3",
+      "slug": "ic-proporcion",
+      "title": "IC para una proporcion",
+      "minutes": 10,
+      "words": 2500,
+      "chars": 16661,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C3",
+      "moduleTitle": "C3 - Pruebas de hipotesis",
+      "lessonId": "C3-L1",
+      "slug": "hipotesis-nula-alternativa",
+      "title": "H0 y H1",
+      "minutes": 10,
+      "words": 2517,
+      "chars": 16288,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C3",
+      "moduleTitle": "C3 - Pruebas de hipotesis",
+      "lessonId": "C3-L2",
+      "slug": "p-valor",
+      "title": "El p-valor",
+      "minutes": 11,
+      "words": 2500,
+      "chars": 16656,
+      "exercises": 3,
+      "types": [
+        "mcq"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C3",
+      "moduleTitle": "C3 - Pruebas de hipotesis",
+      "lessonId": "C3-L3",
+      "slug": "errores-tipo-i-ii",
+      "title": "Errores tipo I y II",
+      "minutes": 11,
+      "words": 2501,
+      "chars": 16514,
+      "exercises": 3,
+      "types": [
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C4",
+      "moduleTitle": "C4 — Pruebas para medias",
+      "lessonId": "C4-L1",
+      "slug": "prueba-z",
+      "title": "Prueba z para la media",
+      "minutes": 11,
+      "words": 2501,
+      "chars": 16981,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C4",
+      "moduleTitle": "C4 — Pruebas para medias",
+      "lessonId": "C4-L2",
+      "slug": "prueba-t",
+      "title": "Prueba t para la media",
+      "minutes": 12,
+      "words": 2511,
+      "chars": 16765,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C4",
+      "moduleTitle": "C4 — Pruebas para medias",
+      "lessonId": "C4-L3",
+      "slug": "prueba-dos-muestras",
+      "title": "Prueba t de dos muestras",
+      "minutes": 12,
+      "words": 2525,
+      "chars": 16324,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C4",
+      "moduleTitle": "C4 — Pruebas para medias",
+      "lessonId": "C4-L4",
+      "slug": "prueba-pareada",
+      "title": "Prueba t pareada",
+      "minutes": 11,
+      "words": 2532,
+      "chars": 16064,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C4",
+      "moduleTitle": "C4 — Pruebas para medias",
+      "lessonId": "C4-L5",
+      "slug": "tamaño-del-efecto",
+      "title": "Tamaño del efecto",
+      "minutes": 10,
+      "words": 2526,
+      "chars": 15778,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C5",
+      "moduleTitle": "C5 - Proporciones",
+      "lessonId": "C5-L1",
+      "slug": "prueba-z-proporcion",
+      "title": "Prueba z para una proporcion",
+      "minutes": 11,
+      "words": 2503,
+      "chars": 15595,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C5",
+      "moduleTitle": "C5 - Proporciones",
+      "lessonId": "C5-L2",
+      "slug": "prueba-dos-proporciones",
+      "title": "Prueba z para dos proporciones",
+      "minutes": 11,
+      "words": 2503,
+      "chars": 15948,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C6",
+      "moduleTitle": "C6 - Chi-cuadrada",
+      "lessonId": "C6-L1",
+      "slug": "bondad-de-ajuste",
+      "title": "Chi-cuadrada: bondad de ajuste",
+      "minutes": 11,
+      "words": 2503,
+      "chars": 16039,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C6",
+      "moduleTitle": "C6 - Chi-cuadrada",
+      "lessonId": "C6-L2",
+      "slug": "independencia",
+      "title": "Chi-cuadrada: independencia",
+      "minutes": 11,
+      "words": 2503,
+      "chars": 15795,
+      "exercises": 3,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 1,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C7",
+      "moduleTitle": "C7 — ANOVA",
+      "lessonId": "C7-L1",
+      "slug": "concepto-anova",
+      "title": "Concepto de ANOVA",
+      "minutes": 11,
+      "words": 2548,
+      "chars": 15895,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C7",
+      "moduleTitle": "C7 — ANOVA",
+      "lessonId": "C7-L2",
+      "slug": "estadistico-f",
+      "title": "El estadístico F",
+      "minutes": 11,
+      "words": 2536,
+      "chars": 15538,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C7",
+      "moduleTitle": "C7 — ANOVA",
+      "lessonId": "C7-L3",
+      "slug": "supuestos-anova",
+      "title": "Supuestos de ANOVA",
+      "minutes": 10,
+      "words": 2549,
+      "chars": 16458,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C7",
+      "moduleTitle": "C7 — ANOVA",
+      "lessonId": "C7-L4",
+      "slug": "post-hoc",
+      "title": "Comparaciones post-hoc",
+      "minutes": 10,
+      "words": 2500,
+      "chars": 16346,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C8",
+      "moduleTitle": "C8 — Regresión inferencial y datos continuos",
+      "lessonId": "C8-L1",
+      "slug": "inferencia-sobre-pendiente",
+      "title": "Inferencia sobre la pendiente",
+      "minutes": 12,
+      "words": 2505,
+      "chars": 16130,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C8",
+      "moduleTitle": "C8 — Regresión inferencial y datos continuos",
+      "lessonId": "C8-L2",
+      "slug": "intervalos-de-prediccion",
+      "title": "Intervalos de predicción",
+      "minutes": 11,
+      "words": 2514,
+      "chars": 15913,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 1,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C8",
+      "moduleTitle": "C8 — Regresión inferencial y datos continuos",
+      "lessonId": "C8-L3",
+      "slug": "supuestos-regresion",
+      "title": "Supuestos de la regresión",
+      "minutes": 11,
+      "words": 2509,
+      "chars": 16250,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C8",
+      "moduleTitle": "C8 — Regresión inferencial y datos continuos",
+      "lessonId": "C8-L4",
+      "slug": "regresion-multiple-intro",
+      "title": "Regresión múltiple (intro",
+      "minutes": 10,
+      "words": 2500,
+      "chars": 16692,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 2,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C9",
+      "moduleTitle": "C9 — Cierre hero",
+      "lessonId": "C9-L1",
+      "slug": "plan-maestro-analisis",
+      "title": "Plan maestro de análisis",
+      "minutes": 12,
+      "words": 2540,
+      "chars": 16144,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C9",
+      "moduleTitle": "C9 — Cierre hero",
+      "lessonId": "C9-L2",
+      "slug": "proyecto-final",
+      "title": "Proyecto final: análisis completo",
+      "minutes": 15,
+      "words": 2501,
+      "chars": 15915,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    },
+    {
+      "course": "inferencial",
+      "module": "C9",
+      "moduleTitle": "C9 — Cierre hero",
+      "lessonId": "C9-L3",
+      "slug": "certificado",
+      "title": "Certificado y siguiente paso",
+      "minutes": 8,
+      "words": 2500,
+      "chars": 16249,
+      "exercises": 5,
+      "types": [
+        "mcq",
+        "short"
+      ],
+      "formulas": 0,
+      "blueprintSteps": 3,
+      "misconceptions": 1
+    }
+  ]
+}
