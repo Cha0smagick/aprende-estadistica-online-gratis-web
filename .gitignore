@@ -3,3 +3,5 @@ _site/
 vendor/
 .DS_Store
 Thumbs.db
+audit/work/*.txt
+audit/work/digest.json
