@@ -925,7 +925,7 @@ export default {
             "es": "La MAD es robusta a los outliers porque se calcula alrededor de la mediana y usa desviaciones absolutas. Un valor extremo apenas la modifica."
           },
           "explain": {
-            "es": "Si respondiste «la media», has confundido la referencia con la propiedad. La MAD toma la mediana como centro y mide distancias absolutas, sin elevar al cuadrado. Esa combinación la hace resistente a valores alejados, a diferencia de la desviación estándar."
+            "es": "Has confundido la referencia con la propiedad. La MAD toma la mediana como centro y mide distancias absolutas, sin elevar al cuadrado. Esa combinación la hace resistente a valores alejados, a diferencia de la desviación estándar. La MAD se lee en las mismas unidades que los datos, como la desviación típica."
           },
           "xp": 10
         },
@@ -1188,7 +1188,7 @@ export default {
             "es": "Con todos los datos de la población, el divisor es N, porque no se estima la media: se calcula exactamente. No hace falta la corrección de Bessel."
           },
           "explain": {
-            "es": "Si respondiste n menos uno, has aplicado la corrección de muestra a una población completa. El divisor n menos uno compensa el sesgo de estimar la media; cuando la media es la real, ese sesgo no existe y la fórmula poblacional es la correcta."
+            "es": "Has aplicado la corrección de muestra a una población completa. El divisor n menos uno compensa el sesgo de estimar la media; cuando la media es la real, ese sesgo no existe y la fórmula poblacional es la correcta. Si tienes todos los datos, divides entre N; si tienes una muestra, entre n−1."
           },
           "xp": 10
         },
@@ -1267,7 +1267,7 @@ export default {
             "es": "Si el tamaño es grande, la diferencia entre dividir entre n y entre n menos uno es despreciable. La corrección solo resulta relevante en muestras pequeñas."
           },
           "explain": {
-            "es": "Si respondiste «enorme», has sobreestimado el efecto de la corrección. Con 10 000 observaciones, la diferencia entre ambos divisores es de una diezmilésima. Por eso los manuales usan la fórmula muestral siempre: se aproxima a la poblacional cuando el tamaño crece."
+            "es": "Has sobreestimado el efecto de la corrección. Con 10 000 observaciones, la diferencia entre ambos divisores es de una diezmilésima. Por eso los manuales usan la fórmula muestral siempre: se aproxima a la poblacional cuando el tamaño crece. Con muestras grandes la diferencia entre n y n−1 es despreciable."
           },
           "xp": 10
         },

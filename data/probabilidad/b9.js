@@ -414,7 +414,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 1, has aplicado el caso de la moneda justa. La entropía mide sorpresa esperada: si se sabe qué va a pasar, no hay sorpresa posible. Por eso una distribución degenerada tiene entropía nula, y ese caso extremo ayuda a entender la escala de la medida."
+            "es": "Has aplicado el caso de la moneda justa. La entropía mide sorpresa esperada: si se sabe qué va a pasar, no hay sorpresa posible. Por eso una distribución degenerada tiene entropía nula, y ese caso extremo ayuda a entender la escala de la medida."
           }
         },
         {
@@ -558,7 +558,7 @@ export default {
           },
           "xp": 10,
           "explain": {
-            "es": "Si respondiste «calcular la media», has aplicado una medida de tendencia central a un problema de clasificación. La ganancia de información mide cuánto baja la entropía tras dividir, y el árbol elige la variable con mayor ganancia. Esa lógica explica por qué los árboles prefieren variables con categorías bien separadas."
+            "es": "Has aplicado una medida de tendencia central a un problema de clasificación. La ganancia de información mide cuánto baja la entropía tras dividir, y el árbol elige la variable con mayor ganancia. Esa lógica explica por qué los árboles prefieren variables con categorías bien separadas."
           }
         },
         {

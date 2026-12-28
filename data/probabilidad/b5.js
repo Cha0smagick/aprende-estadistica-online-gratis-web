@@ -468,7 +468,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 3, has elegido la cara central en lugar de promediar. La esperanza es un promedio ponderado, no una moda ni una mediana. Su interpretación es la del valor medio que se obtendría al repetir el experimento muchas veces."
+            "es": "Has elegido la cara central en lugar de promediar. La esperanza es un promedio ponderado, no una moda ni una mediana. Su interpretación es la del valor medio que se obtendría al repetir el experimento muchas veces. Pondera cada valor por su probabilidad antes de sumar."
           }
         },
         {
@@ -506,7 +506,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 8, has multiplicado pero olvidado sumar el término constante. La propiedad E(aX+b) = aE(X)+b es una de las más útiles de la esperanza porque no exige independencia ni supuestos sobre la forma de la distribución. Es la propiedad que permite calcular con medias sin manejar la distribución entera."
+            "es": "Has multiplicado pero olvidado sumar el término constante. La propiedad E(aX+b) = aE(X)+b es una de las más útiles de la esperanza porque no exige independencia ni supuestos sobre la forma de la distribución. Es la propiedad que permite calcular con medias sin manejar la distribución entera."
           }
         }
       ]
@@ -655,7 +655,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 81, has elevado al cuadrado en lugar de extraer la raíz. La varianza está en unidades al cuadrado y la desviación la devuelve a la escala de los datos. Por eso se reporta junto a la media y no en su lugar."
+            "es": "Has elevado al cuadrado en lugar de extraer la raíz. La varianza está en unidades al cuadrado y la desviación la devuelve a la escala de los datos. Por eso se reporta junto a la media y no en su lugar."
           }
         },
         {

@@ -409,7 +409,7 @@ export default {
           },
           "xp": 10,
           "explain": {
-            "es": "Si respondiste que desaparece con n grande, has confundido sesgo con variabilidad. El tamaño reduce el error aleatorio, pero desplaza el resultado en la misma dirección con más seguridad. Una encuesta voluntaria de un millón de personas sigue describiendo a los voluntarios."
+            "es": "Has confundido sesgo con variabilidad. El tamaño reduce el error aleatorio, pero desplaza el resultado en la misma dirección con más seguridad. Una encuesta voluntaria de un millón de personas sigue describiendo a los voluntarios. Aumentar n reduce el error aleatorio, pero no corrige un sesgo de selección."
           }
         },
         {
@@ -525,7 +525,7 @@ export default {
           },
           "xp": 10,
           "explain": {
-            "es": "Si respondiste «más preguntas», has añadido información sin corregir la composición. El sesgo se combate en la selección, no en el cuestionario. Aumentar el tamaño de una muestra sesgada solo reproduce el sesgo con más precisión. La aleatoriedad es la condición que permite generalizar, no el volumen de casos."
+            "es": "Has añadido información sin corregir la composición. El sesgo se combate en la selección, no en el cuestionario. Aumentar el tamaño de una muestra sesgada solo reproduce el sesgo con más precisión. La aleatoriedad es la condición que permite generalizar, no el volumen de casos."
           }
         }
       ]
@@ -757,7 +757,7 @@ export default {
           },
           "xp": 10,
           "explain": {
-            "es": "Si elegiste «elegir individuos al azar sin ninguna restricción», has descrito el muestreo aleatorio simple. Los «diez primeros» o «quien responda primero» no son azar: son muestras de conveniencia y sesgan el resultado. Y si la muestra se toma de un solo estrato, los demás estratos quedan representados por nadie."
+            "es": "Has descrito el muestreo aleatorio simple. Los «diez primeros» o «quien responda primero» no son azar: son muestras de conveniencia y sesgan el resultado. Y si la muestra se toma de un solo estrato, los demás estratos quedan representados por nadie."
           }
         },
         {
@@ -794,7 +794,7 @@ export default {
           },
           "xp": 10,
           "explain": {
-            "es": "Si respondiste «individuos uno a uno», has descrito el muestreo aleatorio simple. El costo de los conglomerados es que los individuos de un mismo grupo se parecen entre sí y el error típico suele ser mayor para el mismo tamaño total."
+            "es": "Has descrito el muestreo aleatorio simple. El costo de los conglomerados es que los individuos de un mismo grupo se parecen entre sí y el error típico suele ser mayor para el mismo tamaño total. Los conglomerados abaratan el operativo cuando la población está dispersa."
           }
         }
       ]
@@ -1055,7 +1055,7 @@ export default {
           },
           "xp": 10,
           "explain": {
-            "es": "Si respondiste «se duplica», has supuesto una relación lineal. La precisión es cara: cada punto de margen adicional cuesta cuatro veces más muestra. Esa relación explica por qué las encuestas serias se quedan en márgenes de dos o tres puntos y no persiguen precisión decimal."
+            "es": "Has supuesto una relación lineal. La precisión es cara: cada punto de margen adicional cuesta cuatro veces más muestra. Esa relación explica por qué las encuestas serias se quedan en márgenes de dos o tres puntos y no persiguen precisión decimal."
           }
         },
         {
@@ -1111,7 +1111,7 @@ export default {
           },
           "xp": 10,
           "explain": {
-            "es": "Si respondiste «el margen de error», has invertido la relación. El tamaño no crece con el margen sino con su inverso al cuadrado: exigir más precisión encarece el estudio de forma cuadrática. Esa es la razón económica por la que no se persigue precisión infinita."
+            "es": "Has invertido la relación. El tamaño no crece con el margen sino con su inverso al cuadrado: exigir más precisión encarece el estudio de forma cuadrática. Esa es la razón económica por la que no se persigue precisión infinita. Duplicar la precisión exige cuadruplicar el tamaño de muestra."
           }
         }
       ]

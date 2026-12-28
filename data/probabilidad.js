@@ -205,7 +205,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 9 o 7, has contado mal las combinaciones. El espacio muestral incluye todos los resultados, incluso los que parecen improbables, como tres caras o tres cruces. La regla del producto es la forma rápida de contarlos sin enumerarlos."
+                "es": "Has contado mal las combinaciones. El espacio muestral incluye todos los resultados, incluso los que parecen improbables, como tres caras o tres cruces. La regla del producto es la forma rápida de contarlos sin enumerarlos. Cuenta los resultados del espacio muestral uno a uno si hace falta."
               }
             },
             {
@@ -308,7 +308,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 12, has sumado en lugar de multiplicar. La regla del producto se aplica cuando cada elección es independiente de la anterior: seis opciones para el primero y seis para el segundo dan 36 combinaciones. Sumar solo contaría los resultados de un dado por separado."
+                "es": "Has sumado en lugar de multiplicar. La regla del producto se aplica cuando cada elección es independiente de la anterior: seis opciones para el primero y seis para el segundo dan 36 combinaciones. Sumar solo contaría los resultados de un dado por separado."
               }
             }
           ]
@@ -777,7 +777,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 12, has sumado las opciones en lugar de multiplicarlas. La suma se usa cuando las alternativas son excluyentes entre sí; aquí se eligen las tres cosas a la vez, y cada entrante se combina con cada principal y cada postre. Esa combinación produce el producto."
+                "es": "Has sumado las opciones en lugar de multiplicarlas. La suma se usa cuando las alternativas son excluyentes entre sí; aquí se eligen las tres cosas a la vez, y cada entrante se combina con cada principal y cada postre. Esa combinación produce el producto."
               }
             },
             {
@@ -815,7 +815,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 12, has sumado en lugar de multiplicar. La regla del producto cuenta pares ordenados: (1,2) y (2,1) son resultados diferentes. Esa distinción entre ordenado y no ordenado es la que separa el conteo de permutaciones del de combinaciones."
+                "es": "Has sumado en lugar de multiplicar. La regla del producto cuenta pares ordenados: (1,2) y (2,1) son resultados diferentes. Esa distinción entre ordenado y no ordenado es la que separa el conteo de permutaciones del de combinaciones. Multiplica las opciones de cada etapa: es la regla del producto."
               }
             },
             {
@@ -949,7 +949,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 36, has permitido repetir el mismo elemento. En una permutación sin repetición, el segundo lugar no puede ocuparlo el primero, y por eso el factor baja a cinco. Esa reducción progresiva es la diferencia entre permutaciones y pares con reemplazo."
+                "es": "Has permitido repetir el mismo elemento. En una permutación sin repetición, el segundo lugar no puede ocuparlo el primero, y por eso el factor baja a cinco. Esa reducción progresiva es la diferencia entre permutaciones y pares con reemplazo. Sin repetición, cada elección reduce en uno las opciones siguientes."
               }
             },
             {
@@ -987,7 +987,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 12, has multiplicado solo parte de los factores. El factorial incluye todos los enteros hasta uno, porque cada posición reduce en uno las opciones disponibles. El factorial de 0 se define como 1 para que las fórmulas de combinaciones funcionen."
+                "es": "Has multiplicado solo parte de los factores. El factorial incluye todos los enteros hasta uno, porque cada posición reduce en uno las opciones disponibles. El factorial de 0 se define como 1 para que las fórmulas de combinaciones funcionen. Un factorial multiplica todos los enteros desde n hasta 1."
               }
             },
             {
@@ -1123,7 +1123,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 56, has calculado permutaciones y olvidado dividir entre 2 factorial. Cada pareja se puede ordenar de dos formas, y como el orden no importa, ambas cuentan una sola vez. Esa división es la que convierte permutaciones en combinaciones."
+                "es": "Has calculado permutaciones y olvidado dividir entre 2 factorial. Cada pareja se puede ordenar de dos formas, y como el orden no importa, ambas cuentan una sola vez. Esa división es la que convierte permutaciones en combinaciones. Las combinaciones no distinguen el orden; las permutaciones sí."
               }
             },
             {
@@ -1161,7 +1161,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 720, has calculado permutaciones. Dividir entre 3 factorial elimina las seis formas de ordenar cada trío, porque todas representan la misma combinación. Ese factor de corrección crece rápido con el tamaño del grupo elegido. Comprobar el orden de magnitud evita confundir combinaciones con permutaciones."
+                "es": "Has calculado permutaciones. Dividir entre 3 factorial elimina las seis formas de ordenar cada trío, porque todas representan la misma combinación. Ese factor de corrección crece rápido con el tamaño del grupo elegido. Comprobar el orden de magnitud evita confundir combinaciones con permutaciones."
               }
             },
             {
@@ -2290,7 +2290,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 3, has elegido la cara central en lugar de promediar. La esperanza es un promedio ponderado, no una moda ni una mediana. Su interpretación es la del valor medio que se obtendría al repetir el experimento muchas veces."
+                "es": "Has elegido la cara central en lugar de promediar. La esperanza es un promedio ponderado, no una moda ni una mediana. Su interpretación es la del valor medio que se obtendría al repetir el experimento muchas veces. Pondera cada valor por su probabilidad antes de sumar."
               }
             },
             {
@@ -2328,7 +2328,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 8, has multiplicado pero olvidado sumar el término constante. La propiedad E(aX+b) = aE(X)+b es una de las más útiles de la esperanza porque no exige independencia ni supuestos sobre la forma de la distribución. Es la propiedad que permite calcular con medias sin manejar la distribución entera."
+                "es": "Has multiplicado pero olvidado sumar el término constante. La propiedad E(aX+b) = aE(X)+b es una de las más útiles de la esperanza porque no exige independencia ni supuestos sobre la forma de la distribución. Es la propiedad que permite calcular con medias sin manejar la distribución entera."
               }
             }
           ]
@@ -2477,7 +2477,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 81, has elevado al cuadrado en lugar de extraer la raíz. La varianza está en unidades al cuadrado y la desviación la devuelve a la escala de los datos. Por eso se reporta junto a la media y no en su lugar."
+                "es": "Has elevado al cuadrado en lugar de extraer la raíz. La varianza está en unidades al cuadrado y la desviación la devuelve a la escala de los datos. Por eso se reporta junto a la media y no en su lugar."
               }
             },
             {
@@ -2841,7 +2841,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 5, has dado la media. La varianza de la binomial alcanza su máximo con p igual a 0,5 y disminuye hacia los extremos. Esa dependencia explica por qué una proporción cercana a cero tiene menos variabilidad. Su raíz cuadrada, la desviación, se mide en número de éxitos."
+                "es": "Has dado la media. La varianza de la binomial alcanza su máximo con p igual a 0,5 y disminuye hacia los extremos. Esa dependencia explica por qué una proporción cercana a cero tiene menos variabilidad. Su raíz cuadrada, la desviación, se mide en número de éxitos."
               }
             },
             {
@@ -2982,7 +2982,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 1/3, has confundido con la exponencial. En Poisson, lambda es directamente la media de eventos; en la exponencial, lambda es una tasa cuyo inverso es la media de tiempo. Confundir ambos modelos es frecuente porque comparten letra. Cambiar la unidad de exposición cambia lambda, pero no el modelo."
+                "es": "Has confundido con la exponencial. En Poisson, lambda es directamente la media de eventos; en la exponencial, lambda es una tasa cuyo inverso es la media de tiempo. Confundir ambos modelos es frecuente porque comparten letra. Cambiar la unidad de exposición cambia lambda, pero no el modelo."
               }
             },
             {
@@ -3020,7 +3020,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 9, has elevado la media al cuadrado. En Poisson no se aplica la relación de otras distribuciones: media y varianza son el mismo número. Esa propiedad permite comprobar si un conjunto de recuentos se ajusta al modelo. Si en los datos la varianza supera mucho la media, el modelo de Poisson no encaja."
+                "es": "Has elevado la media al cuadrado. En Poisson no se aplica la relación de otras distribuciones: media y varianza son el mismo número. Esa propiedad permite comprobar si un conjunto de recuentos se ajusta al modelo. Si en los datos la varianza supera mucho la media, el modelo de Poisson no encaja."
               }
             },
             {
@@ -3058,7 +3058,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 0, has supuesto que cero eventos es imposible. En Poisson, la probabilidad de cero es positiva y decrece a medida que aumenta lambda. Ese valor es la base para calcular la probabilidad de al menos un evento, que es su complemento."
+                "es": "Has supuesto que cero eventos es imposible. En Poisson, la probabilidad de cero es positiva y decrece a medida que aumenta lambda. Ese valor es la base para calcular la probabilidad de al menos un evento, que es su complemento."
               }
             }
           ]
@@ -3456,7 +3456,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 20, has dado la diferencia sin estandarizar. La estandarización convierte cualquier normal en la normal estándar y permite usar una sola tabla. Sin ese paso, habría que tener una tabla por cada combinación de media y desviación. El resultado estandarizado se busca en la tabla y se traduce después al contexto."
+                "es": "Has dado la diferencia sin estandarizar. La estandarización convierte cualquier normal en la normal estándar y permite usar una sola tabla. Sin ese paso, habría que tener una tabla por cada combinación de media y desviación. El resultado estandarizado se busca en la tabla y se traduce después al contexto."
               }
             },
             {
@@ -3616,7 +3616,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 2, has dado la tasa en lugar de la media. En la exponencial, lambda mide frecuencia y la media mide tiempo: son magnitudes inversas. Confundirlas cambia por completo la interpretación del resultado. Si lambda se expresa en eventos por hora, la media se expresa en horas por evento."
+                "es": "Has dado la tasa en lugar de la media. En la exponencial, lambda mide frecuencia y la media mide tiempo: son magnitudes inversas. Confundirlas cambia por completo la interpretación del resultado. Si lambda se expresa en eventos por hora, la media se expresa en horas por evento."
               }
             },
             {
@@ -3866,7 +3866,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 1/36, has ignorado el cero. El pago se calcula como si el cero no existiera, pero la bola puede caer en él, y esa casilla extra es la que sostiene la ventaja. Ese pequeño porcentaje repetido en miles de apuestas es el beneficio del casino."
+                "es": "Has ignorado el cero. El pago se calcula como si el cero no existiera, pero la bola puede caer en él, y esa casilla extra es la que sostiene la ventaja. Ese pequeño porcentaje repetido en miles de apuestas es el beneficio del casino."
               }
             },
             {
@@ -4148,7 +4148,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 1/11, has contado sumas distintas en lugar de pares. El siete es el resultado más probable porque se puede formar con más combinaciones: uno y seis, dos y cinco, tres y cuatro, y sus simétricas. Esa abundancia explica su protagonismo en el craps."
+                "es": "Has contado sumas distintas en lugar de pares. El siete es el resultado más probable porque se puede formar con más combinaciones: uno y seis, dos y cinco, tres y cuatro, y sus simétricas. Esa abundancia explica su protagonismo en el craps."
               }
             },
             {
@@ -4207,7 +4207,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «gana», has invertido la regla. El craps distingue resultados ganadores, perdedores y neutros según el momento. Memorizar qué sumas ganan y pierden en cada fase es imprescindible para calcular cualquier probabilidad del juego. La secuencia de tiradas determina qué suma ayuda y cuál arruina la apuesta."
+                "es": "Has invertido la regla. El craps distingue resultados ganadores, perdedores y neutros según el momento. Memorizar qué sumas ganan y pierden en cada fase es imprescindible para calcular cualquier probabilidad del juego. La secuencia de tiradas determina qué suma ayuda y cuál arruina la apuesta."
               }
             },
             {
@@ -4487,7 +4487,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «muchas grandes ganancias», has invertido el patrón. La estrategia está diseñada para ganar cantidades pequeñas con alta frecuencia, y el coste aparece en el evento extremo. Esa asimetría es la que hace que el jugador crea que funciona hasta que deja de hacerlo."
+                "es": "Has invertido el patrón. La estrategia está diseñada para ganar cantidades pequeñas con alta frecuencia, y el coste aparece en el evento extremo. Esa asimetría es la que hace que el jugador crea que funciona hasta que deja de hacerlo."
               }
             },
             {
@@ -4524,7 +4524,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «juegos con EV positivo», has invertido la condición. En un juego favorable, la ruina no es casi segura: la deriva empuja en sentido contrario. La lección es que el resultado depende de la esperanza y del capital, no de la estrategia de apuestas."
+                "es": "Has invertido la condición. En un juego favorable, la ruina no es casi segura: la deriva empuja en sentido contrario. La lección es que el resultado depende de la esperanza y del capital, no de la estrategia de apuestas. Con ventaja del jugador, la ruina deja de ser segura."
               }
             }
           ]
@@ -4702,7 +4702,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 96, has repetido el retorno. El RTP es lo que vuelve al jugador; la ventaja es lo que retiene el casino. Expresar una u otra es una decisión de comunicación, pero no son intercambiables y confundirlas cambia la interpretación del margen."
+                "es": "Has repetido el retorno. El RTP es lo que vuelve al jugador; la ventaja es lo que retiene el casino. Expresar una u otra es una decisión de comunicación, pero no son intercambiables y confundirlas cambia la interpretación del margen."
               }
             },
             {
@@ -4740,7 +4740,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 3, has confundido ambos conceptos. El retorno es siempre mayor que la ventaja en estos juegos, porque la mayor parte del dinero se devuelve. La diferencia entre ambos es el margen que sostiene la operación. Esa relación de complemento permite pasar de una cifra a otra sin cálculos."
+                "es": "Has confundido ambos conceptos. El retorno es siempre mayor que la ventaja en estos juegos, porque la mayor parte del dinero se devuelve. La diferencia entre ambos es el margen que sostiene la operación. Esa relación de complemento permite pasar de una cifra a otra sin cálculos."
               }
             },
             {
@@ -4777,7 +4777,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «una sesión», has confundido la esperanza con el resultado observado. La ley de los grandes números hace que la frecuencia se acerque al valor teórico solo con muchas repeticiones. Por eso el RTP no garantiza nada en una noche concreta."
+                "es": "Has confundido la esperanza con el resultado observado. La ley de los grandes números hace que la frecuencia se acerque al valor teórico solo con muchas repeticiones. Por eso el RTP no garantiza nada en una noche concreta. La esperanza es un promedio a largo plazo, no lo que pasará en una sesión."
               }
             },
             {
@@ -5025,7 +5025,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «perseguir pérdidas», has descrito justo la conducta de riesgo. Perseguir pérdidas aumenta el tiempo de exposición y el dinero en juego, y con esperanza negativa eso agrava el resultado esperado. Los límites funcionan porque se fijan antes, no durante."
+                "es": "Has descrito justo la conducta de riesgo. Perseguir pérdidas aumenta el tiempo de exposición y el dinero en juego, y con esperanza negativa eso agrava el resultado esperado. Los límites funcionan porque se fijan antes, no durante. Perder persiguiendo pérdidas es la trampa clásica que conviene reconocer."
               }
             },
             {
@@ -5062,7 +5062,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «valen dinero real», has confundido el simulador con un casino. La distinción es clave para entender el propósito del curso: practicar la matemática del azar sin riesgo. Un sistema con dinero real incluye además obligaciones legales y de juego responsable."
+                "es": "Has confundido el simulador con un casino. La distinción es clave para entender el propósito del curso: practicar la matemática del azar sin riesgo. Un sistema con dinero real incluye además obligaciones legales y de juego responsable. Un simulador sirve para estudiar el juego, no para jugar dinero real."
               }
             },
             {
@@ -5504,7 +5504,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 1, has aplicado el caso de la moneda justa. La entropía mide sorpresa esperada: si se sabe qué va a pasar, no hay sorpresa posible. Por eso una distribución degenerada tiene entropía nula, y ese caso extremo ayuda a entender la escala de la medida."
+                "es": "Has aplicado el caso de la moneda justa. La entropía mide sorpresa esperada: si se sabe qué va a pasar, no hay sorpresa posible. Por eso una distribución degenerada tiene entropía nula, y ese caso extremo ayuda a entender la escala de la medida."
               }
             },
             {
@@ -5648,7 +5648,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «calcular la media», has aplicado una medida de tendencia central a un problema de clasificación. La ganancia de información mide cuánto baja la entropía tras dividir, y el árbol elige la variable con mayor ganancia. Esa lógica explica por qué los árboles prefieren variables con categorías bien separadas."
+                "es": "Has aplicado una medida de tendencia central a un problema de clasificación. La ganancia de información mide cuánto baja la entropía tras dividir, y el árbol elige la variable con mayor ganancia. Esa lógica explica por qué los árboles prefieren variables con categorías bien separadas."
               }
             },
             {

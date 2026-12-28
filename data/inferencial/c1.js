@@ -389,7 +389,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 0,5, has dividido entre 16 en lugar de entre su raíz. El error estándar baja con la raíz del tamaño, no linealmente: para reducirlo a la mitad hay que cuadruplicar la muestra. Esa relación explica el coste creciente de la precisión."
+            "es": "Has dividido entre 16 en lugar de entre su raíz. El error estándar baja con la raíz del tamaño, no linealmente: para reducirlo a la mitad hay que cuadruplicar la muestra. Esa relación explica el coste creciente de la precisión."
           }
         },
         {
@@ -427,7 +427,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 0,33, has dividido entre 36. El error estándar usa la raíz del tamaño porque la varianza de la media es sigma al cuadrado entre n. Confundir el divisor cambia el resultado por un factor de seis en este caso."
+            "es": "Has dividido entre 36. El error estándar usa la raíz del tamaño porque la varianza de la media es sigma al cuadrado entre n. Confundir el divisor cambia el resultado por un factor de seis en este caso. La raíz del tamaño es la que manda."
           }
         },
         {

@@ -431,7 +431,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste que desaparece con n grande, has confundido sesgo con variabilidad. El tamaño reduce el error aleatorio, pero desplaza el resultado en la misma dirección con más seguridad. Una encuesta voluntaria de un millón de personas sigue describiendo a los voluntarios."
+                "es": "Has confundido sesgo con variabilidad. El tamaño reduce el error aleatorio, pero desplaza el resultado en la misma dirección con más seguridad. Una encuesta voluntaria de un millón de personas sigue describiendo a los voluntarios. Aumentar n reduce el error aleatorio, pero no corrige un sesgo de selección."
               }
             },
             {
@@ -547,7 +547,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «más preguntas», has añadido información sin corregir la composición. El sesgo se combate en la selección, no en el cuestionario. Aumentar el tamaño de una muestra sesgada solo reproduce el sesgo con más precisión. La aleatoriedad es la condición que permite generalizar, no el volumen de casos."
+                "es": "Has añadido información sin corregir la composición. El sesgo se combate en la selección, no en el cuestionario. Aumentar el tamaño de una muestra sesgada solo reproduce el sesgo con más precisión. La aleatoriedad es la condición que permite generalizar, no el volumen de casos."
               }
             }
           ]
@@ -779,7 +779,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si elegiste «elegir individuos al azar sin ninguna restricción», has descrito el muestreo aleatorio simple. Los «diez primeros» o «quien responda primero» no son azar: son muestras de conveniencia y sesgan el resultado. Y si la muestra se toma de un solo estrato, los demás estratos quedan representados por nadie."
+                "es": "Has descrito el muestreo aleatorio simple. Los «diez primeros» o «quien responda primero» no son azar: son muestras de conveniencia y sesgan el resultado. Y si la muestra se toma de un solo estrato, los demás estratos quedan representados por nadie."
               }
             },
             {
@@ -816,7 +816,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «individuos uno a uno», has descrito el muestreo aleatorio simple. El costo de los conglomerados es que los individuos de un mismo grupo se parecen entre sí y el error típico suele ser mayor para el mismo tamaño total."
+                "es": "Has descrito el muestreo aleatorio simple. El costo de los conglomerados es que los individuos de un mismo grupo se parecen entre sí y el error típico suele ser mayor para el mismo tamaño total. Los conglomerados abaratan el operativo cuando la población está dispersa."
               }
             }
           ]
@@ -1077,7 +1077,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «se duplica», has supuesto una relación lineal. La precisión es cara: cada punto de margen adicional cuesta cuatro veces más muestra. Esa relación explica por qué las encuestas serias se quedan en márgenes de dos o tres puntos y no persiguen precisión decimal."
+                "es": "Has supuesto una relación lineal. La precisión es cara: cada punto de margen adicional cuesta cuatro veces más muestra. Esa relación explica por qué las encuestas serias se quedan en márgenes de dos o tres puntos y no persiguen precisión decimal."
               }
             },
             {
@@ -1133,7 +1133,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «el margen de error», has invertido la relación. El tamaño no crece con el margen sino con su inverso al cuadrado: exigir más precisión encarece el estudio de forma cuadrática. Esa es la razón económica por la que no se persigue precisión infinita."
+                "es": "Has invertido la relación. El tamaño no crece con el margen sino con su inverso al cuadrado: exigir más precisión encarece el estudio de forma cuadrática. Esa es la razón económica por la que no se persigue precisión infinita. Duplicar la precisión exige cuadruplicar el tamaño de muestra."
               }
             }
           ]
@@ -1531,7 +1531,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 0,5, has dividido entre 16 en lugar de entre su raíz. El error estándar baja con la raíz del tamaño, no linealmente: para reducirlo a la mitad hay que cuadruplicar la muestra. Esa relación explica el coste creciente de la precisión."
+                "es": "Has dividido entre 16 en lugar de entre su raíz. El error estándar baja con la raíz del tamaño, no linealmente: para reducirlo a la mitad hay que cuadruplicar la muestra. Esa relación explica el coste creciente de la precisión."
               }
             },
             {
@@ -1569,7 +1569,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 0,33, has dividido entre 36. El error estándar usa la raíz del tamaño porque la varianza de la media es sigma al cuadrado entre n. Confundir el divisor cambia el resultado por un factor de seis en este caso."
+                "es": "Has dividido entre 36. El error estándar usa la raíz del tamaño porque la varianza de la media es sigma al cuadrado entre n. Confundir el divisor cambia el resultado por un factor de seis en este caso. La raíz del tamaño es la que manda."
               }
             },
             {
@@ -2305,7 +2305,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «no rechazar», has invertido la comparación. La regla es rechazar cuando el valor p es pequeño, no cuando es grande. Aun así, rechazar no dice que la hipótesis alternativa sea cierta: dice que los datos son poco compatibles con la nula."
+                "es": "Has invertido la comparación. La regla es rechazar cuando el valor p es pequeño, no cuando es grande. Aun así, rechazar no dice que la hipótesis alternativa sea cierta: dice que los datos son poco compatibles con la nula. Si el valor p es menor que α, se rechaza la hipótesis nula."
               }
             },
             {
@@ -2334,7 +2334,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «rechazar», has aplicado la regla al revés. Un valor p alto significa que el resultado observado es frecuente bajo la nula, no que la nula esté demostrada. La diferencia entre «no rechazar» y «aceptar» es una de las distinciones más importantes del contraste."
+                "es": "Has aplicado la regla al revés. Un valor p alto significa que el resultado observado es frecuente bajo la nula, no que la nula esté demostrada. La diferencia entre «no rechazar» y «aceptar» es una de las distinciones más importantes del contraste."
               }
             },
             {
@@ -2683,7 +2683,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 0,5, has dividido por sigma en lugar de por el error estándar. La estandarización usa sigma entre raíz de n, porque la media tiene menos variabilidad que una observación individual. Ese detalle cambia el resultado por un factor de raíz de n."
+                "es": "Has dividido por sigma en lugar de por el error estándar. La estandarización usa sigma entre raíz de n, porque la media tiene menos variabilidad que una observación individual. Ese detalle cambia el resultado por un factor de raíz de n."
               }
             },
             {
@@ -2950,7 +2950,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 0,5, has dividido por s sin tener en cuenta la raíz de n. El error estándar de la media es s entre raíz de 16, que es 4. Ese paso es el que convierte la diferencia en unidades comparables con la distribución de referencia."
+                "es": "Has dividido por s sin tener en cuenta la raíz de n. El error estándar de la media es s entre raíz de 16, que es 4. Ese paso es el que convierte la diferencia en unidades comparables con la distribución de referencia."
               }
             },
             {
@@ -2988,7 +2988,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 20, has usado el tamaño de muestra como grados de libertad. La estimación de la media consume una pieza de información, y esa es la razón del menos uno. El error cambia el valor crítico y, con él, la decisión en los casos límite."
+                "es": "Has usado el tamaño de muestra como grados de libertad. La estimación de la media consume una pieza de información, y esa es la razón del menos uno. El error cambia el valor crítico y, con él, la decisión en los casos límite."
               }
             },
             {
@@ -3228,7 +3228,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «pooled», has supuesto igualdad de varianzas, precisamente la condición que falla. Esa suposición infla o desinfla el error estándar según los tamaños, y puede cambiar la decisión. Welch evita el problema con un coste mínimo de potencia cuando la suposición era cierta."
+                "es": "Has supuesto igualdad de varianzas, precisamente la condición que falla. Esa suposición infla o desinfla el error estándar según los tamaños, y puede cambiar la decisión. Welch evita el problema con un coste mínimo de potencia cuando la suposición era cierta."
               }
             },
             {
@@ -3306,7 +3306,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «una muestra con un valor», has descrito la prueba de una muestra. La de dos muestras estima una diferencia y evalúa si es compatible con cero. La distinción importa porque el error estándar se construye combinando la variabilidad de ambos grupos."
+                "es": "Has descrito la prueba de una muestra. La de dos muestras estima una diferencia y evalúa si es compatible con cero. La distinción importa porque el error estándar se construye combinando la variabilidad de ambos grupos. En la prueba de dos muestras el error estándar combina ambas varianzas."
               }
             },
             {
@@ -3501,7 +3501,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «dos grupos independientes», has descrito la prueba de dos muestras. La pareada gana potencia porque elimina la variabilidad entre unidades y se concentra en el cambio. Elegir mal el diseño desperdicia información y puede ocultar un efecto real."
+                "es": "Has descrito la prueba de dos muestras. La pareada gana potencia porque elimina la variabilidad entre unidades y se concentra en el cambio. Elegir mal el diseño desperdicia información y puede ocultar un efecto real. La pareada trabaja con la diferencia de cada par, no con los grupos por separado."
               }
             },
             {
@@ -4277,7 +4277,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 0,5, has dividido antes de elevar. El estadístico pondera las discrepancias por lo esperado porque una diferencia de 5 sobre 10 es grave, mientras la misma sobre 1.000 sería irrelevante. El cuadrado evita que las desviaciones positivas y negativas se cancelen."
+                "es": "Has dividido antes de elevar. El estadístico pondera las discrepancias por lo esperado porque una diferencia de 5 sobre 10 es grave, mientras la misma sobre 1.000 sería irrelevante. El cuadrado evita que las desviaciones positivas y negativas se cancelen."
               }
             },
             {
@@ -4718,7 +4718,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste t, has pensado en la comparación de dos grupos. El estadístico F generaliza esa idea: en lugar de comparar medias por pares, compara la varianza entre grupos con la varianza interna. Su valor esperado bajo la nula es aproximadamente uno."
+                "es": "Has pensado en la comparación de dos grupos. El estadístico F generaliza esa idea: en lugar de comparar medias por pares, compara la varianza entre grupos con la varianza interna. Su valor esperado bajo la nula es aproximadamente uno. La F compara la variación entre grupos con la variación dentro de ellos."
               }
             },
             {
@@ -4971,7 +4971,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 4, has usado el número de grupos sin restar la media global. Los grados de libertad reflejan cuánta información independiente queda tras estimar los parámetros. Ese valor determina la distribución F y, con ella, el valor crítico. Ese número también se llama grados de libertad del numerador."
+                "es": "Has usado el número de grupos sin restar la media global. Los grados de libertad reflejan cuánta información independiente queda tras estimar los parámetros. Ese valor determina la distribución F y, con ella, el valor crítico. Ese número también se llama grados de libertad del numerador."
               }
             },
             {
@@ -5009,7 +5009,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 29, has restado solo uno. El denominador de la ANOVA estima la variabilidad dentro de cada grupo, y cada grupo requiere su propia media. Por eso se restan tantos grados como grupos, no solo uno. Con grupos muy desiguales, ese reparto cambia y conviene revisarlo."
+                "es": "Has restado solo uno. El denominador de la ANOVA estima la variabilidad dentro de cada grupo, y cada grupo requiere su propia media. Por eso se restan tantos grados como grupos, no solo uno. Con grupos muy desiguales, ese reparto cambia y conviene revisarlo."
               }
             },
             {
@@ -5735,7 +5735,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 0,33, has invertido el cociente. El contraste de la pendiente estandariza la estimación por su error, igual que en una prueba de medias. Un valor de 3 indica que la pendiente está tres errores estándar lejos de cero, lo que sugiere una relación clara."
+                "es": "Has invertido el cociente. El contraste de la pendiente estandariza la estimación por su error, igual que en una prueba de medias. Un valor de 3 indica que la pendiente está tres errores estándar lejos de cero, lo que sugiere una relación clara."
               }
             },
             {
@@ -5773,7 +5773,7 @@ export default {
                 }
               ],
               "explain": {
-                "es": "Si respondiste 14, has restado solo uno. En una regresión simple se estiman dos parámetros, así que la pérdida es de dos grados. Ese valor determina el valor crítico y el ancho del intervalo de la pendiente. Esa pérdida explica por qué el intervalo es más ancho con muestras pequeñas."
+                "es": "Has restado solo uno. En una regresión simple se estiman dos parámetros, así que la pérdida es de dos grados. Ese valor determina el valor crítico y el ancho del intervalo de la pendiente. Esa pérdida explica por qué el intervalo es más ancho con muestras pequeñas."
               }
             },
             {
@@ -6346,7 +6346,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «ignorarlos», has elegido la opción que produce conclusiones frágiles. Cada violación tiene su remedio: la no linealidad pide un término adicional, la heterocedasticidad pide errores robustos, la dependencia pide un modelo distinto. Lo importante es que la corrección responda al diagnóstico."
+                "es": "Has elegido la opción que produce conclusiones frágiles. Cada violación tiene su remedio: la no linealidad pide un término adicional, la heterocedasticidad pide errores robustos, la dependencia pide un modelo distinto. Lo importante es que la corrección responda al diagnóstico."
               }
             }
           ]
@@ -6529,7 +6529,7 @@ export default {
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste que mide el efecto total, has ignorado la condición. El coeficiente compara unidades que comparten el resto de variables, y esa comparación puede corresponder a pocos casos. Su lectura correcta exige declarar qué se mantiene fijo y comprobar que existen casos con esas características."
+                "es": "Has ignorado la condición. El coeficiente compara unidades que comparten el resto de variables, y esa comparación puede corresponder a pocos casos. Su lectura correcta exige declarar qué se mantiene fijo y comprobar que existen casos con esas características. El coeficiente de una variable mide su efecto manteniendo fijas las demás."
               }
             },
             {

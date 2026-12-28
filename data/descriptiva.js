@@ -204,7 +204,7 @@ export default {
                 "es": "150 cm de altura es un dato cardinal porque expresa una cantidad medible. El tercer puesto es ordinal (posición) y la nota o el color son categorías, no cantidades."
               },
               "explain": {
-                "es": "Si elegiste el tercer puesto, has confundido cantidad con posición: el ordinal indica orden, no cuánto hay. Un dato cardinal se puede sumar y promediar; un ordinal solo se puede ordenar. La distinción importa porque solo las cantidades admiten operaciones aritméticas con sentido."
+                "es": "Has confundido cantidad con posición: el ordinal indica orden, no cuánto hay. Un dato cardinal se puede sumar y promediar; un ordinal solo se puede ordenar. La distinción importa porque solo las cantidades admiten operaciones aritméticas con sentido. Ordinal y cardinal se distinguen por lo que puedes hacer con el número."
               },
               "xp": 10
             },
@@ -280,7 +280,7 @@ export default {
                 "es": "Cambia el número usado para representar la cantidad, no la cantidad real. Contar manzanas y contar kilos son dos formas de medir la misma realidad con unidades distintas."
               },
               "explain": {
-                "es": "Si respondiste que cambia la cantidad real, has confundido la medida con el objeto. La realidad no depende de la unidad elegida; solo cambia el número que la representa y su escala. Por eso los informes serios declaran siempre la unidad junto al número que la acompaña."
+                "es": "Has confundido la medida con el objeto. La realidad no depende de la unidad elegida; solo cambia el número que la representa y su escala. Por eso los informes serios declaran siempre la unidad junto al número que la acompaña."
               },
               "xp": 10
             },
@@ -546,7 +546,7 @@ export default {
                 "es": "0,125 equivale a 1/8, porque 1 dividido entre 8 da 0,125. El 1,25 % de la última opción es 0,0125, diez veces menor."
               },
               "explain": {
-                "es": "Si elegiste 1/4, has duplicado el valor: 1/4 es 0,25. La confusión es frecuente porque 0,125 parece cercano a 0,25, pero basta dividir para comprobar que 1/8 es la mitad de 1/4. Conocer las equivalencias básicas entre fracciones y decimales ahorra cálculos y errores."
+                "es": "Has duplicado el valor: 1/4 es 0,25. La confusión es frecuente porque 0,125 parece cercano a 0,25, pero basta dividir para comprobar que 1/8 es la mitad de 1/4. Conocer las equivalencias básicas entre fracciones y decimales ahorra cálculos y errores."
               },
               "xp": 10
             },
@@ -1515,7 +1515,7 @@ export default {
                 "es": "En una tabla de datos, las columnas suelen representar variables y las filas, observaciones. Esa convención permite leer cada columna como una serie de valores de la misma característica medida en unidades distintas."
               },
               "explain": {
-                "es": "Si respondiste observaciones, has intercambiado filas y columnas. La confusión es habitual porque algunas tablas se transponen; lo importante es identificar qué representa cada eje antes de calcular. Identificar filas y columnas evita sumar magnitudes que no son comparables entre sí."
+                "es": "Has intercambiado filas y columnas. La confusión es habitual porque algunas tablas se transponen; lo importante es identificar qué representa cada eje antes de calcular. Identificar filas y columnas evita sumar magnitudes que no son comparables entre sí. Antes de calcular, di en voz alta qué representa cada fila y cada columna."
               },
               "xp": 10
             },
@@ -3358,7 +3358,7 @@ export default {
                 "es": "La limpieza de datos consume la mayor parte del tiempo de un analista, muy por encima del modelado o la presentación. Detectar duplicados, unificar formatos y tratar faltantes es trabajo previo imprescindible."
               },
               "explain": {
-                "es": "Si respondiste «modelar», has idealizado el oficio. En la práctica, los datos llegan incompletos y con definiciones inconsistentes, y sin limpieza cualquier modelo produce resultados engañosos. Reconocerlo ayuda a planificar el tiempo real de un proyecto. Planificar ese trabajo previo evita prometer plazos que la calidad del dato no permite cumplir."
+                "es": "Has idealizado el oficio. En la práctica, los datos llegan incompletos y con definiciones inconsistentes, y sin limpieza cualquier modelo produce resultados engañosos. Reconocerlo ayuda a planificar el tiempo real de un proyecto. Planificar ese trabajo previo evita prometer plazos que la calidad del dato no permite cumplir."
               },
               "xp": 10
             }
@@ -4596,7 +4596,7 @@ export default {
                 "es": "El Pareto se usa para priorizar: identifica las pocas categorías que concentran la mayor parte del problema o del valor. No explica causas ni predice, pero ordena el esfuerzo donde más pesa."
               },
               "explain": {
-                "es": "Si respondiste «predecir», has pedido al gráfico algo que no puede dar. El Pareto describe la concentración actual de unas categorías y sirve para decidir dónde intervenir primero. La explicación causal exige otro análisis, y la predicción requiere un modelo con datos históricos y supuestos."
+                "es": "Has pedido al gráfico algo que no puede dar. El Pareto describe la concentración actual de unas categorías y sirve para decidir dónde intervenir primero. La explicación causal exige otro análisis, y la predicción requiere un modelo con datos históricos y supuestos."
               },
               "xp": 10
             },
@@ -4783,7 +4783,7 @@ export default {
                 "es": "Un eje truncado hace que las diferencias parezcan mayores, porque el rango visible es más pequeño y cualquier variación ocupa una porción grande del gráfico. Los datos no cambian; cambia la impresión."
               },
               "explain": {
-                "es": "Si respondiste que las diferencias parecen menores, has invertido el efecto. Al empezar el eje en 50, una subida de 50 a 55 ocupa todo el alto del gráfico, cuando en realidad es un aumento del 10 %. El truncamiento no miente en las cifras, pero exagera la pendiente visual."
+                "es": "Has invertido el efecto. Al empezar el eje en 50, una subida de 50 a 55 ocupa todo el alto del gráfico, cuando en realidad es un aumento del 10 %. El truncamiento no miente en las cifras, pero exagera la pendiente visual."
               },
               "xp": 10
             },
@@ -4863,7 +4863,7 @@ export default {
                 "es": "Las barras 3D son problemáticas porque distorsionan áreas y volúmenes: un valor el doble de alto no debería parecer mucho más grande. La percepción compara volumen, no solo altura, y la etiqueta no corrige esa impresión."
               },
               "explain": {
-                "es": "Si respondiste que son bonitas, has descrito el motivo por el que se usan, no el problema. El 3D añade una dimensión que no existe en los datos y hace que las diferencias parezcan mayores de lo que son. La solución es usar barras planas con longitudes proporcionales."
+                "es": "Has descrito el motivo por el que se usan, no el problema. El 3D añade una dimensión que no existe en los datos y hace que las diferencias parezcan mayores de lo que son. La solución es usar barras planas con longitudes proporcionales."
               },
               "xp": 10
             },
@@ -5809,7 +5809,7 @@ export default {
                 "es": "Una distribución con dos picos se llama bimodal, porque presenta dos valores o zonas de máxima frecuencia. La forma sugiere que los datos podrían mezclar dos poblaciones distintas."
               },
               "explain": {
-                "es": "Si respondiste «unimodal», has contado un solo pico. La bimodalidad es una pista importante: a menudo indica que se han juntado dos grupos con medias distintas, y analizarlos por separado puede revelar una estructura que el resumen global oculta. Separar los grupos suele ser más informativo que describir la mezcla."
+                "es": "Has contado un solo pico. La bimodalidad es una pista importante: a menudo indica que se han juntado dos grupos con medias distintas, y analizarlos por separado puede revelar una estructura que el resumen global oculta. Separar los grupos suele ser más informativo que describir la mezcla."
               },
               "xp": 10
             },
@@ -5865,7 +5865,7 @@ export default {
                 "es": "Si ningún valor se repite, no existe moda, porque no hay un valor más frecuente que los demás. Algunos autores hablan de distribución amodal en ese caso."
               },
               "explain": {
-                "es": "Si respondiste 0, has confundido ausencia de moda con un valor numérico. La moda es el valor que más se repite, y si todos aparecen una vez no hay ninguno que destaque. Escribir 0 sería afirmar que el valor cero es el más frecuente, algo que los datos no dicen."
+                "es": "Has confundido ausencia de moda con un valor numérico. La moda es el valor que más se repite, y si todos aparecen una vez no hay ninguno que destaque. Escribir 0 sería afirmar que el valor cero es el más frecuente, algo que los datos no dicen."
               },
               "xp": 10
             },
@@ -6327,7 +6327,7 @@ export default {
                 "es": "Para una velocidad media se usa la media armónica, porque la velocidad es una razón entre distancia y tiempo y el tiempo se acumula tramo a tramo."
               },
               "explain": {
-                "es": "Si respondiste «aritmética», has tratado las velocidades como si fueran aditivas. La media correcta depende de la estructura del problema: si se recorren distancias iguales, los tiempos desiguales hacen que la armónica describa la velocidad efectiva del trayecto. Por eso el resultado depende de si los tramos son iguales en distancia o en tiempo."
+                "es": "Has tratado las velocidades como si fueran aditivas. La media correcta depende de la estructura del problema: si se recorren distancias iguales, los tiempos desiguales hacen que la armónica describa la velocidad efectiva del trayecto. Por eso el resultado depende de si los tramos son iguales en distancia o en tiempo."
               },
               "xp": 10
             },
@@ -7588,7 +7588,7 @@ export default {
                 "es": "La MAD es robusta a los outliers porque se calcula alrededor de la mediana y usa desviaciones absolutas. Un valor extremo apenas la modifica."
               },
               "explain": {
-                "es": "Si respondiste «la media», has confundido la referencia con la propiedad. La MAD toma la mediana como centro y mide distancias absolutas, sin elevar al cuadrado. Esa combinación la hace resistente a valores alejados, a diferencia de la desviación estándar."
+                "es": "Has confundido la referencia con la propiedad. La MAD toma la mediana como centro y mide distancias absolutas, sin elevar al cuadrado. Esa combinación la hace resistente a valores alejados, a diferencia de la desviación estándar. La MAD se lee en las mismas unidades que los datos, como la desviación típica."
               },
               "xp": 10
             },
@@ -7851,7 +7851,7 @@ export default {
                 "es": "Con todos los datos de la población, el divisor es N, porque no se estima la media: se calcula exactamente. No hace falta la corrección de Bessel."
               },
               "explain": {
-                "es": "Si respondiste n menos uno, has aplicado la corrección de muestra a una población completa. El divisor n menos uno compensa el sesgo de estimar la media; cuando la media es la real, ese sesgo no existe y la fórmula poblacional es la correcta."
+                "es": "Has aplicado la corrección de muestra a una población completa. El divisor n menos uno compensa el sesgo de estimar la media; cuando la media es la real, ese sesgo no existe y la fórmula poblacional es la correcta. Si tienes todos los datos, divides entre N; si tienes una muestra, entre n−1."
               },
               "xp": 10
             },
@@ -7930,7 +7930,7 @@ export default {
                 "es": "Si el tamaño es grande, la diferencia entre dividir entre n y entre n menos uno es despreciable. La corrección solo resulta relevante en muestras pequeñas."
               },
               "explain": {
-                "es": "Si respondiste «enorme», has sobreestimado el efecto de la corrección. Con 10 000 observaciones, la diferencia entre ambos divisores es de una diezmilésima. Por eso los manuales usan la fórmula muestral siempre: se aproxima a la poblacional cuando el tamaño crece."
+                "es": "Has sobreestimado el efecto de la corrección. Con 10 000 observaciones, la diferencia entre ambos divisores es de una diezmilésima. Por eso los manuales usan la fórmula muestral siempre: se aproxima a la poblacional cuando el tamaño crece. Con muestras grandes la diferencia entre n y n−1 es despreciable."
               },
               "xp": 10
             },
@@ -8204,7 +8204,7 @@ export default {
                 "es": "El percentil 50 es la mediana, porque deja el 50 % de las observaciones por debajo. Coincide también con el segundo cuartil."
               },
               "explain": {
-                "es": "Si respondiste Q1 o Q3, has elegido un cuarto en lugar de la mitad. La equivalencia entre percentil 50, segundo cuartil y mediana es una de las pocas que conviene memorizar: aparece en casi todos los informes y en las etiquetas de los gráficos."
+                "es": "Has elegido un cuarto en lugar de la mitad. La equivalencia entre percentil 50, segundo cuartil y mediana es una de las pocas que conviene memorizar: aparece en casi todos los informes y en las etiquetas de los gráficos. El percentil 50, el segundo cuartil y la mediana son el mismo valor."
               },
               "xp": 10
             },
@@ -8672,7 +8672,7 @@ export default {
                 "es": "Una curtosis positiva, medida como exceso, indica colas más pesadas que la normal: hay más probabilidad de valores extremos. La distribución tiene un pico más alto y colas largas."
               },
               "explain": {
-                "es": "Si respondiste «colas ligeras», has invertido la relación. La curtosis describe el peso de las colas más que la altura del pico: una distribución leptocúrtica concentra más casos en el centro y también más en los extremos. Ese detalle importa al evaluar riesgos."
+                "es": "Has invertido la relación. La curtosis describe el peso de las colas más que la altura del pico: una distribución leptocúrtica concentra más casos en el centro y también más en los extremos. Ese detalle importa al evaluar riesgos. Una curtosis positiva indica colas más pesadas que la normal; una negativa, más ligeras."
               },
               "xp": 10
             },
@@ -8728,7 +8728,7 @@ export default {
                 "es": "Los ingresos suelen tener asimetría positiva, porque la mayoría se concentra en valores medios y bajos mientras unos pocos muy altos forman una cola larga a la derecha."
               },
               "explain": {
-                "es": "Si respondiste «negativa», has imaginado una cola de ingresos extremadamente bajos. En la práctica el mínimo está acotado y el máximo no, de modo que la cola se extiende hacia arriba. Esa forma explica por qué la mediana describe mejor el ingreso típico."
+                "es": "Has imaginado una cola de ingresos extremadamente bajos. En la práctica el mínimo está acotado y el máximo no, de modo que la cola se extiende hacia arriba. Esa forma explica por qué la mediana describe mejor el ingreso típico."
               },
               "xp": 10
             },
@@ -8765,7 +8765,7 @@ export default {
                 "es": "La curtosis mide principalmente el peso de las colas, es decir, la probabilidad de valores extremos, más que la altura del pico. Un pico alto suele acompañarse de colas pesadas, pero no siempre."
               },
               "explain": {
-                "es": "Si respondiste «el pico», has recogido la interpretación popular pero imprecisa. Dos distribuciones pueden tener picos parecidos y colas muy distintas, y esa diferencia es la que importa en riesgo y en valores atípicos. Por eso los textos modernos describen la curtosis como una medida de colas."
+                "es": "Has recogido la interpretación popular pero imprecisa. Dos distribuciones pueden tener picos parecidos y colas muy distintas, y esa diferencia es la que importa en riesgo y en valores atípicos. Por eso los textos modernos describen la curtosis como una medida de colas."
               },
               "xp": 10
             }
@@ -9023,7 +9023,7 @@ export default {
                 "es": "Fuera de tres desviaciones queda aproximadamente el 0,3 % de los valores, porque dentro cae el 99,7 %. Es una probabilidad muy baja, aunque no nula."
               },
               "explain": {
-                "es": "Si respondiste 5 %, has mezclado el tramo de dos desviaciones. Fuera de dos desviaciones queda alrededor del 5 %; fuera de tres, solo tres décimas. Confundir ambos umbrales cambia por completo la evaluación de un suceso extremo. En control de calidad, ese 0,3 % justifica los límites de aviso de los gráficos de control."
+                "es": "Has mezclado el tramo de dos desviaciones. Fuera de dos desviaciones queda alrededor del 5 %; fuera de tres, solo tres décimas. Confundir ambos umbrales cambia por completo la evaluación de un suceso extremo. En control de calidad, ese 0,3 % justifica los límites de aviso de los gráficos de control."
               },
               "xp": 10
             }
@@ -9256,7 +9256,7 @@ export default {
                 "es": "Los bigotes llegan hasta el último valor que queda dentro de los límites de Tukey, no hasta el mínimo y el máximo absolutos. Los valores que superan esos límites se dibujan como puntos."
               },
               "explain": {
-                "es": "Si respondiste «mínimo y máximo siempre», has descrito un gráfico de rango, no un boxplot estándar. La convención de Tukey protege la lectura: si los bigotes llegaran siempre a los extremos, un solo valor anómalo estiraría el gráfico y aplastaría la caja."
+                "es": "Has descrito un gráfico de rango, no un boxplot estándar. La convención de Tukey protege la lectura: si los bigotes llegaran siempre a los extremos, un solo valor anómalo estiraría el gráfico y aplastaría la caja. Los bigotes llegan al último dato dentro de los límites de Tukey, no a los extremos."
               },
               "xp": 10
             },
@@ -9544,7 +9544,7 @@ export default {
                 "es": "Para comparar la fuerza de una relación se usa la correlación, porque está acotada entre menos uno y uno y no depende de las unidades. La covarianza solo informa de la dirección."
               },
               "explain": {
-                "es": "Si respondiste «la covarianza», has elegido una medida cuya magnitud no es comparable entre pares de variables. La correlación normaliza por las desviaciones y permite decir si una relación es fuerte o débil. Esa normalización supone relación lineal, así que también tiene límites."
+                "es": "Has elegido una medida cuya magnitud no es comparable entre pares de variables. La correlación normaliza por las desviaciones y permite decir si una relación es fuerte o débil. Esa normalización supone relación lineal, así que también tiene límites. La covarianza depende de las unidades; la correlación no."
               },
               "xp": 10
             },
@@ -10078,7 +10078,7 @@ export default {
                 "es": "Kendall es otra correlación por rangos: mide la concordancia entre pares de observaciones ordenadas. Suele dar valores algo menores que Spearman y se interpreta de forma similar."
               },
               "explain": {
-                "es": "Si respondiste «una media», has confundido una medida de asociación con un resumen de tendencia central. Kendall compara pares concordantes y discordantes, y su valor también va de menos uno a uno. La elección entre Spearman y Kendall depende del contexto y de la tradición de cada campo."
+                "es": "Has confundido una medida de asociación con un resumen de tendencia central. Kendall compara pares concordantes y discordantes, y su valor también va de menos uno a uno. La elección entre Spearman y Kendall depende del contexto y de la tradición de cada campo."
               },
               "xp": 10
             }
@@ -10284,7 +10284,7 @@ export default {
                 "es": "El intercepto es el valor esperado de Y cuando X vale cero. Puede tener sentido físico o ser una extrapolación sin significado, según el rango de datos."
               },
               "explain": {
-                "es": "Si respondiste «el cambio en Y por unidad de X», has descrito la pendiente. El intercepto indica el nivel de partida, no la tasa de cambio. Cuando cero está fuera del rango observado, su interpretación es aritmética y no sustantiva."
+                "es": "Has descrito la pendiente. El intercepto indica el nivel de partida, no la tasa de cambio. Cuando cero está fuera del rango observado, su interpretación es aritmética y no sustantiva. El intercepto es el valor predicho cuando x = 0, aunque a veces no tenga sentido físico."
               },
               "xp": 10
             },
@@ -10335,7 +10335,7 @@ export default {
                 "es": "El residuo es la diferencia entre el valor observado y el predicho por el modelo (y menos ŷ). Su signo indica si el modelo se queda corto o se pasa."
               },
               "explain": {
-                "es": "Si respondiste «predicho menos observado», has invertido el signo: el residuo se define como observado menos predicho. Esa convención importa porque los residuos positivos indican que la recta subestima. Cambiar el orden cambia el signo de todos los residuos y, con él, la lectura del diagnóstico."
+                "es": "Has invertido el signo: el residuo se define como observado menos predicho. Esa convención importa porque los residuos positivos indican que la recta subestima. Cambiar el orden cambia el signo de todos los residuos y, con él, la lectura del diagnóstico."
               },
               "xp": 10
             },
@@ -10606,7 +10606,7 @@ export default {
                 "es": "Los helados y los ahogamientos correlacionan por un confusor: el calor. El aumento de temperatura eleva el consumo de helado y también los baños, y con ellos el riesgo de ahogamiento."
               },
               "explain": {
-                "es": "Si respondiste «causalidad directa», has leído la asociación como mecanismo. Comer helado no provoca ahogamientos; ambas variables comparten una causa común. Este ejemplo es el estándar para explicar por qué la correlación no basta. Por eso conviene preguntar siempre qué variable común podría explicar ambas cosas."
+                "es": "Has leído la asociación como mecanismo. Comer helado no provoca ahogamientos; ambas variables comparten una causa común. Este ejemplo es el estándar para explicar por qué la correlación no basta. Por eso conviene preguntar siempre qué variable común podría explicar ambas cosas."
               },
               "xp": 10
             },

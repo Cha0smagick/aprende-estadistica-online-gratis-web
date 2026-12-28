@@ -1230,7 +1230,7 @@ export default {
             "es": "La limpieza de datos consume la mayor parte del tiempo de un analista, muy por encima del modelado o la presentación. Detectar duplicados, unificar formatos y tratar faltantes es trabajo previo imprescindible."
           },
           "explain": {
-            "es": "Si respondiste «modelar», has idealizado el oficio. En la práctica, los datos llegan incompletos y con definiciones inconsistentes, y sin limpieza cualquier modelo produce resultados engañosos. Reconocerlo ayuda a planificar el tiempo real de un proyecto. Planificar ese trabajo previo evita prometer plazos que la calidad del dato no permite cumplir."
+            "es": "Has idealizado el oficio. En la práctica, los datos llegan incompletos y con definiciones inconsistentes, y sin limpieza cualquier modelo produce resultados engañosos. Reconocerlo ayuda a planificar el tiempo real de un proyecto. Planificar ese trabajo previo evita prometer plazos que la calidad del dato no permite cumplir."
           },
           "xp": 10
         }

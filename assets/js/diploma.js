@@ -32,7 +32,7 @@
       doc.line(W/2-40, 40, W/2+40, 40);
       // certifies
       doc.setTextColor(230,233,239); doc.setFontSize(12);
-      doc.text("Se certifica que el portador de este documento ha completado con éxito", W/2, 52, {align:"center"});
+      doc.text("Se hace constar que el portador de este documento ha completado con éxito", W/2, 52, {align:"center"});
       doc.setTextColor(255,183,3); doc.setFont("helvetica","bold"); doc.setFontSize(22);
       doc.text(opts.title, W/2, 66, {align:"center"});
       doc.setTextColor(230,233,239); doc.setFont("helvetica","normal"); doc.setFontSize(13);
@@ -53,6 +53,7 @@
       doc.circle(W/2, 143, 9, "F");
       doc.setDrawColor(251,133,0); doc.setLineWidth(1.5); doc.circle(W/2, 143, 11, "S");
       doc.setTextColor(154,163,178); doc.setFontSize(8);
+      doc.text("Documento honorífico no oficial: no acredita estudios, título ni competencia profesional.", W/2, H-18, {align:"center"});
       doc.text("Juego responsable: aquí solo se apuesta conocimiento. Las fichas no valen dinero.", W/2, H-12, {align:"center"});
       doc.save(opts.filename||"diploma.pdf");
       window.Game.confetti();

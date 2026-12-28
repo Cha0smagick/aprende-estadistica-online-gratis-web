@@ -245,7 +245,7 @@ export default {
             "es": "El percentil 50 es la mediana, porque deja el 50 % de las observaciones por debajo. Coincide también con el segundo cuartil."
           },
           "explain": {
-            "es": "Si respondiste Q1 o Q3, has elegido un cuarto en lugar de la mitad. La equivalencia entre percentil 50, segundo cuartil y mediana es una de las pocas que conviene memorizar: aparece en casi todos los informes y en las etiquetas de los gráficos."
+            "es": "Has elegido un cuarto en lugar de la mitad. La equivalencia entre percentil 50, segundo cuartil y mediana es una de las pocas que conviene memorizar: aparece en casi todos los informes y en las etiquetas de los gráficos. El percentil 50, el segundo cuartil y la mediana son el mismo valor."
           },
           "xp": 10
         },
@@ -713,7 +713,7 @@ export default {
             "es": "Una curtosis positiva, medida como exceso, indica colas más pesadas que la normal: hay más probabilidad de valores extremos. La distribución tiene un pico más alto y colas largas."
           },
           "explain": {
-            "es": "Si respondiste «colas ligeras», has invertido la relación. La curtosis describe el peso de las colas más que la altura del pico: una distribución leptocúrtica concentra más casos en el centro y también más en los extremos. Ese detalle importa al evaluar riesgos."
+            "es": "Has invertido la relación. La curtosis describe el peso de las colas más que la altura del pico: una distribución leptocúrtica concentra más casos en el centro y también más en los extremos. Ese detalle importa al evaluar riesgos. Una curtosis positiva indica colas más pesadas que la normal; una negativa, más ligeras."
           },
           "xp": 10
         },
@@ -769,7 +769,7 @@ export default {
             "es": "Los ingresos suelen tener asimetría positiva, porque la mayoría se concentra en valores medios y bajos mientras unos pocos muy altos forman una cola larga a la derecha."
           },
           "explain": {
-            "es": "Si respondiste «negativa», has imaginado una cola de ingresos extremadamente bajos. En la práctica el mínimo está acotado y el máximo no, de modo que la cola se extiende hacia arriba. Esa forma explica por qué la mediana describe mejor el ingreso típico."
+            "es": "Has imaginado una cola de ingresos extremadamente bajos. En la práctica el mínimo está acotado y el máximo no, de modo que la cola se extiende hacia arriba. Esa forma explica por qué la mediana describe mejor el ingreso típico."
           },
           "xp": 10
         },
@@ -806,7 +806,7 @@ export default {
             "es": "La curtosis mide principalmente el peso de las colas, es decir, la probabilidad de valores extremos, más que la altura del pico. Un pico alto suele acompañarse de colas pesadas, pero no siempre."
           },
           "explain": {
-            "es": "Si respondiste «el pico», has recogido la interpretación popular pero imprecisa. Dos distribuciones pueden tener picos parecidos y colas muy distintas, y esa diferencia es la que importa en riesgo y en valores atípicos. Por eso los textos modernos describen la curtosis como una medida de colas."
+            "es": "Has recogido la interpretación popular pero imprecisa. Dos distribuciones pueden tener picos parecidos y colas muy distintas, y esa diferencia es la que importa en riesgo y en valores atípicos. Por eso los textos modernos describen la curtosis como una medida de colas."
           },
           "xp": 10
         }
@@ -1064,7 +1064,7 @@ export default {
             "es": "Fuera de tres desviaciones queda aproximadamente el 0,3 % de los valores, porque dentro cae el 99,7 %. Es una probabilidad muy baja, aunque no nula."
           },
           "explain": {
-            "es": "Si respondiste 5 %, has mezclado el tramo de dos desviaciones. Fuera de dos desviaciones queda alrededor del 5 %; fuera de tres, solo tres décimas. Confundir ambos umbrales cambia por completo la evaluación de un suceso extremo. En control de calidad, ese 0,3 % justifica los límites de aviso de los gráficos de control."
+            "es": "Has mezclado el tramo de dos desviaciones. Fuera de dos desviaciones queda alrededor del 5 %; fuera de tres, solo tres décimas. Confundir ambos umbrales cambia por completo la evaluación de un suceso extremo. En control de calidad, ese 0,3 % justifica los límites de aviso de los gráficos de control."
           },
           "xp": 10
         }
@@ -1297,7 +1297,7 @@ export default {
             "es": "Los bigotes llegan hasta el último valor que queda dentro de los límites de Tukey, no hasta el mínimo y el máximo absolutos. Los valores que superan esos límites se dibujan como puntos."
           },
           "explain": {
-            "es": "Si respondiste «mínimo y máximo siempre», has descrito un gráfico de rango, no un boxplot estándar. La convención de Tukey protege la lectura: si los bigotes llegaran siempre a los extremos, un solo valor anómalo estiraría el gráfico y aplastaría la caja."
+            "es": "Has descrito un gráfico de rango, no un boxplot estándar. La convención de Tukey protege la lectura: si los bigotes llegaran siempre a los extremos, un solo valor anómalo estiraría el gráfico y aplastaría la caja. Los bigotes llegan al último dato dentro de los límites de Tukey, no a los extremos."
           },
           "xp": 10
         },

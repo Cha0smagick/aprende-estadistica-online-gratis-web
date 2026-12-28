@@ -117,7 +117,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 12, has sumado las opciones en lugar de multiplicarlas. La suma se usa cuando las alternativas son excluyentes entre sí; aquí se eligen las tres cosas a la vez, y cada entrante se combina con cada principal y cada postre. Esa combinación produce el producto."
+            "es": "Has sumado las opciones en lugar de multiplicarlas. La suma se usa cuando las alternativas son excluyentes entre sí; aquí se eligen las tres cosas a la vez, y cada entrante se combina con cada principal y cada postre. Esa combinación produce el producto."
           }
         },
         {
@@ -155,7 +155,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 12, has sumado en lugar de multiplicar. La regla del producto cuenta pares ordenados: (1,2) y (2,1) son resultados diferentes. Esa distinción entre ordenado y no ordenado es la que separa el conteo de permutaciones del de combinaciones."
+            "es": "Has sumado en lugar de multiplicar. La regla del producto cuenta pares ordenados: (1,2) y (2,1) son resultados diferentes. Esa distinción entre ordenado y no ordenado es la que separa el conteo de permutaciones del de combinaciones. Multiplica las opciones de cada etapa: es la regla del producto."
           }
         },
         {
@@ -289,7 +289,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 36, has permitido repetir el mismo elemento. En una permutación sin repetición, el segundo lugar no puede ocuparlo el primero, y por eso el factor baja a cinco. Esa reducción progresiva es la diferencia entre permutaciones y pares con reemplazo."
+            "es": "Has permitido repetir el mismo elemento. En una permutación sin repetición, el segundo lugar no puede ocuparlo el primero, y por eso el factor baja a cinco. Esa reducción progresiva es la diferencia entre permutaciones y pares con reemplazo. Sin repetición, cada elección reduce en uno las opciones siguientes."
           }
         },
         {
@@ -327,7 +327,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 12, has multiplicado solo parte de los factores. El factorial incluye todos los enteros hasta uno, porque cada posición reduce en uno las opciones disponibles. El factorial de 0 se define como 1 para que las fórmulas de combinaciones funcionen."
+            "es": "Has multiplicado solo parte de los factores. El factorial incluye todos los enteros hasta uno, porque cada posición reduce en uno las opciones disponibles. El factorial de 0 se define como 1 para que las fórmulas de combinaciones funcionen. Un factorial multiplica todos los enteros desde n hasta 1."
           }
         },
         {
@@ -463,7 +463,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 56, has calculado permutaciones y olvidado dividir entre 2 factorial. Cada pareja se puede ordenar de dos formas, y como el orden no importa, ambas cuentan una sola vez. Esa división es la que convierte permutaciones en combinaciones."
+            "es": "Has calculado permutaciones y olvidado dividir entre 2 factorial. Cada pareja se puede ordenar de dos formas, y como el orden no importa, ambas cuentan una sola vez. Esa división es la que convierte permutaciones en combinaciones. Las combinaciones no distinguen el orden; las permutaciones sí."
           }
         },
         {
@@ -501,7 +501,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 720, has calculado permutaciones. Dividir entre 3 factorial elimina las seis formas de ordenar cada trío, porque todas representan la misma combinación. Ese factor de corrección crece rápido con el tamaño del grupo elegido. Comprobar el orden de magnitud evita confundir combinaciones con permutaciones."
+            "es": "Has calculado permutaciones. Dividir entre 3 factorial elimina las seis formas de ordenar cada trío, porque todas representan la misma combinación. Ese factor de corrección crece rápido con el tamaño del grupo elegido. Comprobar el orden de magnitud evita confundir combinaciones con permutaciones."
           }
         },
         {

@@ -259,7 +259,7 @@ export default {
             "es": "Para comparar la fuerza de una relación se usa la correlación, porque está acotada entre menos uno y uno y no depende de las unidades. La covarianza solo informa de la dirección."
           },
           "explain": {
-            "es": "Si respondiste «la covarianza», has elegido una medida cuya magnitud no es comparable entre pares de variables. La correlación normaliza por las desviaciones y permite decir si una relación es fuerte o débil. Esa normalización supone relación lineal, así que también tiene límites."
+            "es": "Has elegido una medida cuya magnitud no es comparable entre pares de variables. La correlación normaliza por las desviaciones y permite decir si una relación es fuerte o débil. Esa normalización supone relación lineal, así que también tiene límites. La covarianza depende de las unidades; la correlación no."
           },
           "xp": 10
         },
@@ -793,7 +793,7 @@ export default {
             "es": "Kendall es otra correlación por rangos: mide la concordancia entre pares de observaciones ordenadas. Suele dar valores algo menores que Spearman y se interpreta de forma similar."
           },
           "explain": {
-            "es": "Si respondiste «una media», has confundido una medida de asociación con un resumen de tendencia central. Kendall compara pares concordantes y discordantes, y su valor también va de menos uno a uno. La elección entre Spearman y Kendall depende del contexto y de la tradición de cada campo."
+            "es": "Has confundido una medida de asociación con un resumen de tendencia central. Kendall compara pares concordantes y discordantes, y su valor también va de menos uno a uno. La elección entre Spearman y Kendall depende del contexto y de la tradición de cada campo."
           },
           "xp": 10
         }
@@ -999,7 +999,7 @@ export default {
             "es": "El intercepto es el valor esperado de Y cuando X vale cero. Puede tener sentido físico o ser una extrapolación sin significado, según el rango de datos."
           },
           "explain": {
-            "es": "Si respondiste «el cambio en Y por unidad de X», has descrito la pendiente. El intercepto indica el nivel de partida, no la tasa de cambio. Cuando cero está fuera del rango observado, su interpretación es aritmética y no sustantiva."
+            "es": "Has descrito la pendiente. El intercepto indica el nivel de partida, no la tasa de cambio. Cuando cero está fuera del rango observado, su interpretación es aritmética y no sustantiva. El intercepto es el valor predicho cuando x = 0, aunque a veces no tenga sentido físico."
           },
           "xp": 10
         },
@@ -1050,7 +1050,7 @@ export default {
             "es": "El residuo es la diferencia entre el valor observado y el predicho por el modelo (y menos ŷ). Su signo indica si el modelo se queda corto o se pasa."
           },
           "explain": {
-            "es": "Si respondiste «predicho menos observado», has invertido el signo: el residuo se define como observado menos predicho. Esa convención importa porque los residuos positivos indican que la recta subestima. Cambiar el orden cambia el signo de todos los residuos y, con él, la lectura del diagnóstico."
+            "es": "Has invertido el signo: el residuo se define como observado menos predicho. Esa convención importa porque los residuos positivos indican que la recta subestima. Cambiar el orden cambia el signo de todos los residuos y, con él, la lectura del diagnóstico."
           },
           "xp": 10
         },
@@ -1321,7 +1321,7 @@ export default {
             "es": "Los helados y los ahogamientos correlacionan por un confusor: el calor. El aumento de temperatura eleva el consumo de helado y también los baños, y con ellos el riesgo de ahogamiento."
           },
           "explain": {
-            "es": "Si respondiste «causalidad directa», has leído la asociación como mecanismo. Comer helado no provoca ahogamientos; ambas variables comparten una causa común. Este ejemplo es el estándar para explicar por qué la correlación no basta. Por eso conviene preguntar siempre qué variable común podría explicar ambas cosas."
+            "es": "Has leído la asociación como mecanismo. Comer helado no provoca ahogamientos; ambas variables comparten una causa común. Este ejemplo es el estándar para explicar por qué la correlación no basta. Por eso conviene preguntar siempre qué variable común podría explicar ambas cosas."
           },
           "xp": 10
         },

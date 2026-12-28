@@ -183,7 +183,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 9 o 7, has contado mal las combinaciones. El espacio muestral incluye todos los resultados, incluso los que parecen improbables, como tres caras o tres cruces. La regla del producto es la forma rápida de contarlos sin enumerarlos."
+            "es": "Has contado mal las combinaciones. El espacio muestral incluye todos los resultados, incluso los que parecen improbables, como tres caras o tres cruces. La regla del producto es la forma rápida de contarlos sin enumerarlos. Cuenta los resultados del espacio muestral uno a uno si hace falta."
           }
         },
         {
@@ -286,7 +286,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 12, has sumado en lugar de multiplicar. La regla del producto se aplica cuando cada elección es independiente de la anterior: seis opciones para el primero y seis para el segundo dan 36 combinaciones. Sumar solo contaría los resultados de un dado por separado."
+            "es": "Has sumado en lugar de multiplicar. La regla del producto se aplica cuando cada elección es independiente de la anterior: seis opciones para el primero y seis para el segundo dan 36 combinaciones. Sumar solo contaría los resultados de un dado por separado."
           }
         }
       ]

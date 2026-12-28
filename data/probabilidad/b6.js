@@ -336,7 +336,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 5, has dado la media. La varianza de la binomial alcanza su máximo con p igual a 0,5 y disminuye hacia los extremos. Esa dependencia explica por qué una proporción cercana a cero tiene menos variabilidad. Su raíz cuadrada, la desviación, se mide en número de éxitos."
+            "es": "Has dado la media. La varianza de la binomial alcanza su máximo con p igual a 0,5 y disminuye hacia los extremos. Esa dependencia explica por qué una proporción cercana a cero tiene menos variabilidad. Su raíz cuadrada, la desviación, se mide en número de éxitos."
           }
         },
         {
@@ -477,7 +477,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 1/3, has confundido con la exponencial. En Poisson, lambda es directamente la media de eventos; en la exponencial, lambda es una tasa cuyo inverso es la media de tiempo. Confundir ambos modelos es frecuente porque comparten letra. Cambiar la unidad de exposición cambia lambda, pero no el modelo."
+            "es": "Has confundido con la exponencial. En Poisson, lambda es directamente la media de eventos; en la exponencial, lambda es una tasa cuyo inverso es la media de tiempo. Confundir ambos modelos es frecuente porque comparten letra. Cambiar la unidad de exposición cambia lambda, pero no el modelo."
           }
         },
         {
@@ -515,7 +515,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 9, has elevado la media al cuadrado. En Poisson no se aplica la relación de otras distribuciones: media y varianza son el mismo número. Esa propiedad permite comprobar si un conjunto de recuentos se ajusta al modelo. Si en los datos la varianza supera mucho la media, el modelo de Poisson no encaja."
+            "es": "Has elevado la media al cuadrado. En Poisson no se aplica la relación de otras distribuciones: media y varianza son el mismo número. Esa propiedad permite comprobar si un conjunto de recuentos se ajusta al modelo. Si en los datos la varianza supera mucho la media, el modelo de Poisson no encaja."
           }
         },
         {
@@ -553,7 +553,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 0, has supuesto que cero eventos es imposible. En Poisson, la probabilidad de cero es positiva y decrece a medida que aumenta lambda. Ese valor es la base para calcular la probabilidad de al menos un evento, que es su complemento."
+            "es": "Has supuesto que cero eventos es imposible. En Poisson, la probabilidad de cero es positiva y decrece a medida que aumenta lambda. Ese valor es la base para calcular la probabilidad de al menos un evento, que es su complemento."
           }
         }
       ]

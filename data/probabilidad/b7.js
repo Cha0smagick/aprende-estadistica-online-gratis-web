@@ -251,7 +251,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 20, has dado la diferencia sin estandarizar. La estandarización convierte cualquier normal en la normal estándar y permite usar una sola tabla. Sin ese paso, habría que tener una tabla por cada combinación de media y desviación. El resultado estandarizado se busca en la tabla y se traduce después al contexto."
+            "es": "Has dado la diferencia sin estandarizar. La estandarización convierte cualquier normal en la normal estándar y permite usar una sola tabla. Sin ese paso, habría que tener una tabla por cada combinación de media y desviación. El resultado estandarizado se busca en la tabla y se traduce después al contexto."
           }
         },
         {
@@ -411,7 +411,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 2, has dado la tasa en lugar de la media. En la exponencial, lambda mide frecuencia y la media mide tiempo: son magnitudes inversas. Confundirlas cambia por completo la interpretación del resultado. Si lambda se expresa en eventos por hora, la media se expresa en horas por evento."
+            "es": "Has dado la tasa en lugar de la media. En la exponencial, lambda mide frecuencia y la media mide tiempo: son magnitudes inversas. Confundirlas cambia por completo la interpretación del resultado. Si lambda se expresa en eventos por hora, la media se expresa en horas por evento."
           }
         },
         {

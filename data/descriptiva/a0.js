@@ -182,7 +182,7 @@ export default {
             "es": "150 cm de altura es un dato cardinal porque expresa una cantidad medible. El tercer puesto es ordinal (posición) y la nota o el color son categorías, no cantidades."
           },
           "explain": {
-            "es": "Si elegiste el tercer puesto, has confundido cantidad con posición: el ordinal indica orden, no cuánto hay. Un dato cardinal se puede sumar y promediar; un ordinal solo se puede ordenar. La distinción importa porque solo las cantidades admiten operaciones aritméticas con sentido."
+            "es": "Has confundido cantidad con posición: el ordinal indica orden, no cuánto hay. Un dato cardinal se puede sumar y promediar; un ordinal solo se puede ordenar. La distinción importa porque solo las cantidades admiten operaciones aritméticas con sentido. Ordinal y cardinal se distinguen por lo que puedes hacer con el número."
           },
           "xp": 10
         },
@@ -258,7 +258,7 @@ export default {
             "es": "Cambia el número usado para representar la cantidad, no la cantidad real. Contar manzanas y contar kilos son dos formas de medir la misma realidad con unidades distintas."
           },
           "explain": {
-            "es": "Si respondiste que cambia la cantidad real, has confundido la medida con el objeto. La realidad no depende de la unidad elegida; solo cambia el número que la representa y su escala. Por eso los informes serios declaran siempre la unidad junto al número que la acompaña."
+            "es": "Has confundido la medida con el objeto. La realidad no depende de la unidad elegida; solo cambia el número que la representa y su escala. Por eso los informes serios declaran siempre la unidad junto al número que la acompaña."
           },
           "xp": 10
         },
@@ -524,7 +524,7 @@ export default {
             "es": "0,125 equivale a 1/8, porque 1 dividido entre 8 da 0,125. El 1,25 % de la última opción es 0,0125, diez veces menor."
           },
           "explain": {
-            "es": "Si elegiste 1/4, has duplicado el valor: 1/4 es 0,25. La confusión es frecuente porque 0,125 parece cercano a 0,25, pero basta dividir para comprobar que 1/8 es la mitad de 1/4. Conocer las equivalencias básicas entre fracciones y decimales ahorra cálculos y errores."
+            "es": "Has duplicado el valor: 1/4 es 0,25. La confusión es frecuente porque 0,125 parece cercano a 0,25, pero basta dividir para comprobar que 1/8 es la mitad de 1/4. Conocer las equivalencias básicas entre fracciones y decimales ahorra cálculos y errores."
           },
           "xp": 10
         },
@@ -1493,7 +1493,7 @@ export default {
             "es": "En una tabla de datos, las columnas suelen representar variables y las filas, observaciones. Esa convención permite leer cada columna como una serie de valores de la misma característica medida en unidades distintas."
           },
           "explain": {
-            "es": "Si respondiste observaciones, has intercambiado filas y columnas. La confusión es habitual porque algunas tablas se transponen; lo importante es identificar qué representa cada eje antes de calcular. Identificar filas y columnas evita sumar magnitudes que no son comparables entre sí."
+            "es": "Has intercambiado filas y columnas. La confusión es habitual porque algunas tablas se transponen; lo importante es identificar qué representa cada eje antes de calcular. Identificar filas y columnas evita sumar magnitudes que no son comparables entre sí. Antes de calcular, di en voz alta qué representa cada fila y cada columna."
           },
           "xp": 10
         },
