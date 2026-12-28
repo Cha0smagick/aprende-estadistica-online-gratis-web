@@ -16,7 +16,7 @@ pieza,linea,turno,diametro_mm,defectuosa
 15,A,mañana,9.98,0
 16,A,mañana,9.92,0
 17,A,mañana,10.05,0
-18,A,mañana,9.82,1
+18,A,mañana,9.82,0
 19,A,mañana,9.97,0
 20,A,mañana,10.01,0
 21,A,mañana,9.95,0
@@ -184,7 +184,7 @@ pieza,linea,turno,diametro_mm,defectuosa
 183,C,tarde,10.26,1
 184,C,tarde,10.03,0
 185,C,tarde,10.16,0
-186,C,tarde,10.18,1
+186,C,tarde,10.18,0
 187,C,tarde,10.32,1
 188,C,tarde,9.88,0
 189,C,tarde,10.17,0

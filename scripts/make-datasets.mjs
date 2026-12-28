@@ -66,8 +66,8 @@ function normal(rand, mu, sd) {
   for (const l of lineas) for (const t of turnos) for (let k = 0; k < 25; k++) {
     const mu = 10 + (l === "C" ? 0.12 : 0) + (t === "noche" ? 0.06 : 0);
     const sd = l === "C" ? 0.09 : 0.06;
-    const d = normal(rand, mu, sd);
-    rows.push([id++, l, t, r2(d), Math.abs(d - 10) > 0.18 ? 1 : 0]);
+    const d = r2(normal(rand, mu, sd)); // se redondea ANTES de decidir el flag: lo publicado y la regla coinciden
+    rows.push([id++, l, t, d, Math.abs(d - 10) > 0.18 ? 1 : 0]);
   }
   fs.writeFileSync(path.join(OUT, "piezas.csv"), rows.map(r => r.join(",")).join("\n") + "\n");
 }
