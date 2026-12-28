@@ -183,7 +183,13 @@ export function coursePage({lang,base,course,totalLessons}){
       <ul>${lessons}</ul>
     </section>`;
   }
-  const embedCourse=J(pruneEn(course));
+  // solo metadatos ligeros: los ejercicios completos van en examen.json y se piden al abrir el examen
+  const courseLite = pruneEn(course);
+  for (const m of courseLite.modules) for (const l of m.lessons) {
+    l.exerciseIds = (l.exercises || []).map((e) => e.id);
+    delete l.exercises; delete l.theory; delete l.hook; delete l.example; delete l.blueprint; delete l.misconceptions; delete l.formulas;
+  }
+  const embedCourse=J(courseLite);
   return `${head({lang,title,desc,canonical:SITE_URL+"/"+lang+"/"+course.slug+"/",jsonLd,base:b,totalLessons})}
 <body>
 ${nav({lang,base,courseTitle:t(course.title,lang)})}
@@ -211,7 +217,7 @@ ${footer({lang,base:b})}
 (function(){
   if(window.Exam && window.COURSE_DATA){
     window.Exam.panel(document.getElementById("mastery-panel"), window.COURSE_DATA);
-    window.Exam.mount(document.getElementById("exam-box"), window.COURSE_DATA);
+    window.Exam.mount(document.getElementById("exam-box"), window.COURSE_DATA, () => fetch("examen.json").then((r) => r.json()));
   }
   if(window.Game && window.COURSE_DATA){
     window.Game.renderBadges(document.getElementById("badges-panel"));

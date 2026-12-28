@@ -89,9 +89,69 @@ try {
   await go(`${BASE}/es/estadistica-descriptiva/`);
   ok("consola sin excepciones en la portada de curso", exceptions.length === 0, exceptions.join(" | "));
   await ev("(() => { const b = document.querySelector('#exam-box button'); if (b) b.click(); return !!b; })()");
-  await sleep(400);
-  const n = await ev("document.querySelectorAll('#exam-box .quiz-item').length");
+  let n = 0;
+  for (let i = 0; i < 30 && n !== 20; i++) { await sleep(200); n = await ev("document.querySelectorAll('#exam-box .quiz-item').length"); }
   ok("examen monta 20 preguntas", n === 20, "n=" + n);
+
+  // Umbrales: 100 % y 80 % aprueban; 75 % y 0 % no
+  const runExam = async (correctCount) => {
+    await ev("(() => { const b = document.querySelector('#exam-box > button'); if (b) b.click(); return !!b; })()");
+    let m = 0;
+    for (let i = 0; i < 40 && m !== 20; i++) { await sleep(150); m = await ev("document.querySelectorAll('#exam-box .quiz-item').length"); }
+    if (m !== 20) return { m, status: "" };
+    const dbg = await ev(`(async (K) => {
+      try {
+        const bank = await (await fetch('examen.json')).json();
+        const byId = {}; for (const l of Object.values(bank.lessons)) for (const q of l) byId[q.id] = q;
+        const items = [...document.querySelectorAll('#exam-box .quiz-item')];
+        for (let i = 0; i < items.length; i++) {
+          const it = items[i];
+          const qid = it.querySelector('.q-prompt').id.replace(/^prompt-/, '');
+          const q = byId[qid]; const ok = i < K;
+          if (!q) return 'no-q:' + qid;
+          if (q.type === 'numeric') it.querySelector('input[type=text]').value = ok ? String(q.answer) : String(Number(q.answer) + 12345.678);
+          else if (q.type === 'short') it.querySelector('input[type=text]').value = ok ? String([].concat(q.answers || q.answer)[0]) : 'zzxx';
+          else if (q.type === 'mcq' || q.type === 'truefalse') {
+            const labels = [...it.querySelectorAll('label.choice')];
+            const right = q.type === 'truefalse' ? (q.answer ? 'Verdadero' : 'Falso') : q.choices[q.answer].es;
+            const target = ok ? labels.find((l) => l.textContent.trim() === right) : labels.find((l) => l.textContent.trim() !== right);
+            if (!target) return 'no-label:' + qid;
+            target.querySelector('input').click();
+          }
+        }
+        for (const it of items) { const b = [...it.querySelectorAll('button')].find((x) => /Comprobar|Check/.test(x.textContent)); if (b) b.click(); }
+        return 'clicked:' + items.length;
+      } catch (e) { return 'ERR:' + (e && e.message); }
+    })(${correctCount})`);
+    await sleep(300);
+    return { m, dbg, ids: await ev(`[...document.querySelectorAll("#exam-box .q-prompt")].map((p) => p.id.replace(/^prompt-/, ""))`) || [], status: await ev("(document.querySelector('#exam-box > .score-line')||{}).textContent || ''") };
+  };
+  const r100 = await runExam(20);
+  ok("examen 100 % aprueba", /100%/.test(r100.status) && /aprobado/i.test(r100.status) && !/no alcanza/i.test(r100.status), r100.dbg + " | " + r100.status);
+  const r80 = await runExam(16);
+  ok("examen 80 % aprueba", /80%/.test(r80.status) && /aprobado/i.test(r80.status) && !/no alcanza/i.test(r80.status), r80.dbg + " | " + r80.status);
+  const r75 = await runExam(15);
+  ok("examen 75 % no aprueba", /75%/.test(r75.status) && /no alcanza/i.test(r75.status), r75.status);
+  const r0 = await runExam(0);
+  ok("examen 0 % no aprueba", /0%/.test(r0.status) && /no alcanza/i.test(r0.status), r0.dbg + " | " + r0.status);
+  ok("consola sin excepciones en los intentos de examen", exceptions.length === 0, exceptions.join(" | "));
+
+  // Guardrail y reparto: dos intentos seguidos no comparten preguntas (210 en Descriptiva) y cada uno toca ≥10 lecciones
+  const startExam = async () => {
+    await ev("(() => { const b = document.querySelector('#exam-box > button'); if (b) b.click(); return !!b; })()");
+    let m = 0;
+    for (let i = 0; i < 40 && m !== 20; i++) { await sleep(150); m = await ev("document.querySelectorAll('#exam-box .quiz-item').length"); }
+    return await ev(`(async () => {
+      const bank = await (await fetch('examen.json')).json();
+      const byId = {}; for (const [lid, qs] of Object.entries(bank.lessons)) for (const q of qs) byId[q.id] = lid;
+      const ids = [...document.querySelectorAll('#exam-box .quiz-item .q-prompt')].map((p) => p.id.replace(/^prompt-/, ''));
+      return JSON.stringify({ ids, lessons: [...new Set(ids.map((id) => byId[id]))].length });
+    })()`);
+  };
+  const a1 = JSON.parse((await startExam()) || "{}"); const a0 = r0.ids || [];
+  ok("examen: 20 preguntas de al menos 10 lecciones", (a1.ids || []).length === 20 && a1.lessons >= 10, `lecciones=${a1.lessons}`);
+  const rep = (a1.ids || []).filter((id) => a0.includes(id)).length;
+  ok("examen: dos intentos seguidos no repiten pregunta", rep === 0, `repetidas=${rep}`);
 
   // 6) Portada: sin excepciones
   await go(`${BASE}/es/`);

@@ -11,7 +11,7 @@ const kb = (b) => Math.round(b / 1024 * 10) / 10;
 
 const BUDGET = {
   lessonGzKb: 25, lessonRawKb: 70,
-  anyHtmlGzKb: 80, anyHtmlRawKb: 260,
+  anyHtmlGzKb: 25, anyHtmlRawKb: 65, // portada de curso ya no embebe el banco (18,5 KB); si vuelve, falla
   exercisesIndexGzKb: 110, jsTotalGzKb: 60,
 };
 const fails = [];

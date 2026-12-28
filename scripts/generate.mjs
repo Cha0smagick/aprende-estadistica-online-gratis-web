@@ -81,6 +81,11 @@ async function main(){
     await writeFile(path.join(SITE,lang,"index.html"), render.indexPage({lang,base:"../",courses,totalLessons}));
     for(const [ci,course] of courses.entries()){
       await writeFile(path.join(SITE,lang,course.slug,"index.html"), render.coursePage({lang,base:"../../",course,totalLessons}));
+      // banco del examen fuera del HTML: se pide al abrir el examen
+      const bank={lessons:{}};
+      for(const m of course.modules) for(const l of m.lessons) if((l.exercises||[]).length)
+        bank.lessons[l.id]=l.exercises.map(e=>JSON.parse(JSON.stringify(e,(k,v)=>k==="en"?undefined:v)));
+      await writeFile(path.join(SITE,lang,course.slug,"examen.json"), JSON.stringify(bank));
       const flat=flatLessons(course);
       for(let i=0;i<flat.length;i++){
         const item=flat[i];
