@@ -208,12 +208,12 @@ export default {
             },
             {
               "id": "C0-L1-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "El censo siempre es mejor que la muestra.",
                 "en": "Census is always better than sample."
               },
-              "answer": 1,
+              "answer": false,
               "hint": {
                 "es": "Un censo también puede ejecutarse mal."
               },
@@ -221,16 +221,6 @@ export default {
                 "es": "Falso: el censo no siempre es mejor que la muestra. Un censo con subconteo, definiciones ambiguas o errores de registro puede ser peor que una muestra bien diseñada."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «verdadero», has confundido exhaustividad con exactitud. El censo elimina el error de muestreo, pero conserva los errores de medición y cobertura. Además, su coste y su lentitud pueden hacer que llegue tarde a la decisión, mientras una muestra responde a tiempo."
               }
@@ -259,12 +249,12 @@ export default {
             },
             {
               "id": "C0-L1-E5",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La muestra introduce incertidumbre.",
                 "en": "The sample introduces uncertainty."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Medir una parte deja siempre un margen de duda."
               },
@@ -272,16 +262,6 @@ export default {
                 "es": "Verdadero: la muestra introduce incertidumbre porque no se mide a toda la población, y esa incertidumbre se cuantifica con el margen de error. El censo, en cambio, no tiene error de muestreo."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene recordar que dos muestras del mismo tamaño producen resultados distintos. Esa variabilidad es la incertidumbre que la inferencia mide. Reconocerla no debilita la conclusión: la hace utilizable, porque declara cuánto puede desviarse. Esa incertidumbre es la que convierte un dato en una estimación con margen."
               }
@@ -516,12 +496,12 @@ export default {
             },
             {
               "id": "C0-L2-E4",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "El sesgo de recuerdo afecta a temas sensibles.",
                 "en": "Recall bias affects sensitive topics."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "La memoria filtra lo que conviene recordar."
               },
@@ -529,16 +509,6 @@ export default {
                 "es": "Verdadero: el sesgo de recuerdo afecta especialmente a temas sensibles, donde las personas olvidan o ajustan lo que declaran. Ese ajuste desplaza las estimaciones en la dirección socialmente aceptable."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene pensar en preguntas sobre consumo de alcohol, ejercicio o ingresos: las respuestas tienden a acercarse a lo deseable. El problema no es la sinceridad, sino el funcionamiento de la memoria y la presión social. Se mitiga con registros, ventanas cortas y anonimato."
               }
@@ -758,12 +728,12 @@ export default {
             },
             {
               "id": "C0-L3-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "El muestreo por conveniencia es aleatorio.",
                 "en": "Convenience sampling is random."
               },
-              "answer": 1,
+              "answer": false,
               "hint": {
                 "es": "Se eligen las unidades disponibles, no al azar."
               },
@@ -771,16 +741,6 @@ export default {
                 "es": "Falso: el muestreo por conveniencia no es aleatorio, porque selecciona las unidades disponibles o voluntarias. Por eso no permite calcular márgenes de error válidos."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «verdadero», has confundido comodidad con aleatoriedad. La aleatoriedad exige un procedimiento con probabilidades conocidas; la conveniencia elige lo que está a mano. Sirve para pilotos y exploración, pero no para estimar parámetros poblacionales. Llamar muestra a una selección de conveniencia es uno de los errores más frecuentes en los informes."
               }
@@ -789,74 +749,74 @@ export default {
               "id": "C0-L3-E4",
               "type": "mcq",
               "prompt": {
-                "es": "El muestreo sistemático puede fallar si la lista tiene:",
-                "en": "Systematic sampling can fail if the list has:"
+                "es": "El muestreo estratificado consiste en:",
+                "en": "Stratified sampling consists of:"
               },
               "choices": [
                 {
-                  "es": "Nombres",
-                  "en": "Names"
+                  "es": "Elegir individuos al azar sin ninguna restricción",
+                  "en": "Choosing individuals at random without restriction"
                 },
                 {
-                  "es": "Un patrón periódico",
-                  "en": "A periodic pattern"
+                  "es": "Dividir la población en grupos y muestrear dentro de cada grupo",
+                  "en": "Dividing the population into groups and sampling within each group"
                 },
                 {
-                  "es": "Números",
-                  "en": "Numbers"
+                  "es": "Tomar los diez primeros de cada lista",
+                  "en": "Taking the first ten of each list"
                 },
                 {
-                  "es": "Fechas",
-                  "en": "Dates"
+                  "es": "Entrevistar a quienes respondan primero",
+                  "en": "Interviewing whoever answers first"
                 }
               ],
               "answer": 1,
               "hint": {
-                "es": "El intervalo de selección puede coincidir con un ciclo de la lista."
+                "es": "Estrato es una capa o grupo de la población."
               },
               "solution": {
-                "es": "El muestreo sistemático puede fallar si la lista tiene un patrón periódico, porque el intervalo de selección puede alinearse con el ciclo y elegir siempre el mismo tipo de unidad."
+                "es": "El muestreo estratificado divide la población en grupos (estratos) y extrae una muestra dentro de cada uno; así garantiza que ningún grupo quede fuera y reduce el error si los estratos son homogéneos por dentro."
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «nombres», el orden alfabético no genera periodicidad relevante. El riesgo aparece cuando la lista sigue un ciclo, como turnos que se repiten cada tres filas. En ese caso, el sistema selecciona siempre el mismo turno y la muestra deja de representar el conjunto."
+                "es": "Si elegiste «elegir individuos al azar sin ninguna restricción», has descrito el muestreo aleatorio simple. Los «diez primeros» o «quien responda primero» no son azar: son muestras de conveniencia y sesgan el resultado. Y si la muestra se toma de un solo estrato, los demás estratos quedan representados por nadie."
               }
             },
             {
               "id": "C0-L3-E5",
               "type": "mcq",
               "prompt": {
-                "es": "El muestreo aleatorio simple garantiza:",
-                "en": "Simple random sampling guarantees:"
+                "es": "El muestreo por conglomerados selecciona:",
+                "en": "Cluster sampling selects:"
               },
               "choices": [
                 {
-                  "es": "Representatividad perfecta",
-                  "en": "Perfect representativeness"
+                  "es": "Individuos uno a uno de toda la población",
+                  "en": "Individuals one by one from the whole population"
                 },
                 {
-                  "es": "Igual probabilidad para cada individuo",
-                  "en": "Equal probability for each individual"
+                  "es": "Grupos completos al azar y estudia todos sus elementos",
+                  "en": "Whole groups at random and studies all their elements"
                 },
                 {
-                  "es": "Cero error",
-                  "en": "Zero error"
+                  "es": "Solo a las personas voluntarias",
+                  "en": "Only volunteers"
                 },
                 {
-                  "es": "Muestra grande",
-                  "en": "Large sample"
+                  "es": "Los valores más extremos de la lista",
+                  "en": "The most extreme values in the list"
                 }
               ],
               "answer": 1,
               "hint": {
-                "es": "Garantiza el procedimiento, no el resultado perfecto."
+                "es": "Un conglomerado es un grupo natural: un colegio, un barrio, una caja."
               },
               "solution": {
-                "es": "El muestreo aleatorio simple garantiza que cada individuo tenga la misma probabilidad de ser elegido, no que la muestra sea perfectamente representativa. La representatividad es probable, no segura."
+                "es": "El muestreo por conglomerados elige al azar grupos naturales completos (colegios, barrios, cajas) y estudia a todos sus elementos; es cómodo y barato cuando la población está dispersa."
               },
               "xp": 10,
               "explain": {
-                "es": "Si respondiste «representatividad perfecta», has convertido una garantía probabilística en una certeza. Incluso con sorteo, una muestra concreta puede desviarse por azar. Lo que el método asegura es el procedimiento, y de él se derivan los márgenes de error conocidos."
+                "es": "Si respondiste «individuos uno a uno», has descrito el muestreo aleatorio simple. El costo de los conglomerados es que los individuos de un mismo grupo se parecen entre sí y el error típico suele ser mayor para el mismo tamaño total."
               }
             }
           ]
@@ -1122,12 +1082,12 @@ export default {
             },
             {
               "id": "C0-L4-E4",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Si no conoces p, usa p=0,5 (peor caso).",
                 "en": "If you don't know p, use p=0.5 (worst case)."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Es el valor que maximiza la varianza de una proporción."
               },
@@ -1135,16 +1095,6 @@ export default {
                 "es": "Verdadero: si no se conoce la proporción se usa 0,5, porque maximiza p por uno menos p y garantiza un tamaño suficiente para cualquier valor real."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene ver el razonamiento conservador: con p igual a 0,5 el tamaño calculado es el mayor posible. Si luego la proporción real es 0,1, se habrá encuestado de más, pero nunca de menos. Esa es la lógica que hace que las encuestas de opinión usen medio punto."
               }
@@ -1319,12 +1269,12 @@ export default {
             },
             {
               "id": "C1-L1-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "El parametro es fijo (no aleatorio).",
                 "en": "The parameter is fixed (not random)."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Repetir el estudio no cambia la media real de la población."
               },
@@ -1332,16 +1282,6 @@ export default {
                 "es": "Verdadero: el parámetro es fijo, no aleatorio. Su valor no cambia al repetir el estudio; lo que cambia es el estadístico calculado en cada muestra."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene separar dos fuentes de variación. La población tiene un valor real que no se mueve; las muestras producen estimaciones distintas. Confundir ambos niveles lleva a creer que el parámetro fluctúa, cuando lo que fluctúa es la estimación."
               }
@@ -1421,12 +1361,12 @@ export default {
           "exercises": [
             {
               "id": "C1-L2-E1",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "El TCL requiere que los datos sean normales.",
                 "en": "CLT requires data to be normal."
               },
-              "answer": 1,
+              "answer": false,
               "hint": {
                 "es": "El teorema habla de la distribución de la media, no de la forma de los datos."
               },
@@ -1434,16 +1374,6 @@ export default {
                 "es": "Falso: el teorema central del límite no requiere que los datos sean normales, solo que la muestra sea suficientemente grande y las observaciones independientes con varianza finita."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «verdadero», has confundido el objeto del teorema. Lo que se vuelve aproximadamente normal es la distribución de la media, no la de los datos originales. Esa propiedad es la que permite aplicar fórmulas normales a variables tan poco normales como los ingresos o los tiempos de espera."
               }
@@ -1644,12 +1574,12 @@ export default {
             },
             {
               "id": "C1-L3-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "A mayor n, menor error estandar.",
                 "en": "Larger n gives smaller standard error."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Más datos implican un promedio más estable."
               },
@@ -1657,16 +1587,6 @@ export default {
                 "es": "Verdadero: a mayor n, menor error estándar, porque la media se vuelve más estable al promediar más observaciones. La reducción sigue la raíz del tamaño."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene recordar la fórmula: el error estándar es sigma entre raíz de n. Al crecer n, el denominador crece y el error baja. Esa mejora es real pero decreciente, y no corrige el sesgo de una muestra mal seleccionada."
               }
@@ -1783,12 +1703,12 @@ export default {
             },
             {
               "id": "C2-L1-E2",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "El parametro es aleatorio.",
                 "en": "The parameter is random."
               },
-              "answer": 1,
+              "answer": false,
               "hint": {
                 "es": "Su valor no cambia al repetir el estudio."
               },
@@ -1796,16 +1716,6 @@ export default {
                 "es": "Falso: el parámetro es fijo, no aleatorio. Lo que varía de una muestra a otra es el estadístico y, con él, el intervalo que se construye a su alrededor."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «verdadero», has trasladado la aleatoriedad del estimador al parámetro. La media poblacional es un número concreto, aunque desconocido; la media muestral cambia. Esa asimetría es la que hace necesario el intervalo: la incertidumbre está en la estimación, no en el valor real."
               }
@@ -1938,12 +1848,12 @@ export default {
             },
             {
               "id": "C2-L2-E2",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Con n grande, t approx z.",
                 "en": "With large n, t approx z."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "La corrección pierde importancia al crecer la muestra."
               },
@@ -1951,16 +1861,6 @@ export default {
                 "es": "Verdadero: con n grande, la t de Student se aproxima a la normal estándar, porque la estimación de la desviación se vuelve muy precisa. La diferencia entre ambas es despreciable a partir de unos cien casos."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene recordar que la t tiene colas más gruesas precisamente porque sigma se estima. Al aumentar n, esa estimación mejora y las colas se acercan a las de la normal. La convergencia es gradual: con 10 casos la diferencia importa, con 100 apenas."
               }
@@ -2116,12 +2016,12 @@ export default {
             },
             {
               "id": "C2-L3-E2",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Si n*phat < 5, la aproximacion normal es valida.",
                 "en": "If n*phat < 5, normal approximation is valid."
               },
-              "answer": 1,
+              "answer": false,
               "hint": {
                 "es": "La aproximación exige suficientes éxitos y suficientes fracasos esperados."
               },
@@ -2129,16 +2029,6 @@ export default {
                 "es": "Falso: si n por p hat es menor que 5, la aproximación normal no es válida y conviene usar un método exacto o la corrección de Wilson. La distribución es demasiado asimétrica y discreta."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «verdadero», has aplicado una regla sin comprobar su condición. La normal supone simetría, y con pocos éxitos esperados la distribución se concentra cerca de cero. En esos casos el intervalo de Wald puede dar límites imposibles, como proporciones negativas."
               }
@@ -2299,12 +2189,12 @@ export default {
             },
             {
               "id": "C3-L1-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Las hipotesis se eligen antes de ver los datos.",
                 "en": "Hypotheses are chosen before seeing data."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Elegirlas después convierte el contraste en una búsqueda."
               },
@@ -2312,16 +2202,6 @@ export default {
                 "es": "Verdadero: las hipótesis se eligen antes de ver los datos, para que el valor p conserve su significado. Formularlas después de observar el resultado invalida la interpretación."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene pensar en el efecto: si se elige la dirección tras ver los datos, el contraste deja de ser una prueba y se convierte en una descripción disfrazada. El preregistro y el plan de análisis existen precisamente para fijar la pregunta antes de mirar."
               }
@@ -2459,12 +2339,12 @@ export default {
             },
             {
               "id": "C3-L2-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "El p-valor es P(H0 cierta).",
                 "en": "The p-value is P(H0 true)."
               },
-              "answer": 1,
+              "answer": false,
               "hint": {
                 "es": "Es la probabilidad de los datos bajo la nula, no al contrario."
               },
@@ -2472,16 +2352,6 @@ export default {
                 "es": "Falso: el valor p no es la probabilidad de que la hipótesis nula sea cierta, sino la probabilidad de observar un resultado tan o más extremo si la nula fuera cierta. La dirección de la condicional importa."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «verdadero», has invertido la condicional. El valor p se calcula suponiendo la nula y mirando los datos; no al revés. Para obtener la probabilidad de la hipótesis haría falta una probabilidad previa, que el contraste frecuentista no incluye."
               }
@@ -2841,12 +2711,12 @@ export default {
             },
             {
               "id": "C4-L1-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Si σ es desconocida, usa la prueba z.",
                 "en": "If σ unknown, use z-test."
               },
-              "answer": 1,
+              "answer": false,
               "hint": {
                 "es": "Estimar la desviación añade incertidumbre."
               },
@@ -2854,16 +2724,6 @@ export default {
                 "es": "Falso: si la desviación es desconocida se usa la prueba t, no la z. La t tiene colas más gruesas para compensar la estimación de sigma con los mismos datos."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «verdadero», has aplicado la prueba del caso ideal a una situación real. Usar z con s produce valores p demasiado pequeños, sobre todo con muestras pequeñas, y aumenta los falsos positivos. La corrección existe porque la incertidumbre se suma."
               }
@@ -2893,12 +2753,12 @@ export default {
             },
             {
               "id": "C4-L1-E5",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La prueba z es válida con n grande (TCL) aunque los datos no sean normales.",
                 "en": "z-test is valid with large n (CLT) even if data aren't normal."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "El teorema central del límite permite la aproximación con muestras grandes."
               },
@@ -2906,16 +2766,6 @@ export default {
                 "es": "Verdadero: con n grande, la prueba z es válida aunque los datos no sean normales, porque la media muestral se aproxima a la normal por el teorema central del límite."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», has exigido normalidad de los datos cuando el supuesto se refiere a la media. Con muestras grandes, la aproximación funciona para distribuciones razonables. El límite aparece con colas muy pesadas o con datos dependientes, donde ninguna tabla salva el análisis."
               }
@@ -3167,12 +3017,12 @@ export default {
             },
             {
               "id": "C4-L2-E4",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Con n grande, t ≈ z.",
                 "en": "With large n, t ≈ z."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "La corrección pierde peso al crecer la muestra."
               },
@@ -3180,16 +3030,6 @@ export default {
                 "es": "Verdadero: con n grande, la t de Student se aproxima a la normal estándar porque la estimación de la desviación se vuelve precisa. La diferencia es despreciable a partir de unos cien casos."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene pensar en el origen de la t: sus colas más gruesas compensan la incertidumbre de estimar sigma. Al aumentar la muestra, esa incertidumbre disminuye y la distribución converge. Por eso los paquetes modernos usan t siempre: con n grande no cuesta nada."
               }
@@ -3416,12 +3256,12 @@ export default {
             },
             {
               "id": "C4-L3-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "En la práctica, Welch es preferible a pooled.",
                 "en": "In practice, Welch is preferred over pooled."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "La suposición de igualdad rara vez se cumple exactamente."
               },
@@ -3429,16 +3269,6 @@ export default {
                 "es": "Verdadero: en la práctica se prefiere Welch porque no exige igualdad de varianzas y apenas pierde potencia cuando la suposición se cumple. Es la opción robusta y recomendada."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene pensar en el coste del error: suponer varianzas iguales cuando no lo son produce valores p engañosos, sobre todo con grupos de distinto tamaño. Welch elimina esa dependencia con una corrección de grados de libertad. Con grupos desiguales, el riesgo de la suposición crece."
               }
@@ -3482,12 +3312,12 @@ export default {
             },
             {
               "id": "C4-L3-E5",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Los grupos deben ser independientes.",
                 "en": "Groups must be independent."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Cada unidad pertenece a un solo grupo."
               },
@@ -3495,16 +3325,6 @@ export default {
                 "es": "Verdadero: los grupos deben ser independientes, es decir, cada unidad pertenece a uno solo y no hay emparejamiento ni medidas repetidas. Si hay dependencia, la prueba correcta es la pareada."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene imaginar el caso de medir a la misma persona antes y después: los datos están correlacionados y tratarlos como independientes infla el error estándar. La independencia no se comprueba con una fórmula: se garantiza con el diseño."
               }
@@ -3710,12 +3530,12 @@ export default {
             },
             {
               "id": "C4-L4-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La prueba pareada es más potente que la de dos muestras independientes con emparejamiento.",
                 "en": "Paired test is more powerful than independent two-sample with pairing."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Eliminar la variabilidad entre sujetos aumenta la señal."
               },
@@ -3723,16 +3543,6 @@ export default {
                 "es": "Verdadero: la prueba pareada es más potente que la de dos muestras independientes cuando existe emparejamiento, porque la variabilidad entre unidades se cancela al restar."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene comparar los errores estándar: el de la diferencia pareada depende de la correlación entre medidas, y esa correlación reduce la varianza. Si las medidas no están correlacionadas, la ganancia desaparece y la prueba pareada no aporta nada."
               }
@@ -3762,12 +3572,12 @@ export default {
             },
             {
               "id": "C4-L4-E5",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Usar prueba de dos muestras independientes para datos pareados es un error.",
                 "en": "Using independent two-sample test for paired data is an error."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "La dependencia entre medidas invalida el error estándar."
               },
@@ -3775,16 +3585,6 @@ export default {
                 "es": "Verdadero: usar la prueba de dos muestras independientes con datos pareados es un error, porque ignora la correlación y calcula un error estándar demasiado grande, lo que reduce la potencia."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene ver el efecto: la prueba independiente trata las mediciones como si vinieran de grupos distintos, perdiendo la información del emparejamiento. El resultado es un intervalo más ancho y una mayor probabilidad de no detectar un efecto que existe."
               }
@@ -4012,12 +3812,12 @@ export default {
             },
             {
               "id": "C4-L5-E4",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Un p-valor pequeño garantiza un efecto importante.",
                 "en": "A small p-value guarantees an important effect."
               },
-              "answer": 1,
+              "answer": false,
               "hint": {
                 "es": "La significación depende del tamaño de muestra, no de la magnitud."
               },
@@ -4025,16 +3825,6 @@ export default {
                 "es": "Falso: un valor p pequeño no garantiza un efecto importante, porque con muestras grandes hasta diferencias triviales resultan significativas. El tamaño del efecto es el que informa de la magnitud."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «verdadero», has confundido detectabilidad con relevancia. El valor p responde a si el efecto es compatible con el azar; la d responde a cuánto cambia. Reportar ambos es lo que permite decidir si merece la pena intervenir. Con diez mil casos, una diferencia de décimas puede tener un p minúsculo."
               }
@@ -4212,12 +4002,12 @@ export default {
             },
             {
               "id": "C5-L1-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La condicion n*p0 >= 5 debe cumplirse.",
                 "en": "Condition n*p0 >= 5 must hold."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "La aproximación normal exige suficientes éxitos y fracasos esperados."
               },
@@ -4225,16 +4015,6 @@ export default {
                 "es": "Verdadero: la condición de que n por p0 sea al menos 5, y lo mismo para los fracasos, debe cumplirse para que la aproximación normal sea fiable. Si falla, se usa la prueba exacta."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene ver por qué: con pocos éxitos esperados, la distribución de la proporción es discreta y asimétrica, y la campana no la representa. Aplicar la fórmula en ese caso produce valores p incorrectos, sobre todo en las colas."
               }
@@ -4359,12 +4139,12 @@ export default {
             },
             {
               "id": "C5-L2-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La prueba z para dos proporciones compara p1 y p2.",
                 "en": "Two-proportion z-test compares p1 and p2."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "La nula afirma que ambas proporciones son iguales."
               },
@@ -4372,16 +4152,6 @@ export default {
                 "es": "Verdadero: la prueba z para dos proporciones compara p1 y p2 bajo la hipótesis de que son iguales. El estadístico mide cuántos errores estándar separan las proporciones observadas."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene recordar el planteamiento: la nula es la igualdad de proporciones, y la alternativa es que difieran. El contraste no compara con un valor externo, sino que evalúa si la diferencia observada es compatible con el azar del muestreo."
               }
@@ -4536,12 +4306,12 @@ export default {
             },
             {
               "id": "C6-L1-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La condicion E_i >= 5 debe cumplirse.",
                 "en": "Condition E_i >= 5 must hold."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "La aproximación chi-cuadrado exige frecuencias esperadas suficientes."
               },
@@ -4549,16 +4319,6 @@ export default {
                 "es": "Verdadero: la condición de que cada frecuencia esperada sea al menos 5 debe cumplirse para que la aproximación chi-cuadrado sea válida. Si falla, conviene agrupar categorías o usar una prueba exacta."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene ver qué ocurre con celdas pequeñas: el estadístico se vuelve discreto y su distribución se aleja de la teórica. El resultado es un valor p poco fiable, a menudo demasiado grande o demasiado pequeño según el caso."
               }
@@ -4669,8 +4429,8 @@ export default {
               "id": "C6-L2-E2",
               "type": "short",
               "prompt": {
-                "es": "H0 en la prueba de independencia:",
-                "en": "H0 in independence test:"
+                "es": "La hipótesis nula de la prueba de chi-cuadrado para dos variables categóricas afirma que:",
+                "en": "The null hypothesis of the chi-square test for two categorical variables states that:"
               },
               "hint": {
                 "es": "La nula siempre afirma ausencia de relación."
@@ -4690,12 +4450,12 @@ export default {
             },
             {
               "id": "C6-L2-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "E_ij = (fila_i x col_j)/N.",
                 "en": "E_ij = (row_i x col_j)/N."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Cada celda recibe la parte proporcional a sus márgenes."
               },
@@ -4703,16 +4463,6 @@ export default {
                 "es": "Verdadero: la frecuencia esperada de una celda es el producto de su total de fila por su total de columna, dividido entre el total general. Esa fórmula es la traducción aritmética de la independencia."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene comprobar con un ejemplo: si una fila tiene el 40 % de los casos y una columna el 25 %, bajo independencia la celda debe tener el 10 % del total. La fórmula reproduce exactamente esa proporción y por eso se usa como referencia."
               }
@@ -4918,12 +4668,12 @@ export default {
             },
             {
               "id": "C7-L1-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Hacer múltiples t-tests infla el error tipo I.",
                 "en": "Multiple t-tests inflate type I error."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Cada prueba adicional es otra oportunidad de falso positivo."
               },
@@ -4931,16 +4681,6 @@ export default {
                 "es": "Verdadero: hacer múltiples pruebas t sobre los mismos datos infla el error de tipo I, porque cada contraste añade una oportunidad de rechazar por azar. La ANOVA evita esa acumulación con una sola prueba global."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene calcularlo: con cuatro grupos hay seis comparaciones y, si todas las medias fueran iguales, la probabilidad de al menos un falso positivo al 5 % supera el 26 %. Ese efecto es la razón por la que la secuencia correcta es ANOVA primero y post-hoc después."
               }
@@ -5519,12 +5259,12 @@ export default {
             },
             {
               "id": "C7-L3-E5",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La ANOVA es robusta a violaciones leves de normalidad.",
                 "en": "ANOVA is robust to mild normality violations."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "La normalidad de los residuos, no de los datos, es lo que se supone."
               },
@@ -5532,16 +5272,6 @@ export default {
                 "es": "Verdadero: la ANOVA es razonablemente robusta a violaciones leves de normalidad, sobre todo con grupos equilibrados y tamaños moderados. El problema aparece con muestras pequeñas y valores extremos."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene recordar que el teorema central del límite también actúa sobre las medias de grupo. Con tamaños razonables, la distribución de F se aproxima a la teórica aunque los datos no sean perfectamente normales. La homocedasticidad y la independencia son más críticas."
               }
@@ -5794,12 +5524,12 @@ export default {
             },
             {
               "id": "C7-L4-E5",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Hacer pruebas t sin corrección infla el error tipo I.",
                 "en": "Unadjusted t-tests inflate type I error."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Cada prueba extra añade una oportunidad de rechazo falso."
               },
@@ -5807,16 +5537,6 @@ export default {
                 "es": "Verdadero: hacer pruebas t sin corrección infla el error de tipo I cuando se comparan varios grupos. La corrección de Bonferroni o el uso de Tukey mantienen el error global bajo control."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene cuantificarlo: con cinco comparaciones al 5 %, la probabilidad de al menos un falso positivo supera el 22 % si todas las hipótesis son nulas. El resultado global deja de tener el nivel que aparenta, y por eso el ajuste no es opcional."
               }
@@ -6082,12 +5802,12 @@ export default {
             },
             {
               "id": "C8-L1-E4",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Si el IC de la pendiente incluye 0, la pendiente es significativa.",
                 "en": "If CI for slope includes 0, slope is significant."
               },
-              "answer": 1,
+              "answer": false,
               "hint": {
                 "es": "El intervalo contiene los valores compatibles con los datos."
               },
@@ -6095,16 +5815,6 @@ export default {
                 "es": "Falso: si el intervalo de la pendiente incluye cero, la pendiente no es significativa al nivel usado, porque cero es un valor compatible con los datos. La significación exige que todo el intervalo quede de un lado."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «verdadero», has invertido la equivalencia entre intervalo y contraste. Un intervalo que cruza el cero indica que la evidencia no descarta la ausencia de relación lineal. La misma información aparece en el valor p: sería mayor que el nivel."
               }
@@ -6320,8 +6030,8 @@ export default {
               "id": "C8-L2-E3",
               "type": "short",
               "prompt": {
-                "es": "El IC para la media es para:",
-                "en": "CI for mean is for:"
+                "es": "El intervalo de confianza de la respuesta para un valor fijo de x describe:",
+                "en": "The confidence interval of the response for a fixed value of x describes:"
               },
               "hint": {
                 "es": "No describe un caso, sino el promedio en ese valor del predictor."
@@ -6341,12 +6051,12 @@ export default {
             },
             {
               "id": "C8-L2-E4",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "El intervalo de predicción siempre es más ancho que el IC.",
                 "en": "Prediction interval is always wider than CI."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "El de predicción añade un término dentro de la raíz."
               },
@@ -6354,16 +6064,6 @@ export default {
                 "es": "Verdadero: el intervalo de predicción es siempre más ancho que el de confianza, porque su error incluye el término de variabilidad individual además de la incertidumbre de la recta."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene comparar las fórmulas: la del intervalo de predicción añade un uno dentro de la raíz. Ese término nunca desaparece, ni siquiera con muestras enormes. Por eso la predicción de individuos tiene un límite de precisión que no depende del tamaño."
               }
@@ -6596,12 +6296,12 @@ export default {
             },
             {
               "id": "C8-L3-E4",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Si los residuos forman un embudo, hay heterocedasticidad.",
                 "en": "If residuals form a funnel, there's heteroscedasticity."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "La dispersión crece con el valor ajustado."
               },
@@ -6609,16 +6309,6 @@ export default {
                 "es": "Verdadero: si los residuos forman un embudo, hay heterocedasticidad, porque la varianza del error cambia con el nivel de la respuesta. Eso invalida los errores estándar calculados con varianza constante."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene ver el efecto: los intervalos serán demasiado estrechos en una zona y demasiado anchos en otra. La solución es transformar la respuesta, usar errores robustos o modelar la varianza. Ignorar el patrón produce conclusiones con precisión falsa."
               }
@@ -6868,12 +6558,12 @@ export default {
             },
             {
               "id": "C8-L4-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La multicolinealidad hace los coeficientes inestables.",
                 "en": "Multicollinearity makes coefficients unstable."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Dos predictores casi redundantes reparten su efecto."
               },
@@ -6881,16 +6571,6 @@ export default {
                 "es": "Verdadero: la multicolinealidad hace los coeficientes inestables, porque el modelo no puede separar el efecto de predictores muy correlacionados. Los errores estándar crecen y los signos pueden cambiar."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene imaginar dos variables casi idénticas: el modelo reparte su efecto de forma arbitraria y pequeños cambios en los datos alteran los coeficientes. La predicción puede seguir siendo buena, pero la interpretación individual deja de ser fiable."
               }
@@ -6920,12 +6600,12 @@ export default {
             },
             {
               "id": "C8-L4-E5",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "R² ajustado penaliza por el número de predictores.",
                 "en": "Adjusted R² penalizes for number of predictors."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "El bruto no descuenta los predictores inútiles."
               },
@@ -6933,16 +6613,6 @@ export default {
                 "es": "Verdadero: el coeficiente de determinación ajustado penaliza por el número de predictores, de modo que solo sube si la nueva variable aporta más de lo que cuesta en complejidad."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene recordar que el bruto nunca baja al añadir variables, aunque sean ruido puro. El ajustado introduce una corrección por grados de libertad y por eso puede disminuir. Esa propiedad lo hace útil para elegir entre modelos de distinto tamaño."
               }
@@ -7139,12 +6809,12 @@ export default {
             },
             {
               "id": "C9-L1-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La exploración de datos es opcional.",
                 "en": "Data exploration is optional."
               },
-              "answer": 1,
+              "answer": false,
               "hint": {
                 "es": "Es donde aparecen los valores atípicos y los cambios de definición."
               },
@@ -7152,16 +6822,6 @@ export default {
                 "es": "Falso: la exploración de datos no es opcional. Es donde se detectan valores atípicos, definiciones inconsistentes y problemas de calidad que condicionan todo el análisis posterior."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «verdadero», conviene recordar que los datos casi nunca llegan limpios. La exploración revela duplicados, faltantes y cambios de criterio que ninguna prueba detecta por sí sola. Omitirla es la forma más rápida de analizar con precisión el problema equivocado."
               }
@@ -7170,22 +6830,23 @@ export default {
               "id": "C9-L1-E4",
               "type": "short",
               "prompt": {
-                "es": "La estadística es:",
-                "en": "Statistics is:"
+                "es": "En un plan de análisis, el nivel de significación α se fija:",
+                "en": "In an analysis plan, the significance level α is fixed:"
               },
               "hint": {
-                "es": "No es una secuencia fija de pasos."
+                "es": "¿Qué momento evita elegir el umbral a conveniencia?"
               },
               "solution": {
-                "es": "La estadística es razonamiento con datos: un conjunto de criterios para describir, inferir y decidir bajo incertidumbre. No es una receta, porque cada problema exige elegir el método y justificarlo."
+                "es": "El nivel α se fija por escrito antes de mirar los datos. Si se decide después, es fácil subirlo o bajarlo según convenga al resultado, y el contraste pierde sentido."
               },
               "xp": 10,
               "answers": [
-                "razonamiento con datos",
-                "razonamiento"
+                "antes de mirar los datos",
+                "antes de ver los datos",
+                "antes de analizar los datos"
               ],
               "explain": {
-                "es": "Si respondiste «una receta», has confundido el conjunto de herramientas con su uso. Aplicar fórmulas en orden produce resultados, pero no necesariamente respuestas. La diferencia entre ambos enfoques aparece cuando los datos no encajan en el supuesto o la pregunta cambia a mitad del proyecto."
+                "es": "Si respondiste «después de ver el resultado», has permitido que el umbral dependa de los datos: eso es p-hacking. Fijar α de antemano, junto con las hipótesis y el análisis previsto, es lo que hace que un rechazo signifique algo. Un plan registrado antes del análisis también protege frente al sesgo de confirmación y deja claro qué se considerará evidencia."
               }
             },
             {
@@ -7389,12 +7050,12 @@ export default {
             },
             {
               "id": "C9-L2-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Los gráficos deben ser claros y sin engaños.",
                 "en": "Graphs should be clear and non-deceptive."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Un gráfico puede engañar con datos verdaderos."
               },
@@ -7402,16 +7063,6 @@ export default {
                 "es": "Verdadero: los gráficos deben ser claros y no engañosos, con ejes etiquetados, escalas declaradas y un periodo completo. Un gráfico correcto permite reconstruir la magnitud que representa."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene recordar que el engaño visual no requiere datos falsos: basta truncar un eje o elegir un periodo. La claridad no es estética, es una condición de validez comunicativa. Un gráfico que impide reconstruir la cifra no informa, persuade."
               }
@@ -7441,12 +7092,12 @@ export default {
             },
             {
               "id": "C9-L2-E5",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Los supuestos deben verificarse.",
                 "en": "Assumptions must be checked."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Un resultado sin diagnóstico es una promesa sin garantía."
               },
@@ -7454,16 +7105,6 @@ export default {
                 "es": "Verdadero: los supuestos deben verificarse y declararse, porque determinan si el método es aplicable y si las conclusiones son defendibles. Omitir la verificación convierte el resultado en una afirmación sin respaldo."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene pensar en un contraste aplicado a datos dependientes: el valor p es incorrecto aunque el cálculo sea impecable. La verificación de supuestos es parte del análisis, no un apéndice. Declararla permite al lector juzgar el alcance."
               }
@@ -7646,12 +7287,12 @@ export default {
             },
             {
               "id": "C9-L3-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La estadística se aprende haciendo.",
                 "en": "Statistics is learned by doing."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Nadie aprende a analizar solo leyendo."
               },
@@ -7659,16 +7300,6 @@ export default {
                 "es": "Verdadero: la estadística se aprende haciendo, porque cada conjunto de datos plantea problemas que ningún ejemplo resuelve por anticipado. La práctica con revisión es lo que convierte el conocimiento en criterio."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene recordar que los conceptos se olvidan rápido si no se aplican. La práctica produce errores, y los errores corregidos producen aprendizaje. Esa es la razón por la que el curso insiste en proyectos y no solo en ejercicios."
               }
@@ -7677,32 +7308,32 @@ export default {
               "id": "C9-L3-E4",
               "type": "short",
               "prompt": {
-                "es": "La estadística es:",
-                "en": "Statistics is:"
+                "es": "Un contraste con α = 0,05 da p = 0,03. El resultado es:",
+                "en": "A test with α = 0.05 gives p = 0.03. The result is:"
               },
               "hint": {
-                "es": "Es la misma idea del primer módulo."
+                "es": "Compara p con α."
               },
               "solution": {
-                "es": "La estadística es razonamiento con datos, no una receta. Las herramientas cambian, pero el criterio para elegirlas y para interpretar sus resultados es lo que se ha entrenado durante el curso."
+                "es": "p = 0,03 es menor que α = 0,05, así que se rechaza la hipótesis nula y el resultado se declara significativo al 5 %."
               },
               "xp": 10,
               "answers": [
-                "razonamiento con datos",
-                "razonamiento"
+                "significativo",
+                "estadisticamente significativo"
               ],
               "explain": {
-                "es": "Si respondiste «una receta», has llegado al final con la idea del principio sin revisar. La diferencia es práctica: una receta se aplica igual siempre; el razonamiento decide qué hacer cuando los datos no encajan en el supuesto o la pregunta cambia. Ese criterio es el verdadero resultado del curso."
+                "es": "Si respondiste «no significativo», has comparado al revés: se rechaza cuando p es menor que α. Significativo no significa importante: mira también el tamaño del efecto y el intervalo de confianza antes de decidir. Y recuerda que el p-valor no mide la probabilidad de que la hipótesis nula sea cierta."
               }
             },
             {
               "id": "C9-L3-E5",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Has completado el viaje de cero a hero.",
                 "en": "You've completed the zero-to-hero journey."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Has recorrido los tres cursos y sus módulos."
               },
@@ -7711,16 +7342,6 @@ export default {
               },
               "xp": 10,
               "jackpot": true,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si dudaste, conviene distinguir acreditación de competencia. Has visto los conceptos, has resuelto ejercicios y has recorrido los tres cursos. Lo que falta no es otro temario, sino práctica sostenida en problemas reales, que es lo que convierte el recorrido en oficio."
               }

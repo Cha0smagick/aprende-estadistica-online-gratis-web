@@ -251,12 +251,12 @@ export default {
         },
         {
           "id": "B8-L1-E4",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "En la ruleta europea, las apuestas estándar (pleno, color, docena) tienen la misma ventaja de la casa: 1/37.",
             "en": "In European roulette, standard bets (straight, color, dozen) have the same house edge: 1/37."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Compara la esperanza de un pleno (1/37 × 35 − 36/37) con la de un color (18/37 − 19/37)."
           },
@@ -264,16 +264,6 @@ export default {
             "es": "Verdadero: en la ruleta europea todas las apuestas estándar se calculan sobre las mismas 37 casillas y dejan la misma pérdida esperada, 1/37 (2,70 %) por euro apostado. Hay dos excepciones que conviene conocer: la apuesta de cinco números de la ruleta americana paga 6 a 1 y tiene 7,89 % de ventaja, y la regla «en prison» de algunas mesas europeas reduce la ventaja en las apuestas simples."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», probablemente pensabas en las excepciones: la apuesta de cinco números americana (0, 00, 1, 2, 3) y la regla «en prison». Para las apuestas estándar europeas (pleno, caballo, cuadro, línea, color, par/impar, docena, columna) los pagos compensan la probabilidad y la ventaja es la misma: 1/37."
           }
@@ -563,12 +553,12 @@ export default {
         },
         {
           "id": "B8-L2-E5",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "7 es el resultado más probable con dos dados.",
             "en": "7 is the most likely result with two dice."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Es la suma con más combinaciones posibles."
           },
@@ -576,16 +566,6 @@ export default {
             "es": "Verdadero: el siete es el resultado más probable con dos dados, porque se puede formar de seis maneras distintas sobre 36 pares posibles."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», probablemente pensaste que todos los resultados son igual de probables. No lo son: la suma de dos dados se concentra en el centro. Esa distribución triangular es la base de todos los cálculos del craps. Las sumas centrales concentran la probabilidad y las extremas casi no aparecen."
           }
@@ -732,12 +712,12 @@ export default {
       "exercises": [
         {
           "id": "B8-L3-E1",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La martingala hace justo un juego desfavorable.",
             "en": "Martingale makes an unfavorable game fair."
           },
-          "answer": 1,
+          "answer": false,
           "hint": {
             "es": "Duplicar la apuesta no cambia la esperanza de cada jugada."
           },
@@ -745,16 +725,6 @@ export default {
             "es": "Falso: la martingala no convierte un juego desfavorable en justo, porque cada apuesta mantiene su esperanza negativa. Solo redistribuye los resultados: muchas ganancias pequeñas y alguna pérdida enorme."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «verdadero», has confundido cambiar la secuencia con cambiar la esperanza. La esperanza de la suma es la suma de esperanzas, y todas son negativas. Ninguna estrategia de apuestas puede alterar el valor esperado de un juego individual. La esperanza es lineal: promediar estrategias no cambia el signo de cada jugada."
           }
@@ -784,12 +754,12 @@ export default {
         },
         {
           "id": "B8-L3-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Con EV negativo y capital finito, la ruina es casi segura.",
             "en": "With negative EV and finite capital, ruin is almost certain."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Una caminata aleatoria con deriva negativa termina en cero."
           },
@@ -797,16 +767,6 @@ export default {
             "es": "Verdadero: con esperanza negativa y capital finito, la ruina es casi segura a largo plazo. La probabilidad de durar indefinidamente es nula."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», has confiado en que una racha favorable puede sostener la banca. La teoría de la ruina del jugador demuestra lo contrario: la deriva negativa acaba imponiéndose. No es una opinión moral, es una consecuencia matemática. Es el mismo principio que explica por qué la casa no necesita trucos."
           }
@@ -1163,12 +1123,12 @@ export default {
         },
         {
           "id": "B8-L4-E5",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Un RTP alto garantiza ganar a corto plazo.",
             "en": "High RTP guarantees short-term wins."
           },
-          "answer": 1,
+          "answer": false,
           "hint": {
             "es": "El retorno es una propiedad del largo plazo."
           },
@@ -1176,16 +1136,6 @@ export default {
             "es": "Falso: un RTP alto no garantiza ganar a corto plazo, porque en pocas jugadas el azar domina el resultado. El retorno describe el comportamiento esperado en millones de tiradas."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «verdadero», has aplicado una propiedad de largo plazo a una sesión corta. Un juego con 99 % de retorno puede hacer perder en una noche, y uno con 90 % puede hacer ganar. La diferencia aparece solo cuando se acumulan muchas jugadas."
           }
@@ -1323,12 +1273,12 @@ export default {
       "exercises": [
         {
           "id": "B8-L5-E1",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Todo juego de casino tiene EV negativo para el jugador.",
             "en": "Every casino game has negative EV for the player."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "El margen del casino se construye en las reglas."
           },
@@ -1336,28 +1286,18 @@ export default {
             "es": "Verdadero: todo juego de casino tiene esperanza negativa para el jugador, porque el margen se incorpora en las reglas y en los pagos. Esa es la fuente de ingresos de la casa."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene pensar en el blackjack con estrategia óptima: incluso allí la ventaja está del lado de la casa, salvo condiciones excepcionales. La excepción no cambia la regla, y reconocerla evita ilusiones sobre ganar a largo plazo. El margen se reparte en cada apuesta y se acumula con el volumen de juego."
           }
         },
         {
           "id": "B8-L5-E2",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La martingala cambia el EV a positivo.",
             "en": "Martingale changes EV to positive."
           },
-          "answer": 1,
+          "answer": false,
           "hint": {
             "es": "Ninguna secuencia de apuestas altera la esperanza de cada jugada."
           },
@@ -1365,16 +1305,6 @@ export default {
             "es": "Falso: la martingala no cambia la esperanza de cada apuesta, solo su distribución. El valor esperado sigue siendo negativo y, con capital finito, la ruina es casi segura."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «verdadero», has confundido cambiar la secuencia con cambiar la probabilidad. La esperanza de una suma es la suma de las esperanzas, y todas las jugadas tienen la misma esperanza negativa. Ninguna estrategia puede transformar eso. Cambiar el tamaño de las apuestas no altera la esperanza de cada una."
           }
@@ -1455,12 +1385,12 @@ export default {
         },
         {
           "id": "B8-L5-E5",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "A largo plazo, en un juego con EV negativo, pierdes.",
             "en": "Long-term, in a negative-EV game, you lose."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "La deriva negativa se impone con muchas repeticiones."
           },
@@ -1468,16 +1398,6 @@ export default {
             "es": "Verdadero: a largo plazo, en un juego con esperanza negativa, la pérdida es lo esperado. El azar puede dar rachas favorables, pero su efecto se diluye al acumular jugadas."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», has generalizado una racha a una tendencia. La ley de los grandes números hace que la frecuencia se acerque a la probabilidad, y con margen negativo eso significa perder de forma sostenida. La conclusión no depende de la suerte, sino de la estructura del juego."
           }

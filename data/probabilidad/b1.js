@@ -167,12 +167,12 @@ export default {
         },
         {
           "id": "B1-L1-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "P(A union B)=P(A)+P(B) siempre.",
             "en": "P(A union B)=P(A)+P(B) always."
           },
-          "answer": 1,
+          "answer": false,
           "hint": {
             "es": "La suma directa solo vale cuando no hay resultados compartidos."
           },
@@ -180,16 +180,6 @@ export default {
             "es": "Falso: la probabilidad de la unión es la suma de probabilidades solo cuando los eventos son disjuntos. Si se solapan, hay que restar la intersección."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «verdadero», has omitido la condición de exclusividad. Dos eventos pueden compartir resultados, y en ese caso la suma directa cuenta dos veces lo compartido. La fórmula general incluye la resta precisamente para corregir ese doble conteo. La condición de disjunción no es un detalle: cambia el resultado del cálculo."
           }
@@ -308,12 +298,12 @@ export default {
         },
         {
           "id": "B1-L2-E2",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Disjunto e independiente son lo mismo.",
             "en": "Disjoint and independent are the same."
           },
-          "answer": 1,
+          "answer": false,
           "hint": {
             "es": "Dos eventos disjuntos no pueden ocurrir a la vez."
           },
@@ -321,16 +311,6 @@ export default {
             "es": "Falso: disjunto e independiente no son lo mismo. Dos eventos disjuntos no pueden ocurrir simultáneamente, mientras que dos independientes pueden, y conocer uno no cambia la probabilidad del otro."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «verdadero», has confundido exclusión con falta de influencia. De hecho, dos eventos disjuntos con probabilidad positiva son dependientes: si ocurre uno, el otro queda descartado. La independencia describe ausencia de información, no incompatibilidad. De hecho, dos disjuntos con probabilidad positiva son dependientes por definición."
           }

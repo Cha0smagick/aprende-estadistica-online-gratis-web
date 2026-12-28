@@ -654,7 +654,7 @@ export default {
           "id": "A4-L3-E1",
           "type": "numeric",
           "prompt": {
-            "es": "CV: s=6, media=30.",
+            "es": "Coeficiente de variación (en tanto por uno, no en %): s=6, media=30.",
             "en": "CV: s=6, mean=30."
           },
           "answer": 0.2,

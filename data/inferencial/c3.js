@@ -128,12 +128,12 @@ export default {
         },
         {
           "id": "C3-L1-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Las hipotesis se eligen antes de ver los datos.",
             "en": "Hypotheses are chosen before seeing data."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Elegirlas después convierte el contraste en una búsqueda."
           },
@@ -141,16 +141,6 @@ export default {
             "es": "Verdadero: las hipótesis se eligen antes de ver los datos, para que el valor p conserve su significado. Formularlas después de observar el resultado invalida la interpretación."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene pensar en el efecto: si se elige la dirección tras ver los datos, el contraste deja de ser una prueba y se convierte en una descripción disfrazada. El preregistro y el plan de análisis existen precisamente para fijar la pregunta antes de mirar."
           }
@@ -288,12 +278,12 @@ export default {
         },
         {
           "id": "C3-L2-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "El p-valor es P(H0 cierta).",
             "en": "The p-value is P(H0 true)."
           },
-          "answer": 1,
+          "answer": false,
           "hint": {
             "es": "Es la probabilidad de los datos bajo la nula, no al contrario."
           },
@@ -301,16 +291,6 @@ export default {
             "es": "Falso: el valor p no es la probabilidad de que la hipótesis nula sea cierta, sino la probabilidad de observar un resultado tan o más extremo si la nula fuera cierta. La dirección de la condicional importa."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «verdadero», has invertido la condicional. El valor p se calcula suponiendo la nula y mirando los datos; no al revés. Para obtener la probabilidad de la hipótesis haría falta una probabilidad previa, que el contraste frecuentista no incluye."
           }

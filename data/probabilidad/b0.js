@@ -211,12 +211,12 @@ export default {
         },
         {
           "id": "B0-L1-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Un evento es un subconjunto del espacio muestral.",
             "en": "An event is a subset of the sample space."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Piensa en la definición de evento."
           },
@@ -224,16 +224,6 @@ export default {
             "es": "Verdadero: un evento es un subconjunto del espacio muestral, es decir, una colección de resultados posibles. Puede contener uno, varios o ninguno."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene recordar que los eventos se definen por comprensión sobre el espacio: «sacar par» o «que llueva mañana» son subconjuntos. Esa definición permite usar las operaciones de conjuntos —unión, intersección y complemento— para combinar eventos. Los eventos vacío y total también son subconjuntos, aunque parezcan casos límite."
           }

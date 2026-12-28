@@ -233,12 +233,12 @@ export default {
             },
             {
               "id": "B0-L1-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Un evento es un subconjunto del espacio muestral.",
                 "en": "An event is a subset of the sample space."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Piensa en la definición de evento."
               },
@@ -246,16 +246,6 @@ export default {
                 "es": "Verdadero: un evento es un subconjunto del espacio muestral, es decir, una colección de resultados posibles. Puede contener uno, varios o ninguno."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene recordar que los eventos se definen por comprensión sobre el espacio: «sacar par» o «que llueva mañana» son subconjuntos. Esa definición permite usar las operaciones de conjuntos —unión, intersección y complemento— para combinar eventos. Los eventos vacío y total también son subconjuntos, aunque parezcan casos límite."
               }
@@ -494,12 +484,12 @@ export default {
             },
             {
               "id": "B1-L1-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "P(A union B)=P(A)+P(B) siempre.",
                 "en": "P(A union B)=P(A)+P(B) always."
               },
-              "answer": 1,
+              "answer": false,
               "hint": {
                 "es": "La suma directa solo vale cuando no hay resultados compartidos."
               },
@@ -507,16 +497,6 @@ export default {
                 "es": "Falso: la probabilidad de la unión es la suma de probabilidades solo cuando los eventos son disjuntos. Si se solapan, hay que restar la intersección."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «verdadero», has omitido la condición de exclusividad. Dos eventos pueden compartir resultados, y en ese caso la suma directa cuenta dos veces lo compartido. La fórmula general incluye la resta precisamente para corregir ese doble conteo. La condición de disjunción no es un detalle: cambia el resultado del cálculo."
               }
@@ -635,12 +615,12 @@ export default {
             },
             {
               "id": "B1-L2-E2",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Disjunto e independiente son lo mismo.",
                 "en": "Disjoint and independent are the same."
               },
-              "answer": 1,
+              "answer": false,
               "hint": {
                 "es": "Dos eventos disjuntos no pueden ocurrir a la vez."
               },
@@ -648,16 +628,6 @@ export default {
                 "es": "Falso: disjunto e independiente no son lo mismo. Dos eventos disjuntos no pueden ocurrir simultáneamente, mientras que dos independientes pueden, y conocer uno no cambia la probabilidad del otro."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «verdadero», has confundido exclusión con falta de influencia. De hecho, dos eventos disjuntos con probabilidad positiva son dependientes: si ocurre uno, el otro queda descartado. La independencia describe ausencia de información, no incompatibilidad. De hecho, dos disjuntos con probabilidad positiva son dependientes por definición."
               }
@@ -1345,12 +1315,12 @@ export default {
             },
             {
               "id": "B3-L1-E2",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La suma de las ramas de un nodo es 1.",
                 "en": "Sum of branches at a node is 1."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Desde un nodo se cubren todas las alternativas posibles."
               },
@@ -1358,16 +1328,6 @@ export default {
                 "es": "Verdadero: las ramas que salen de un nodo representan alternativas exhaustivas y excluyentes, así que sus probabilidades suman uno. Esa comprobación detecta errores al construir el árbol."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene pensar en el nodo inicial: desde él se despliegan todos los resultados posibles de la primera etapa, sin solaparse. Si la suma no da uno, falta una rama o alguna probabilidad está mal calculada. Es la misma comprobación que se hace con las frecuencias de una tabla."
               }
@@ -1508,12 +1468,12 @@ export default {
             },
             {
               "id": "B3-L2-E2",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Una particion cubre todo el espacio muestral.",
                 "en": "A partition covers the whole sample space."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Sus partes no se solapan y juntas forman el todo."
               },
@@ -1521,16 +1481,6 @@ export default {
                 "es": "Verdadero: una partición cubre todo el espacio muestral con partes disjuntas entre sí. Esa propiedad es la que permite descomponer la probabilidad total en casos."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene recordar la definición: los sucesos de una partición son incompatibles y su unión es el espacio completo. Si falta una parte o se solapan, la suma de probabilidades no da uno y el teorema de la probabilidad total deja de aplicarse."
               }
@@ -1685,12 +1635,12 @@ export default {
             },
             {
               "id": "B4-L1-E2",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Bayes actualiza la creencia con evidencia.",
                 "en": "Bayes updates belief with evidence."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "El prior se actualiza con la verosimilitud de los datos."
               },
@@ -1698,16 +1648,6 @@ export default {
                 "es": "Verdadero: Bayes actualiza la creencia inicial con la evidencia observada y produce una creencia posterior. Cada dato nuevo vuelve a actualizar el resultado anterior."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene recordar la estructura: prior, verosimilitud y posterior. La evidencia no sustituye la creencia previa, la modifica en proporción a cuán compatible es con cada hipótesis. Esa actualización repetida es lo que hace útil el enfoque en series de datos."
               }
@@ -1813,8 +1753,8 @@ export default {
               "id": "B4-L2-E1",
               "type": "short",
               "prompt": {
-                "es": "La sensibilidad es:",
-                "en": "Sensitivity is:"
+                "es": "La probabilidad de dar positivo entre los enfermos es:",
+                "en": "The probability of testing positive among the sick is:"
               },
               "hint": {
                 "es": "Entre los enfermos, ¿cuántos dan positivo?"
@@ -1837,8 +1777,8 @@ export default {
               "id": "B4-L2-E2",
               "type": "short",
               "prompt": {
-                "es": "La especificidad es:",
-                "en": "Specificity is:"
+                "es": "La probabilidad de dar negativo entre los sanos es:",
+                "en": "The probability of testing negative among the healthy is:"
               },
               "hint": {
                 "es": "Entre los sanos, ¿cuántos dan negativo?"
@@ -1859,12 +1799,12 @@ export default {
             },
             {
               "id": "B4-L2-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "El VPP aumenta con la prevalencia.",
                 "en": "PPV increases with prevalence."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Con más enfermos en la población, un positivo es más probablemente verdadero."
               },
@@ -1872,16 +1812,6 @@ export default {
                 "es": "Verdadero: el valor predictivo positivo aumenta con la prevalencia, porque hay más casos reales entre los que dan positivo. La sensibilidad y la especificidad no cambian; el VPP sí."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene ver el mecanismo: con prevalencia baja, la mayoría de los positivos son falsos positivos. Al aumentar la prevalencia, el mismo test encuentra más casos verdaderos y el VPP sube. Por eso los cribados se dirigen a grupos de riesgo."
               }
@@ -2021,12 +1951,12 @@ export default {
             },
             {
               "id": "B5-L1-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Una v.a. es una funcion del espacio muestral a los reales.",
                 "en": "A r.v. is a function from sample space to reals."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Asigna un número a cada resultado del experimento."
               },
@@ -2034,16 +1964,6 @@ export default {
                 "es": "Verdadero: una variable aleatoria es una función que asigna un número real a cada resultado del espacio muestral. Esa traducción permite operar matemáticamente con los resultados."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene ver un ejemplo: al lanzar dos dados, la suma es una función que lleva cada par a un número. La variable aleatoria no es el resultado, sino la regla que lo convierte en número para poder calcular esperanzas y varianzas."
               }
@@ -2169,12 +2089,12 @@ export default {
             },
             {
               "id": "B5-L2-E2",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La suma de p(x) sobre todos los x es 1.",
                 "en": "Sum of p(x) over all x is 1."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Es la misma condición que en una tabla de frecuencias relativas."
               },
@@ -2182,16 +2102,6 @@ export default {
                 "es": "Verdadero: la suma de las probabilidades de todos los valores posibles es 1, porque cubren todo el espacio muestral sin solaparse."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene recordar que la función de probabilidad reparte una unidad entre los valores posibles. Si la suma no da uno, falta algún valor o hay un error de cálculo. Es la primera comprobación que se hace al construir un modelo discreto."
               }
@@ -2572,12 +2482,12 @@ export default {
             },
             {
               "id": "B5-L4-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Var(X+Y)=Var(X)+Var(Y) siempre.",
                 "en": "Var(X+Y)=Var(X)+Var(Y) always."
               },
-              "answer": 1,
+              "answer": false,
               "hint": {
                 "es": "Piensa en dos variables que se compensan entre sí."
               },
@@ -2585,16 +2495,6 @@ export default {
                 "es": "Falso: la varianza de la suma es la suma de varianzas solo si las variables son independientes o tienen covarianza nula. En general aparece el término de covarianza."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «verdadero», has olvidado la covarianza. Si dos variables se mueven en direcciones opuestas, la suma puede tener menos varianza que cada una por separado. La fórmula completa incluye el doble de la covarianza, y ese término es esencial en finanzas y en diseños experimentales."
               }
@@ -2771,12 +2671,12 @@ export default {
             },
             {
               "id": "B6-L1-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La binomial es suma de Bernoullis independientes.",
                 "en": "Binomial is sum of independent Bernoullis."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Suma n ensayos con la misma probabilidad de éxito."
               },
@@ -2784,16 +2684,6 @@ export default {
                 "es": "Verdadero: una binomial es la suma de n Bernoullis independientes con la misma probabilidad de éxito. Esa descomposición explica su media y su varianza."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene ver el mecanismo: cada ensayo aporta un cero o un uno, y la suma cuenta los éxitos. Como las esperanzas y varianzas se suman con independencia, la media resulta n por p y la varianza n por p por uno menos p."
               }
@@ -3292,12 +3182,12 @@ export default {
             },
             {
               "id": "B6-L4-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "En la hipergeometrica las extracciones son dependientes.",
                 "en": "In hypergeometric draws are dependent."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Al no devolver la bola, la composición cambia."
               },
@@ -3305,16 +3195,6 @@ export default {
                 "es": "Verdadero: en la hipergeométrica las extracciones son dependientes, porque cada extracción modifica la composición de la población y, con ella, la probabilidad de la siguiente."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene imaginar una urna con tres bolas rojas y dos azules: la probabilidad de roja en la segunda extracción depende de lo que salió en la primera. Esa dependencia es la que distingue el modelo hipergeométrico del binomial."
               }
@@ -3409,12 +3289,12 @@ export default {
           "exercises": [
             {
               "id": "B7-L1-E1",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "P(X=x) = 0 para una variable continua.",
                 "en": "P(X=x) = 0 for a continuous variable."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "La probabilidad de un punto aislado es una integral de área cero."
               },
@@ -3422,16 +3302,6 @@ export default {
                 "es": "Verdadero: en una variable continua, la probabilidad de un valor exacto es cero. Solo tienen probabilidad positiva los intervalos, porque el área de un punto es nula."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene ver la consecuencia práctica: preguntar por la probabilidad de medir exactamente 70,000 kilos no tiene sentido operativo. Se calculan probabilidades de rangos. Esa diferencia con las variables discretas es la razón de usar densidades y no funciones de probabilidad."
               }
@@ -3440,8 +3310,8 @@ export default {
               "id": "B7-L1-E2",
               "type": "short",
               "prompt": {
-                "es": "La densidad f(x) es:",
-                "en": "Density f(x) is:"
+                "es": "La función f(x) de una variable continua es:",
+                "en": "The function f(x) of a continuous variable is:"
               },
               "hint": {
                 "es": "Hay que integrarla para obtener probabilidad."
@@ -3461,12 +3331,12 @@ export default {
             },
             {
               "id": "B7-L1-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La integral de f(x) sobre todo R es 1.",
                 "en": "Integral of f(x) over all R is 1."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Toda la probabilidad se reparte sobre la recta real."
               },
@@ -3474,16 +3344,6 @@ export default {
                 "es": "Verdadero: la integral de la densidad sobre toda la recta real es 1, porque cubre todos los resultados posibles sin solaparse."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene recordar la analogía con la función de probabilidad discreta: allí las probabilidades suman uno; aquí la densidad integra uno. Es la misma condición de exhaustividad expresada con integrales en lugar de sumas. Es la misma condición que exige que las probabilidades discretas sumen uno."
               }
@@ -3624,12 +3484,12 @@ export default {
             },
             {
               "id": "B7-L2-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La tabla Z da P(Z<=z).",
                 "en": "Z-table gives P(Z<=z)."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "La tabla acumula de izquierda a derecha."
               },
@@ -3637,16 +3497,6 @@ export default {
                 "es": "Verdadero: la tabla Z proporciona la probabilidad acumulada hasta z, es decir, el área a la izquierda. Para colas derechas se usa el complemento."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene recordar que la tabla acumulada es la forma estándar de publicar la normal. Para calcular una probabilidad mayor que z hay que restar de uno, y para un intervalo se restan dos acumuladas. Esa mecánica explica la mayoría de los errores de cálculo con tablas."
               }
@@ -3809,12 +3659,12 @@ export default {
             },
             {
               "id": "B7-L3-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La exponencial tiene la propiedad sin memoria.",
                 "en": "Exponential has the memoryless property."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "El tiempo ya esperado no cambia la espera restante."
               },
@@ -3822,16 +3672,6 @@ export default {
                 "es": "Verdadero: la exponencial tiene la propiedad sin memoria, de modo que la probabilidad de esperar más no depende del tiempo ya transcurrido. Esa propiedad la hace adecuada para procesos sin desgaste."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene compararlo con la vida de una persona o de una pieza: allí el desgaste hace que la espera restante dependa de la edad. La exponencial supone ausencia de desgaste, y por eso modela tiempos entre eventos independientes, no duraciones con envejecimiento."
               }
@@ -4093,12 +3933,12 @@ export default {
             },
             {
               "id": "B8-L1-E4",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "En la ruleta europea, las apuestas estándar (pleno, color, docena) tienen la misma ventaja de la casa: 1/37.",
                 "en": "In European roulette, standard bets (straight, color, dozen) have the same house edge: 1/37."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Compara la esperanza de un pleno (1/37 × 35 − 36/37) con la de un color (18/37 − 19/37)."
               },
@@ -4106,16 +3946,6 @@ export default {
                 "es": "Verdadero: en la ruleta europea todas las apuestas estándar se calculan sobre las mismas 37 casillas y dejan la misma pérdida esperada, 1/37 (2,70 %) por euro apostado. Hay dos excepciones que conviene conocer: la apuesta de cinco números de la ruleta americana paga 6 a 1 y tiene 7,89 % de ventaja, y la regla «en prison» de algunas mesas europeas reduce la ventaja en las apuestas simples."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», probablemente pensabas en las excepciones: la apuesta de cinco números americana (0, 00, 1, 2, 3) y la regla «en prison». Para las apuestas estándar europeas (pleno, caballo, cuadro, línea, color, par/impar, docena, columna) los pagos compensan la probabilidad y la ventaja es la misma: 1/37."
               }
@@ -4405,12 +4235,12 @@ export default {
             },
             {
               "id": "B8-L2-E5",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "7 es el resultado más probable con dos dados.",
                 "en": "7 is the most likely result with two dice."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Es la suma con más combinaciones posibles."
               },
@@ -4418,16 +4248,6 @@ export default {
                 "es": "Verdadero: el siete es el resultado más probable con dos dados, porque se puede formar de seis maneras distintas sobre 36 pares posibles."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», probablemente pensaste que todos los resultados son igual de probables. No lo son: la suma de dos dados se concentra en el centro. Esa distribución triangular es la base de todos los cálculos del craps. Las sumas centrales concentran la probabilidad y las extremas casi no aparecen."
               }
@@ -4574,12 +4394,12 @@ export default {
           "exercises": [
             {
               "id": "B8-L3-E1",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La martingala hace justo un juego desfavorable.",
                 "en": "Martingale makes an unfavorable game fair."
               },
-              "answer": 1,
+              "answer": false,
               "hint": {
                 "es": "Duplicar la apuesta no cambia la esperanza de cada jugada."
               },
@@ -4587,16 +4407,6 @@ export default {
                 "es": "Falso: la martingala no convierte un juego desfavorable en justo, porque cada apuesta mantiene su esperanza negativa. Solo redistribuye los resultados: muchas ganancias pequeñas y alguna pérdida enorme."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «verdadero», has confundido cambiar la secuencia con cambiar la esperanza. La esperanza de la suma es la suma de esperanzas, y todas son negativas. Ninguna estrategia de apuestas puede alterar el valor esperado de un juego individual. La esperanza es lineal: promediar estrategias no cambia el signo de cada jugada."
               }
@@ -4626,12 +4436,12 @@ export default {
             },
             {
               "id": "B8-L3-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Con EV negativo y capital finito, la ruina es casi segura.",
                 "en": "With negative EV and finite capital, ruin is almost certain."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Una caminata aleatoria con deriva negativa termina en cero."
               },
@@ -4639,16 +4449,6 @@ export default {
                 "es": "Verdadero: con esperanza negativa y capital finito, la ruina es casi segura a largo plazo. La probabilidad de durar indefinidamente es nula."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», has confiado en que una racha favorable puede sostener la banca. La teoría de la ruina del jugador demuestra lo contrario: la deriva negativa acaba imponiéndose. No es una opinión moral, es una consecuencia matemática. Es el mismo principio que explica por qué la casa no necesita trucos."
               }
@@ -5005,12 +4805,12 @@ export default {
             },
             {
               "id": "B8-L4-E5",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Un RTP alto garantiza ganar a corto plazo.",
                 "en": "High RTP guarantees short-term wins."
               },
-              "answer": 1,
+              "answer": false,
               "hint": {
                 "es": "El retorno es una propiedad del largo plazo."
               },
@@ -5018,16 +4818,6 @@ export default {
                 "es": "Falso: un RTP alto no garantiza ganar a corto plazo, porque en pocas jugadas el azar domina el resultado. El retorno describe el comportamiento esperado en millones de tiradas."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «verdadero», has aplicado una propiedad de largo plazo a una sesión corta. Un juego con 99 % de retorno puede hacer perder en una noche, y uno con 90 % puede hacer ganar. La diferencia aparece solo cuando se acumulan muchas jugadas."
               }
@@ -5165,12 +4955,12 @@ export default {
           "exercises": [
             {
               "id": "B8-L5-E1",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Todo juego de casino tiene EV negativo para el jugador.",
                 "en": "Every casino game has negative EV for the player."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "El margen del casino se construye en las reglas."
               },
@@ -5178,28 +4968,18 @@ export default {
                 "es": "Verdadero: todo juego de casino tiene esperanza negativa para el jugador, porque el margen se incorpora en las reglas y en los pagos. Esa es la fuente de ingresos de la casa."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene pensar en el blackjack con estrategia óptima: incluso allí la ventaja está del lado de la casa, salvo condiciones excepcionales. La excepción no cambia la regla, y reconocerla evita ilusiones sobre ganar a largo plazo. El margen se reparte en cada apuesta y se acumula con el volumen de juego."
               }
             },
             {
               "id": "B8-L5-E2",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La martingala cambia el EV a positivo.",
                 "en": "Martingale changes EV to positive."
               },
-              "answer": 1,
+              "answer": false,
               "hint": {
                 "es": "Ninguna secuencia de apuestas altera la esperanza de cada jugada."
               },
@@ -5207,16 +4987,6 @@ export default {
                 "es": "Falso: la martingala no cambia la esperanza de cada apuesta, solo su distribución. El valor esperado sigue siendo negativo y, con capital finito, la ruina es casi segura."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «verdadero», has confundido cambiar la secuencia con cambiar la probabilidad. La esperanza de una suma es la suma de las esperanzas, y todas las jugadas tienen la misma esperanza negativa. Ninguna estrategia puede transformar eso. Cambiar el tamaño de las apuestas no altera la esperanza de cada una."
               }
@@ -5297,12 +5067,12 @@ export default {
             },
             {
               "id": "B8-L5-E5",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "A largo plazo, en un juego con EV negativo, pierdes.",
                 "en": "Long-term, in a negative-EV game, you lose."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "La deriva negativa se impone con muchas repeticiones."
               },
@@ -5310,16 +5080,6 @@ export default {
                 "es": "Verdadero: a largo plazo, en un juego con esperanza negativa, la pérdida es lo esperado. El azar puede dar rachas favorables, pero su efecto se diluye al acumular jugadas."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», has generalizado una racha a una tendencia. La ley de los grandes números hace que la frecuencia se acerque a la probabilidad, y con margen negativo eso significa perder de forma sostenida. La conclusión no depende de la suerte, sino de la estructura del juego."
               }
@@ -5407,8 +5167,8 @@ export default {
               "id": "B9-L1-E1",
               "type": "short",
               "prompt": {
-                "es": "El anclaje es:",
-                "en": "Anchoring is:"
+                "es": "El sesgo que hace que un precio inicial arbitrario condicione lo que parece caro se llama:",
+                "en": "The bias by which an arbitrary initial price conditions what seems expensive is called:"
               },
               "hint": {
                 "es": "El primer dato condiciona las estimaciones siguientes."
@@ -5430,8 +5190,8 @@ export default {
               "id": "B9-L1-E2",
               "type": "short",
               "prompt": {
-                "es": "La aversion a la perdida significa:",
-                "en": "Loss aversion means:"
+                "es": "¿Qué significa que perder 100 € duela más de lo que alegra ganar 100 €?",
+                "en": "What does it mean that losing €100 hurts more than gaining €100 pleases?"
               },
               "hint": {
                 "es": "La misma cantidad pesa más cuando se pierde."
@@ -5451,12 +5211,12 @@ export default {
             },
             {
               "id": "B9-L1-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Los sesgos cognitivos son universales.",
                 "en": "Cognitive biases are universal."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Los sesgos describen atajos mentales, no defectos individuales."
               },
@@ -5464,16 +5224,6 @@ export default {
                 "es": "Verdadero: los sesgos cognitivos son universales, porque provienen de atajos mentales compartidos. Afectan a expertos y a principiantes, aunque la formación permite reconocerlos."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene recordar que los estudios clásicos se replicaron en culturas y profesiones distintas. La universalidad no significa que todos cedan igual en toda situación, sino que el mecanismo está presente. Reconocerlo es el primer paso para diseñar decisiones más robustas."
               }
@@ -5591,12 +5341,12 @@ export default {
             },
             {
               "id": "B9-L2-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "Los nudges cambian incentivos economicos.",
                 "en": "Nudges change economic incentives."
               },
-              "answer": 1,
+              "answer": false,
               "hint": {
                 "es": "Mantener las opciones es parte de la definición."
               },
@@ -5604,16 +5354,6 @@ export default {
                 "es": "Falso: los nudges no cambian incentivos económicos, solo la presentación de las opciones. Si cambian precios, multas o recompensas, ya no son empujones, son incentivos."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «verdadero», has confundido un cambio de contexto con un cambio de costes. La distinción importa para evaluar la ética de la intervención: un nudge preserva la libertad de elegir, un incentivo modifica el coste de las alternativas. Confundirlos oculta la diferencia entre persuadir y condicionar."
               }
@@ -5769,12 +5509,12 @@ export default {
             },
             {
               "id": "B9-L3-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La entropia es maxima cuando todos los eventos son equiprobables.",
                 "en": "Entropy is maximum when all events are equiprobable."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "La incertidumbre se maximiza cuando todas las opciones son igual de probables."
               },
@@ -5782,16 +5522,6 @@ export default {
                 "es": "Verdadero: la entropía es máxima cuando todos los eventos son equiprobables, porque cualquier sesgo hacia una opción reduce la incertidumbre y, con ella, la información esperada."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene probar con una moneda cargada: si sale cara el 90 % de las veces, el resultado es más predecible y la entropía baja. El máximo se alcanza con probabilidades iguales, y esa propiedad es la que se usa para construir índices de diversidad y de pureza."
               }
@@ -5923,12 +5653,12 @@ export default {
             },
             {
               "id": "B9-L4-E3",
-              "type": "mcq",
+              "type": "truefalse",
               "prompt": {
                 "es": "La cross-entropy loss mide la diferencia entre la distribucion predicha y la real.",
                 "en": "Cross-entropy loss measures the difference between predicted and real distribution."
               },
-              "answer": 0,
+              "answer": true,
               "hint": {
                 "es": "Compara la distribución que predice el modelo con la observada."
               },
@@ -5936,16 +5666,6 @@ export default {
                 "es": "Verdadero: la cross-entropy loss mide la diferencia entre la distribución predicha y la real. Cuanto más se aleja la predicción de lo observado, mayor es la pérdida."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "Verdadero",
-                  "en": "True"
-                },
-                {
-                  "es": "Falso",
-                  "en": "False"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste «falso», conviene ver su forma: la pérdida penaliza con fuerza asignar probabilidad baja al resultado que ocurrió. Esa penalización logarítmica es la razón por la que los modelos de clasificación aprenden a evitar predicciones confiadas y equivocadas. Se usa en regresión logística y en redes neuronales."
               }

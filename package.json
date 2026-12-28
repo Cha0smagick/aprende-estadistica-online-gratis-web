@@ -14,6 +14,8 @@
     "feedback": "node scripts/validate-feedback.mjs --strict",
     "latex": "node scripts/lint-latex.mjs",
     "coherence": "node scripts/check-coherence.mjs",
+    "boilerplate": "node scripts/lint-boilerplate.mjs",
+    "items": "node scripts/check-items.mjs",
     "lint": "node scripts/lint-prose.mjs --strict && node scripts/lint-filler.mjs --strict",
     "build": "node scripts/generate.mjs",
     "serve": "node scripts/serve-site.mjs",

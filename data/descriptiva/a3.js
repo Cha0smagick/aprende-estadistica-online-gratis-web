@@ -974,7 +974,8 @@ export default {
           "id": "A3-L4-E4",
           "type": "truefalse",
           "prompt": {
-            "es": "Para valores positivos, ¿qué relación cumplen las medias armónica, geométrica y aritmética?"
+            "es": "Para valores positivos, la media armónica es menor o igual que la geométrica, y esta menor o igual que la aritmética.",
+            "en": "For positive values, the harmonic mean is less than or equal to the geometric mean, and this to the arithmetic mean."
           },
           "answer": true,
           "hint": {

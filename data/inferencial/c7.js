@@ -195,12 +195,12 @@ export default {
         },
         {
           "id": "C7-L1-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Hacer múltiples t-tests infla el error tipo I.",
             "en": "Multiple t-tests inflate type I error."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Cada prueba adicional es otra oportunidad de falso positivo."
           },
@@ -208,16 +208,6 @@ export default {
             "es": "Verdadero: hacer múltiples pruebas t sobre los mismos datos infla el error de tipo I, porque cada contraste añade una oportunidad de rechazar por azar. La ANOVA evita esa acumulación con una sola prueba global."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene calcularlo: con cuatro grupos hay seis comparaciones y, si todas las medias fueran iguales, la probabilidad de al menos un falso positivo al 5 % supera el 26 %. Ese efecto es la razón por la que la secuencia correcta es ANOVA primero y post-hoc después."
           }
@@ -796,12 +786,12 @@ export default {
         },
         {
           "id": "C7-L3-E5",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La ANOVA es robusta a violaciones leves de normalidad.",
             "en": "ANOVA is robust to mild normality violations."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "La normalidad de los residuos, no de los datos, es lo que se supone."
           },
@@ -809,16 +799,6 @@ export default {
             "es": "Verdadero: la ANOVA es razonablemente robusta a violaciones leves de normalidad, sobre todo con grupos equilibrados y tamaños moderados. El problema aparece con muestras pequeñas y valores extremos."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene recordar que el teorema central del límite también actúa sobre las medias de grupo. Con tamaños razonables, la distribución de F se aproxima a la teórica aunque los datos no sean perfectamente normales. La homocedasticidad y la independencia son más críticas."
           }
@@ -1071,12 +1051,12 @@ export default {
         },
         {
           "id": "C7-L4-E5",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Hacer pruebas t sin corrección infla el error tipo I.",
             "en": "Unadjusted t-tests inflate type I error."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Cada prueba extra añade una oportunidad de rechazo falso."
           },
@@ -1084,16 +1064,6 @@ export default {
             "es": "Verdadero: hacer pruebas t sin corrección infla el error de tipo I cuando se comparan varios grupos. La corrección de Bonferroni o el uso de Tukey mantienen el error global bajo control."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene cuantificarlo: con cinco comparaciones al 5 %, la probabilidad de al menos un falso positivo supera el 22 % si todas las hipótesis son nulas. El resultado global deja de tener el nivel que aparenta, y por eso el ajuste no es opcional."
           }

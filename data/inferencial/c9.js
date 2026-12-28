@@ -186,12 +186,12 @@ export default {
         },
         {
           "id": "C9-L1-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La exploración de datos es opcional.",
             "en": "Data exploration is optional."
           },
-          "answer": 1,
+          "answer": false,
           "hint": {
             "es": "Es donde aparecen los valores atípicos y los cambios de definición."
           },
@@ -199,16 +199,6 @@ export default {
             "es": "Falso: la exploración de datos no es opcional. Es donde se detectan valores atípicos, definiciones inconsistentes y problemas de calidad que condicionan todo el análisis posterior."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «verdadero», conviene recordar que los datos casi nunca llegan limpios. La exploración revela duplicados, faltantes y cambios de criterio que ninguna prueba detecta por sí sola. Omitirla es la forma más rápida de analizar con precisión el problema equivocado."
           }
@@ -217,22 +207,23 @@ export default {
           "id": "C9-L1-E4",
           "type": "short",
           "prompt": {
-            "es": "La estadística es:",
-            "en": "Statistics is:"
+            "es": "En un plan de análisis, el nivel de significación α se fija:",
+            "en": "In an analysis plan, the significance level α is fixed:"
           },
           "hint": {
-            "es": "No es una secuencia fija de pasos."
+            "es": "¿Qué momento evita elegir el umbral a conveniencia?"
           },
           "solution": {
-            "es": "La estadística es razonamiento con datos: un conjunto de criterios para describir, inferir y decidir bajo incertidumbre. No es una receta, porque cada problema exige elegir el método y justificarlo."
+            "es": "El nivel α se fija por escrito antes de mirar los datos. Si se decide después, es fácil subirlo o bajarlo según convenga al resultado, y el contraste pierde sentido."
           },
           "xp": 10,
           "answers": [
-            "razonamiento con datos",
-            "razonamiento"
+            "antes de mirar los datos",
+            "antes de ver los datos",
+            "antes de analizar los datos"
           ],
           "explain": {
-            "es": "Si respondiste «una receta», has confundido el conjunto de herramientas con su uso. Aplicar fórmulas en orden produce resultados, pero no necesariamente respuestas. La diferencia entre ambos enfoques aparece cuando los datos no encajan en el supuesto o la pregunta cambia a mitad del proyecto."
+            "es": "Si respondiste «después de ver el resultado», has permitido que el umbral dependa de los datos: eso es p-hacking. Fijar α de antemano, junto con las hipótesis y el análisis previsto, es lo que hace que un rechazo signifique algo. Un plan registrado antes del análisis también protege frente al sesgo de confirmación y deja claro qué se considerará evidencia."
           }
         },
         {
@@ -436,12 +427,12 @@ export default {
         },
         {
           "id": "C9-L2-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Los gráficos deben ser claros y sin engaños.",
             "en": "Graphs should be clear and non-deceptive."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Un gráfico puede engañar con datos verdaderos."
           },
@@ -449,16 +440,6 @@ export default {
             "es": "Verdadero: los gráficos deben ser claros y no engañosos, con ejes etiquetados, escalas declaradas y un periodo completo. Un gráfico correcto permite reconstruir la magnitud que representa."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene recordar que el engaño visual no requiere datos falsos: basta truncar un eje o elegir un periodo. La claridad no es estética, es una condición de validez comunicativa. Un gráfico que impide reconstruir la cifra no informa, persuade."
           }
@@ -488,12 +469,12 @@ export default {
         },
         {
           "id": "C9-L2-E5",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Los supuestos deben verificarse.",
             "en": "Assumptions must be checked."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Un resultado sin diagnóstico es una promesa sin garantía."
           },
@@ -501,16 +482,6 @@ export default {
             "es": "Verdadero: los supuestos deben verificarse y declararse, porque determinan si el método es aplicable y si las conclusiones son defendibles. Omitir la verificación convierte el resultado en una afirmación sin respaldo."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene pensar en un contraste aplicado a datos dependientes: el valor p es incorrecto aunque el cálculo sea impecable. La verificación de supuestos es parte del análisis, no un apéndice. Declararla permite al lector juzgar el alcance."
           }
@@ -693,12 +664,12 @@ export default {
         },
         {
           "id": "C9-L3-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La estadística se aprende haciendo.",
             "en": "Statistics is learned by doing."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Nadie aprende a analizar solo leyendo."
           },
@@ -706,16 +677,6 @@ export default {
             "es": "Verdadero: la estadística se aprende haciendo, porque cada conjunto de datos plantea problemas que ningún ejemplo resuelve por anticipado. La práctica con revisión es lo que convierte el conocimiento en criterio."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene recordar que los conceptos se olvidan rápido si no se aplican. La práctica produce errores, y los errores corregidos producen aprendizaje. Esa es la razón por la que el curso insiste en proyectos y no solo en ejercicios."
           }
@@ -724,32 +685,32 @@ export default {
           "id": "C9-L3-E4",
           "type": "short",
           "prompt": {
-            "es": "La estadística es:",
-            "en": "Statistics is:"
+            "es": "Un contraste con α = 0,05 da p = 0,03. El resultado es:",
+            "en": "A test with α = 0.05 gives p = 0.03. The result is:"
           },
           "hint": {
-            "es": "Es la misma idea del primer módulo."
+            "es": "Compara p con α."
           },
           "solution": {
-            "es": "La estadística es razonamiento con datos, no una receta. Las herramientas cambian, pero el criterio para elegirlas y para interpretar sus resultados es lo que se ha entrenado durante el curso."
+            "es": "p = 0,03 es menor que α = 0,05, así que se rechaza la hipótesis nula y el resultado se declara significativo al 5 %."
           },
           "xp": 10,
           "answers": [
-            "razonamiento con datos",
-            "razonamiento"
+            "significativo",
+            "estadisticamente significativo"
           ],
           "explain": {
-            "es": "Si respondiste «una receta», has llegado al final con la idea del principio sin revisar. La diferencia es práctica: una receta se aplica igual siempre; el razonamiento decide qué hacer cuando los datos no encajan en el supuesto o la pregunta cambia. Ese criterio es el verdadero resultado del curso."
+            "es": "Si respondiste «no significativo», has comparado al revés: se rechaza cuando p es menor que α. Significativo no significa importante: mira también el tamaño del efecto y el intervalo de confianza antes de decidir. Y recuerda que el p-valor no mide la probabilidad de que la hipótesis nula sea cierta."
           }
         },
         {
           "id": "C9-L3-E5",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Has completado el viaje de cero a hero.",
             "en": "You've completed the zero-to-hero journey."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Has recorrido los tres cursos y sus módulos."
           },
@@ -758,16 +719,6 @@ export default {
           },
           "xp": 10,
           "jackpot": true,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si dudaste, conviene distinguir acreditación de competencia. Has visto los conceptos, has resuelto ejercicios y has recorrido los tres cursos. Lo que falta no es otro temario, sino práctica sostenida en problemas reales, que es lo que convierte el recorrido en oficio."
           }

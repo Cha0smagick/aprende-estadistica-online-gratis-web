@@ -144,12 +144,12 @@ export default {
         },
         {
           "id": "C6-L1-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La condicion E_i >= 5 debe cumplirse.",
             "en": "Condition E_i >= 5 must hold."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "La aproximación chi-cuadrado exige frecuencias esperadas suficientes."
           },
@@ -157,16 +157,6 @@ export default {
             "es": "Verdadero: la condición de que cada frecuencia esperada sea al menos 5 debe cumplirse para que la aproximación chi-cuadrado sea válida. Si falla, conviene agrupar categorías o usar una prueba exacta."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene ver qué ocurre con celdas pequeñas: el estadístico se vuelve discreto y su distribución se aleja de la teórica. El resultado es un valor p poco fiable, a menudo demasiado grande o demasiado pequeño según el caso."
           }
@@ -277,8 +267,8 @@ export default {
           "id": "C6-L2-E2",
           "type": "short",
           "prompt": {
-            "es": "H0 en la prueba de independencia:",
-            "en": "H0 in independence test:"
+            "es": "La hipótesis nula de la prueba de chi-cuadrado para dos variables categóricas afirma que:",
+            "en": "The null hypothesis of the chi-square test for two categorical variables states that:"
           },
           "hint": {
             "es": "La nula siempre afirma ausencia de relación."
@@ -298,12 +288,12 @@ export default {
         },
         {
           "id": "C6-L2-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "E_ij = (fila_i x col_j)/N.",
             "en": "E_ij = (row_i x col_j)/N."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Cada celda recibe la parte proporcional a sus márgenes."
           },
@@ -311,16 +301,6 @@ export default {
             "es": "Verdadero: la frecuencia esperada de una celda es el producto de su total de fila por su total de columna, dividido entre el total general. Esa fórmula es la traducción aritmética de la independencia."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene comprobar con un ejemplo: si una fila tiene el 40 % de los casos y una columna el 25 %, bajo independencia la celda debe tener el 10 % del total. La fórmula reproduce exactamente esa proporción y por eso se usa como referencia."
           }

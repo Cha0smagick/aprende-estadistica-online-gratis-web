@@ -151,8 +151,8 @@ export default {
           "id": "A6-L1-E1",
           "type": "short",
           "prompt": {
-            "es": "Covarianza positiva indica:",
-            "en": "Positive covariance indicates:"
+            "es": "Si al crecer una variable la otra tiende a crecer, su covarianza indica:",
+            "en": "If when one variable grows the other tends to grow, their covariance indicates:"
           },
           "answers": [
             "relacion directa",
@@ -1213,8 +1213,8 @@ export default {
           "id": "A6-L5-E1",
           "type": "mcq",
           "prompt": {
-            "es": "Correlación implica causalidad:",
-            "en": "Correlation implies causation:"
+            "es": "Si dos variables tienen r = 0,9, ¿qué se puede concluir sobre la causalidad?",
+            "en": "If two variables have r = 0.9, what can be concluded about causality?"
           },
           "choices": [
             {
@@ -1236,13 +1236,13 @@ export default {
           ],
           "answer": 2,
           "hint": {
-            "es": "Piensa en una tercera variable que influya en ambas."
+            "es": "Un coeficiente alto no dice quién causa a quién."
           },
           "solution": {
-            "es": "La correlación no implica causalidad necesariamente: puede deberse a un confusor, a causalidad inversa o a coincidencia. Solo un diseño adecuado permite hablar de causa."
+            "es": "La correlación no implica causalidad necesariamente: un r alto puede deberse a un confusor, a causalidad invertida o a una coincidencia. Solo el diseño del estudio permite hablar de causa."
           },
           "explain": {
-            "es": "Si respondiste «siempre», has repetido el error clásico. La correlación es una condición necesaria para la causalidad, pero no suficiente: dos variables pueden moverse juntas porque una tercera las empuja. La dirección y el mecanismo requieren evidencia adicional. La fuerza de la asociación no aporta información sobre la dirección del mecanismo."
+            "es": "Si elegiste «siempre», un r de 0,9 es una asociación fuerte, no una prueba de causa: el precio de una vivienda y su tamaño correlacionan, pero también los barrios confunden la relación. Si elegiste «nunca», recuerda que con un experimento sí se puede estimar causalidad."
           },
           "xp": 10
         },

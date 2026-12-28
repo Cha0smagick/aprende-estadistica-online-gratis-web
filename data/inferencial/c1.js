@@ -127,12 +127,12 @@ export default {
         },
         {
           "id": "C1-L1-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "El parametro es fijo (no aleatorio).",
             "en": "The parameter is fixed (not random)."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Repetir el estudio no cambia la media real de la población."
           },
@@ -140,16 +140,6 @@ export default {
             "es": "Verdadero: el parámetro es fijo, no aleatorio. Su valor no cambia al repetir el estudio; lo que cambia es el estadístico calculado en cada muestra."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene separar dos fuentes de variación. La población tiene un valor real que no se mueve; las muestras producen estimaciones distintas. Confundir ambos niveles lleva a creer que el parámetro fluctúa, cuando lo que fluctúa es la estimación."
           }
@@ -229,12 +219,12 @@ export default {
       "exercises": [
         {
           "id": "C1-L2-E1",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "El TCL requiere que los datos sean normales.",
             "en": "CLT requires data to be normal."
           },
-          "answer": 1,
+          "answer": false,
           "hint": {
             "es": "El teorema habla de la distribución de la media, no de la forma de los datos."
           },
@@ -242,16 +232,6 @@ export default {
             "es": "Falso: el teorema central del límite no requiere que los datos sean normales, solo que la muestra sea suficientemente grande y las observaciones independientes con varianza finita."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «verdadero», has confundido el objeto del teorema. Lo que se vuelve aproximadamente normal es la distribución de la media, no la de los datos originales. Esa propiedad es la que permite aplicar fórmulas normales a variables tan poco normales como los ingresos o los tiempos de espera."
           }
@@ -452,12 +432,12 @@ export default {
         },
         {
           "id": "C1-L3-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "A mayor n, menor error estandar.",
             "en": "Larger n gives smaller standard error."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Más datos implican un promedio más estable."
           },
@@ -465,16 +445,6 @@ export default {
             "es": "Verdadero: a mayor n, menor error estándar, porque la media se vuelve más estable al promediar más observaciones. La reducción sigue la raíz del tamaño."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene recordar la fórmula: el error estándar es sigma entre raíz de n. Al crecer n, el denominador crece y el error baja. Esa mejora es real pero decreciente, y no corrige el sesgo de una muestra mal seleccionada."
           }

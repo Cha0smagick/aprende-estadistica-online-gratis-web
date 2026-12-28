@@ -129,12 +129,12 @@ export default {
         },
         {
           "id": "B5-L1-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Una v.a. es una funcion del espacio muestral a los reales.",
             "en": "A r.v. is a function from sample space to reals."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Asigna un número a cada resultado del experimento."
           },
@@ -142,16 +142,6 @@ export default {
             "es": "Verdadero: una variable aleatoria es una función que asigna un número real a cada resultado del espacio muestral. Esa traducción permite operar matemáticamente con los resultados."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene ver un ejemplo: al lanzar dos dados, la suma es una función que lleva cada par a un número. La variable aleatoria no es el resultado, sino la regla que lo convierte en número para poder calcular esperanzas y varianzas."
           }
@@ -277,12 +267,12 @@ export default {
         },
         {
           "id": "B5-L2-E2",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La suma de p(x) sobre todos los x es 1.",
             "en": "Sum of p(x) over all x is 1."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Es la misma condición que en una tabla de frecuencias relativas."
           },
@@ -290,16 +280,6 @@ export default {
             "es": "Verdadero: la suma de las probabilidades de todos los valores posibles es 1, porque cubren todo el espacio muestral sin solaparse."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene recordar que la función de probabilidad reparte una unidad entre los valores posibles. Si la suma no da uno, falta algún valor o hay un error de cálculo. Es la primera comprobación que se hace al construir un modelo discreto."
           }
@@ -680,12 +660,12 @@ export default {
         },
         {
           "id": "B5-L4-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Var(X+Y)=Var(X)+Var(Y) siempre.",
             "en": "Var(X+Y)=Var(X)+Var(Y) always."
           },
-          "answer": 1,
+          "answer": false,
           "hint": {
             "es": "Piensa en dos variables que se compensan entre sí."
           },
@@ -693,16 +673,6 @@ export default {
             "es": "Falso: la varianza de la suma es la suma de varianzas solo si las variables son independientes o tienen covarianza nula. En general aparece el término de covarianza."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «verdadero», has olvidado la covarianza. Si dos variables se mueven en direcciones opuestas, la suma puede tener menos varianza que cada una por separado. La fórmula completa incluye el doble de la covarianza, y ese término es esencial en finanzas y en diseños experimentales."
           }

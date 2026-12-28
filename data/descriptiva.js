@@ -457,7 +457,7 @@ export default {
               "id": "A0-L2-E1",
               "type": "numeric",
               "prompt": {
-                "es": "Convierte 7/8 a decimal.",
+                "es": "Convierte 7/8 a decimal (en tanto por uno, no en %).",
                 "en": "Convert 7/8 to decimal."
               },
               "answer": 0.875,
@@ -1801,7 +1801,7 @@ export default {
               "id": "A0-L7-E3",
               "type": "numeric",
               "prompt": {
-                "es": "En 120 partidas gané 36. Tasa de victoria por partida.",
+                "es": "En 120 partidas gané 36. Tasa de victoria por partida (en tanto por uno, no en %).",
                 "en": "In 120 games I won 36. Win rate per game."
               },
               "answer": 0.3,
@@ -2279,8 +2279,8 @@ export default {
               "id": "A1-L1-E1",
               "type": "short",
               "prompt": {
-                "es": "La población es:",
-                "en": "The population is:"
+                "es": "¿Qué nombre recibe el todo que se quiere describir?",
+                "en": "What is the whole you want to describe called?"
               },
               "answers": [
                 "el conjunto completo de interes",
@@ -2348,19 +2348,20 @@ export default {
               "id": "A1-L1-E4",
               "type": "numeric",
               "prompt": {
-                "es": "Encuestas a 1000 personas elegidas al azar: ¿tamaño de muestra?",
-                "en": "Survey 1000 randomly chosen people: sample size?"
+                "es": "En una encuesta a 1.000 personas elegidas al azar, 60 no responden. ¿Cuántas observaciones quedan en la muestra final?",
+                "en": "In a survey of 1,000 randomly chosen people, 60 do not respond. How many observations remain in the final sample?"
               },
-              "answer": 1000,
+              "answer": 940,
               "tol": 0.01,
               "hint": {
                 "es": "El tamaño de muestra es el número de unidades observadas."
               },
               "solution": {
-                "es": "El tamaño de muestra es 1000, porque se observan 1000 personas. Ese valor se denota con n y es la base para calcular el error estándar y el margen de error."
+                "es": "Quedan 940 observaciones: 1.000 menos 60 que no respondieron. Ese es el tamaño de muestra con el que se trabaja y el que hay que declarar; las no respuestas también se documentan.",
+                "en": "940 observations remain: 1,000 minus 60 non-respondents."
               },
               "explain": {
-                "es": "Si dudaste, la clave es distinguir el tamaño de la muestra del tamaño de la población: n es lo que se mide y N es el total al que se quiere generalizar. Aquí solo se observan 1000 personas, así que n vale 1000. El margen de error dependerá de ese número."
+                "es": "Si respondiste 1.000, has contado también a quienes no respondieron: la muestra final es la que tiene dato. El tamaño de la muestra es n, el número de observaciones con dato, no el número de personas a las que se invitó; declarar ambos evita confusiones al leer el margen de error. Si la no respuesta es grande o no es aleatoria, puede sesgar el resultado y conviene analizarlo antes de generalizar."
               },
               "xp": 10
             },
@@ -3778,7 +3779,7 @@ export default {
               "id": "A2-L1-E1",
               "type": "numeric",
               "prompt": {
-                "es": "Total 40, valor aparece 8 veces: frec. relativa.",
+                "es": "Total 40, valor aparece 8 veces: frecuencia relativa (tanto por uno, no en %).",
                 "en": "Total 40, value appears 8 times: relative freq."
               },
               "answer": 0.2,
@@ -3798,7 +3799,7 @@ export default {
               "id": "A2-L1-E2",
               "type": "numeric",
               "prompt": {
-                "es": "Frecuencias relativas 0,25 y 0,35: acumulada.",
+                "es": "Frecuencias relativas 0,25 y 0,35: acumulada (tanto por uno, no en %).",
                 "en": "Relative freqs 0.25 and 0.35: cumulative."
               },
               "answer": 0.6,
@@ -6103,7 +6104,8 @@ export default {
               "id": "A3-L4-E4",
               "type": "truefalse",
               "prompt": {
-                "es": "Para valores positivos, ¿qué relación cumplen las medias armónica, geométrica y aritmética?"
+                "es": "Para valores positivos, la media armónica es menor o igual que la geométrica, y esta menor o igual que la aritmética.",
+                "en": "For positive values, the harmonic mean is less than or equal to the geometric mean, and this to the arithmetic mean."
               },
               "answer": true,
               "hint": {
@@ -7315,7 +7317,7 @@ export default {
               "id": "A4-L3-E1",
               "type": "numeric",
               "prompt": {
-                "es": "CV: s=6, media=30.",
+                "es": "Coeficiente de variación (en tanto por uno, no en %): s=6, media=30.",
                 "en": "CV: s=6, mean=30."
               },
               "answer": 0.2,
@@ -9434,8 +9436,8 @@ export default {
               "id": "A6-L1-E1",
               "type": "short",
               "prompt": {
-                "es": "Covarianza positiva indica:",
-                "en": "Positive covariance indicates:"
+                "es": "Si al crecer una variable la otra tiende a crecer, su covarianza indica:",
+                "en": "If when one variable grows the other tends to grow, their covariance indicates:"
               },
               "answers": [
                 "relacion directa",
@@ -10496,8 +10498,8 @@ export default {
               "id": "A6-L5-E1",
               "type": "mcq",
               "prompt": {
-                "es": "Correlación implica causalidad:",
-                "en": "Correlation implies causation:"
+                "es": "Si dos variables tienen r = 0,9, ¿qué se puede concluir sobre la causalidad?",
+                "en": "If two variables have r = 0.9, what can be concluded about causality?"
               },
               "choices": [
                 {
@@ -10519,13 +10521,13 @@ export default {
               ],
               "answer": 2,
               "hint": {
-                "es": "Piensa en una tercera variable que influya en ambas."
+                "es": "Un coeficiente alto no dice quién causa a quién."
               },
               "solution": {
-                "es": "La correlación no implica causalidad necesariamente: puede deberse a un confusor, a causalidad inversa o a coincidencia. Solo un diseño adecuado permite hablar de causa."
+                "es": "La correlación no implica causalidad necesariamente: un r alto puede deberse a un confusor, a causalidad invertida o a una coincidencia. Solo el diseño del estudio permite hablar de causa."
               },
               "explain": {
-                "es": "Si respondiste «siempre», has repetido el error clásico. La correlación es una condición necesaria para la causalidad, pero no suficiente: dos variables pueden moverse juntas porque una tercera las empuja. La dirección y el mecanismo requieren evidencia adicional. La fuerza de la asociación no aporta información sobre la dirección del mecanismo."
+                "es": "Si elegiste «siempre», un r de 0,9 es una asociación fuerte, no una prueba de causa: el precio de una vivienda y su tamaño correlacionan, pero también los barrios confunden la relación. Si elegiste «nunca», recuerda que con un experimento sí se puede estimar causalidad."
               },
               "xp": 10
             },

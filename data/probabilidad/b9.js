@@ -77,8 +77,8 @@ export default {
           "id": "B9-L1-E1",
           "type": "short",
           "prompt": {
-            "es": "El anclaje es:",
-            "en": "Anchoring is:"
+            "es": "El sesgo que hace que un precio inicial arbitrario condicione lo que parece caro se llama:",
+            "en": "The bias by which an arbitrary initial price conditions what seems expensive is called:"
           },
           "hint": {
             "es": "El primer dato condiciona las estimaciones siguientes."
@@ -100,8 +100,8 @@ export default {
           "id": "B9-L1-E2",
           "type": "short",
           "prompt": {
-            "es": "La aversion a la perdida significa:",
-            "en": "Loss aversion means:"
+            "es": "¿Qué significa que perder 100 € duela más de lo que alegra ganar 100 €?",
+            "en": "What does it mean that losing €100 hurts more than gaining €100 pleases?"
           },
           "hint": {
             "es": "La misma cantidad pesa más cuando se pierde."
@@ -121,12 +121,12 @@ export default {
         },
         {
           "id": "B9-L1-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Los sesgos cognitivos son universales.",
             "en": "Cognitive biases are universal."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Los sesgos describen atajos mentales, no defectos individuales."
           },
@@ -134,16 +134,6 @@ export default {
             "es": "Verdadero: los sesgos cognitivos son universales, porque provienen de atajos mentales compartidos. Afectan a expertos y a principiantes, aunque la formación permite reconocerlos."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene recordar que los estudios clásicos se replicaron en culturas y profesiones distintas. La universalidad no significa que todos cedan igual en toda situación, sino que el mecanismo está presente. Reconocerlo es el primer paso para diseñar decisiones más robustas."
           }
@@ -261,12 +251,12 @@ export default {
         },
         {
           "id": "B9-L2-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Los nudges cambian incentivos economicos.",
             "en": "Nudges change economic incentives."
           },
-          "answer": 1,
+          "answer": false,
           "hint": {
             "es": "Mantener las opciones es parte de la definición."
           },
@@ -274,16 +264,6 @@ export default {
             "es": "Falso: los nudges no cambian incentivos económicos, solo la presentación de las opciones. Si cambian precios, multas o recompensas, ya no son empujones, son incentivos."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «verdadero», has confundido un cambio de contexto con un cambio de costes. La distinción importa para evaluar la ética de la intervención: un nudge preserva la libertad de elegir, un incentivo modifica el coste de las alternativas. Confundirlos oculta la diferencia entre persuadir y condicionar."
           }
@@ -439,12 +419,12 @@ export default {
         },
         {
           "id": "B9-L3-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La entropia es maxima cuando todos los eventos son equiprobables.",
             "en": "Entropy is maximum when all events are equiprobable."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "La incertidumbre se maximiza cuando todas las opciones son igual de probables."
           },
@@ -452,16 +432,6 @@ export default {
             "es": "Verdadero: la entropía es máxima cuando todos los eventos son equiprobables, porque cualquier sesgo hacia una opción reduce la incertidumbre y, con ella, la información esperada."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene probar con una moneda cargada: si sale cara el 90 % de las veces, el resultado es más predecible y la entropía baja. El máximo se alcanza con probabilidades iguales, y esa propiedad es la que se usa para construir índices de diversidad y de pureza."
           }
@@ -593,12 +563,12 @@ export default {
         },
         {
           "id": "B9-L4-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La cross-entropy loss mide la diferencia entre la distribucion predicha y la real.",
             "en": "Cross-entropy loss measures the difference between predicted and real distribution."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Compara la distribución que predice el modelo con la observada."
           },
@@ -606,16 +576,6 @@ export default {
             "es": "Verdadero: la cross-entropy loss mide la diferencia entre la distribución predicha y la real. Cuanto más se aleja la predicción de lo observado, mayor es la pérdida."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene ver su forma: la pérdida penaliza con fuerza asignar probabilidad baja al resultado que ocurrió. Esa penalización logarítmica es la razón por la que los modelos de clasificación aprenden a evitar predicciones confiadas y equivocadas. Se usa en regresión logística y en redes neuronales."
           }

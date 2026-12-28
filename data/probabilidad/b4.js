@@ -121,12 +121,12 @@ export default {
         },
         {
           "id": "B4-L1-E2",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Bayes actualiza la creencia con evidencia.",
             "en": "Bayes updates belief with evidence."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "El prior se actualiza con la verosimilitud de los datos."
           },
@@ -134,16 +134,6 @@ export default {
             "es": "Verdadero: Bayes actualiza la creencia inicial con la evidencia observada y produce una creencia posterior. Cada dato nuevo vuelve a actualizar el resultado anterior."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene recordar la estructura: prior, verosimilitud y posterior. La evidencia no sustituye la creencia previa, la modifica en proporción a cuán compatible es con cada hipótesis. Esa actualización repetida es lo que hace útil el enfoque en series de datos."
           }
@@ -249,8 +239,8 @@ export default {
           "id": "B4-L2-E1",
           "type": "short",
           "prompt": {
-            "es": "La sensibilidad es:",
-            "en": "Sensitivity is:"
+            "es": "La probabilidad de dar positivo entre los enfermos es:",
+            "en": "The probability of testing positive among the sick is:"
           },
           "hint": {
             "es": "Entre los enfermos, ¿cuántos dan positivo?"
@@ -273,8 +263,8 @@ export default {
           "id": "B4-L2-E2",
           "type": "short",
           "prompt": {
-            "es": "La especificidad es:",
-            "en": "Specificity is:"
+            "es": "La probabilidad de dar negativo entre los sanos es:",
+            "en": "The probability of testing negative among the healthy is:"
           },
           "hint": {
             "es": "Entre los sanos, ¿cuántos dan negativo?"
@@ -295,12 +285,12 @@ export default {
         },
         {
           "id": "B4-L2-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "El VPP aumenta con la prevalencia.",
             "en": "PPV increases with prevalence."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Con más enfermos en la población, un positivo es más probablemente verdadero."
           },
@@ -308,16 +298,6 @@ export default {
             "es": "Verdadero: el valor predictivo positivo aumenta con la prevalencia, porque hay más casos reales entre los que dan positivo. La sensibilidad y la especificidad no cambian; el VPP sí."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene ver el mecanismo: con prevalencia baja, la mayoría de los positivos son falsos positivos. Al aumentar la prevalencia, el mismo test encuentra más casos verdaderos y el VPP sube. Por eso los cribados se dirigen a grupos de riesgo."
           }

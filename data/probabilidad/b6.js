@@ -166,12 +166,12 @@ export default {
         },
         {
           "id": "B6-L1-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La binomial es suma de Bernoullis independientes.",
             "en": "Binomial is sum of independent Bernoullis."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Suma n ensayos con la misma probabilidad de éxito."
           },
@@ -179,16 +179,6 @@ export default {
             "es": "Verdadero: una binomial es la suma de n Bernoullis independientes con la misma probabilidad de éxito. Esa descomposición explica su media y su varianza."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene ver el mecanismo: cada ensayo aporta un cero o un uno, y la suma cuenta los éxitos. Como las esperanzas y varianzas se suman con independencia, la media resulta n por p y la varianza n por p por uno menos p."
           }
@@ -687,12 +677,12 @@ export default {
         },
         {
           "id": "B6-L4-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "En la hipergeometrica las extracciones son dependientes.",
             "en": "In hypergeometric draws are dependent."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Al no devolver la bola, la composición cambia."
           },
@@ -700,16 +690,6 @@ export default {
             "es": "Verdadero: en la hipergeométrica las extracciones son dependientes, porque cada extracción modifica la composición de la población y, con ella, la probabilidad de la siguiente."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene imaginar una urna con tres bolas rojas y dos azules: la probabilidad de roja en la segunda extracción depende de lo que salió en la primera. Esa dependencia es la que distingue el modelo hipergeométrico del binomial."
           }

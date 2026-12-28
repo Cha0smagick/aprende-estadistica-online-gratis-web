@@ -341,8 +341,8 @@ export default {
           "id": "F0-L3-E1",
           "type": "short",
           "prompt": {
-            "es": "La poblacion es:",
-            "en": "The population is:"
+            "es": "¿Cómo se llama el todo sobre el que se quiere concluir?",
+            "en": "What is the whole you want to draw conclusions about called?"
           },
           "answers": [
             "conjunto completo",
@@ -472,8 +472,8 @@ export default {
           "id": "F0-L4-E1",
           "type": "short",
           "prompt": {
-            "es": "Un estudio observacional:",
-            "en": "An observational study:"
+            "es": "Un estudio que registra lo que ocurre sin asignar tratamientos ni manipular la exposición:",
+            "en": "A study that records what happens without assigning treatments or manipulating exposure:"
           },
           "answers": [
             "observa sin intervenir",
@@ -648,18 +648,18 @@ export default {
           "id": "F0-L5-E3",
           "type": "truefalse",
           "prompt": {
-            "es": "La correlacion implica causalidad.",
-            "en": "Correlation implies causation."
+            "es": "En un experimento controlado aleatorizado se puede estimar el efecto causal del tratamiento.",
+            "en": "In a randomized controlled experiment the causal effect of the treatment can be estimated."
           },
-          "answer": false,
+          "answer": true,
           "hint": {
-            "es": "El helado y los ahogamientos suben juntos en verano."
+            "es": "Piensa en qué aporta la asignación aleatoria."
           },
           "solution": {
-            "es": "Falso: la correlación no implica causalidad. Puede existir un confusor, como el calor, que explique ambas variables; también puede haber causalidad inversa o una coincidencia sin mecanismo."
+            "es": "Verdadero: la asignación aleatoria de los sujetos a los grupos equilibra los factores de confusión —conocidos y desconocidos— y permite atribuir la diferencia observada al tratamiento."
           },
           "explain": {
-            "es": "Si respondiste «verdadero», el ejemplo del helado y los ahogamientos lo desmiente: ambos aumentan en verano por una causa común, y ninguna de las dos variables causa la otra, aunque la correlación sea altísima. Buscar el mecanismo y controlar confusores es lo único que permite pasar de la asociación a la causa."
+            "es": "Si respondiste «falso», piensa en qué aporta el azar: al repartir los sujetos al azar, las diferencias previas se reparten entre los grupos y la comparación es justa. En un estudio observacional esa garantía no existe. Por eso el ensayo aleatorizado es el patrón de oro para estimar efectos causales."
           },
           "xp": 10
         }

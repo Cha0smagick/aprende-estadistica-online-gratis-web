@@ -144,12 +144,12 @@ export default {
         },
         {
           "id": "C5-L1-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La condicion n*p0 >= 5 debe cumplirse.",
             "en": "Condition n*p0 >= 5 must hold."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "La aproximación normal exige suficientes éxitos y fracasos esperados."
           },
@@ -157,16 +157,6 @@ export default {
             "es": "Verdadero: la condición de que n por p0 sea al menos 5, y lo mismo para los fracasos, debe cumplirse para que la aproximación normal sea fiable. Si falla, se usa la prueba exacta."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene ver por qué: con pocos éxitos esperados, la distribución de la proporción es discreta y asimétrica, y la campana no la representa. Aplicar la fórmula en ese caso produce valores p incorrectos, sobre todo en las colas."
           }
@@ -291,12 +281,12 @@ export default {
         },
         {
           "id": "C5-L2-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La prueba z para dos proporciones compara p1 y p2.",
             "en": "Two-proportion z-test compares p1 and p2."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "La nula afirma que ambas proporciones son iguales."
           },
@@ -304,16 +294,6 @@ export default {
             "es": "Verdadero: la prueba z para dos proporciones compara p1 y p2 bajo la hipótesis de que son iguales. El estadístico mide cuántos errores estándar separan las proporciones observadas."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene recordar el planteamiento: la nula es la igualdad de proporciones, y la alternativa es que difieran. El contraste no compara con un valor externo, sino que evalúa si la diferencia observada es compatible con el azar del muestreo."
           }

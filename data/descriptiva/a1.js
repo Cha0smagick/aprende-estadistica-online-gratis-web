@@ -151,8 +151,8 @@ export default {
           "id": "A1-L1-E1",
           "type": "short",
           "prompt": {
-            "es": "La población es:",
-            "en": "The population is:"
+            "es": "¿Qué nombre recibe el todo que se quiere describir?",
+            "en": "What is the whole you want to describe called?"
           },
           "answers": [
             "el conjunto completo de interes",
@@ -220,19 +220,20 @@ export default {
           "id": "A1-L1-E4",
           "type": "numeric",
           "prompt": {
-            "es": "Encuestas a 1000 personas elegidas al azar: ¿tamaño de muestra?",
-            "en": "Survey 1000 randomly chosen people: sample size?"
+            "es": "En una encuesta a 1.000 personas elegidas al azar, 60 no responden. ¿Cuántas observaciones quedan en la muestra final?",
+            "en": "In a survey of 1,000 randomly chosen people, 60 do not respond. How many observations remain in the final sample?"
           },
-          "answer": 1000,
+          "answer": 940,
           "tol": 0.01,
           "hint": {
             "es": "El tamaño de muestra es el número de unidades observadas."
           },
           "solution": {
-            "es": "El tamaño de muestra es 1000, porque se observan 1000 personas. Ese valor se denota con n y es la base para calcular el error estándar y el margen de error."
+            "es": "Quedan 940 observaciones: 1.000 menos 60 que no respondieron. Ese es el tamaño de muestra con el que se trabaja y el que hay que declarar; las no respuestas también se documentan.",
+            "en": "940 observations remain: 1,000 minus 60 non-respondents."
           },
           "explain": {
-            "es": "Si dudaste, la clave es distinguir el tamaño de la muestra del tamaño de la población: n es lo que se mide y N es el total al que se quiere generalizar. Aquí solo se observan 1000 personas, así que n vale 1000. El margen de error dependerá de ese número."
+            "es": "Si respondiste 1.000, has contado también a quienes no respondieron: la muestra final es la que tiene dato. El tamaño de la muestra es n, el número de observaciones con dato, no el número de personas a las que se invitó; declarar ambos evita confusiones al leer el margen de error. Si la no respuesta es grande o no es aleatoria, puede sesgar el resultado y conviene analizarlo antes de generalizar."
           },
           "xp": 10
         },

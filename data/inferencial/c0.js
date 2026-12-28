@@ -186,12 +186,12 @@ export default {
         },
         {
           "id": "C0-L1-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "El censo siempre es mejor que la muestra.",
             "en": "Census is always better than sample."
           },
-          "answer": 1,
+          "answer": false,
           "hint": {
             "es": "Un censo también puede ejecutarse mal."
           },
@@ -199,16 +199,6 @@ export default {
             "es": "Falso: el censo no siempre es mejor que la muestra. Un censo con subconteo, definiciones ambiguas o errores de registro puede ser peor que una muestra bien diseñada."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «verdadero», has confundido exhaustividad con exactitud. El censo elimina el error de muestreo, pero conserva los errores de medición y cobertura. Además, su coste y su lentitud pueden hacer que llegue tarde a la decisión, mientras una muestra responde a tiempo."
           }
@@ -237,12 +227,12 @@ export default {
         },
         {
           "id": "C0-L1-E5",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La muestra introduce incertidumbre.",
             "en": "The sample introduces uncertainty."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Medir una parte deja siempre un margen de duda."
           },
@@ -250,16 +240,6 @@ export default {
             "es": "Verdadero: la muestra introduce incertidumbre porque no se mide a toda la población, y esa incertidumbre se cuantifica con el margen de error. El censo, en cambio, no tiene error de muestreo."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene recordar que dos muestras del mismo tamaño producen resultados distintos. Esa variabilidad es la incertidumbre que la inferencia mide. Reconocerla no debilita la conclusión: la hace utilizable, porque declara cuánto puede desviarse. Esa incertidumbre es la que convierte un dato en una estimación con margen."
           }
@@ -494,12 +474,12 @@ export default {
         },
         {
           "id": "C0-L2-E4",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "El sesgo de recuerdo afecta a temas sensibles.",
             "en": "Recall bias affects sensitive topics."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "La memoria filtra lo que conviene recordar."
           },
@@ -507,16 +487,6 @@ export default {
             "es": "Verdadero: el sesgo de recuerdo afecta especialmente a temas sensibles, donde las personas olvidan o ajustan lo que declaran. Ese ajuste desplaza las estimaciones en la dirección socialmente aceptable."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene pensar en preguntas sobre consumo de alcohol, ejercicio o ingresos: las respuestas tienden a acercarse a lo deseable. El problema no es la sinceridad, sino el funcionamiento de la memoria y la presión social. Se mitiga con registros, ventanas cortas y anonimato."
           }
@@ -736,12 +706,12 @@ export default {
         },
         {
           "id": "C0-L3-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "El muestreo por conveniencia es aleatorio.",
             "en": "Convenience sampling is random."
           },
-          "answer": 1,
+          "answer": false,
           "hint": {
             "es": "Se eligen las unidades disponibles, no al azar."
           },
@@ -749,16 +719,6 @@ export default {
             "es": "Falso: el muestreo por conveniencia no es aleatorio, porque selecciona las unidades disponibles o voluntarias. Por eso no permite calcular márgenes de error válidos."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «verdadero», has confundido comodidad con aleatoriedad. La aleatoriedad exige un procedimiento con probabilidades conocidas; la conveniencia elige lo que está a mano. Sirve para pilotos y exploración, pero no para estimar parámetros poblacionales. Llamar muestra a una selección de conveniencia es uno de los errores más frecuentes en los informes."
           }
@@ -767,74 +727,74 @@ export default {
           "id": "C0-L3-E4",
           "type": "mcq",
           "prompt": {
-            "es": "El muestreo sistemático puede fallar si la lista tiene:",
-            "en": "Systematic sampling can fail if the list has:"
+            "es": "El muestreo estratificado consiste en:",
+            "en": "Stratified sampling consists of:"
           },
           "choices": [
             {
-              "es": "Nombres",
-              "en": "Names"
+              "es": "Elegir individuos al azar sin ninguna restricción",
+              "en": "Choosing individuals at random without restriction"
             },
             {
-              "es": "Un patrón periódico",
-              "en": "A periodic pattern"
+              "es": "Dividir la población en grupos y muestrear dentro de cada grupo",
+              "en": "Dividing the population into groups and sampling within each group"
             },
             {
-              "es": "Números",
-              "en": "Numbers"
+              "es": "Tomar los diez primeros de cada lista",
+              "en": "Taking the first ten of each list"
             },
             {
-              "es": "Fechas",
-              "en": "Dates"
+              "es": "Entrevistar a quienes respondan primero",
+              "en": "Interviewing whoever answers first"
             }
           ],
           "answer": 1,
           "hint": {
-            "es": "El intervalo de selección puede coincidir con un ciclo de la lista."
+            "es": "Estrato es una capa o grupo de la población."
           },
           "solution": {
-            "es": "El muestreo sistemático puede fallar si la lista tiene un patrón periódico, porque el intervalo de selección puede alinearse con el ciclo y elegir siempre el mismo tipo de unidad."
+            "es": "El muestreo estratificado divide la población en grupos (estratos) y extrae una muestra dentro de cada uno; así garantiza que ningún grupo quede fuera y reduce el error si los estratos son homogéneos por dentro."
           },
           "xp": 10,
           "explain": {
-            "es": "Si respondiste «nombres», el orden alfabético no genera periodicidad relevante. El riesgo aparece cuando la lista sigue un ciclo, como turnos que se repiten cada tres filas. En ese caso, el sistema selecciona siempre el mismo turno y la muestra deja de representar el conjunto."
+            "es": "Si elegiste «elegir individuos al azar sin ninguna restricción», has descrito el muestreo aleatorio simple. Los «diez primeros» o «quien responda primero» no son azar: son muestras de conveniencia y sesgan el resultado. Y si la muestra se toma de un solo estrato, los demás estratos quedan representados por nadie."
           }
         },
         {
           "id": "C0-L3-E5",
           "type": "mcq",
           "prompt": {
-            "es": "El muestreo aleatorio simple garantiza:",
-            "en": "Simple random sampling guarantees:"
+            "es": "El muestreo por conglomerados selecciona:",
+            "en": "Cluster sampling selects:"
           },
           "choices": [
             {
-              "es": "Representatividad perfecta",
-              "en": "Perfect representativeness"
+              "es": "Individuos uno a uno de toda la población",
+              "en": "Individuals one by one from the whole population"
             },
             {
-              "es": "Igual probabilidad para cada individuo",
-              "en": "Equal probability for each individual"
+              "es": "Grupos completos al azar y estudia todos sus elementos",
+              "en": "Whole groups at random and studies all their elements"
             },
             {
-              "es": "Cero error",
-              "en": "Zero error"
+              "es": "Solo a las personas voluntarias",
+              "en": "Only volunteers"
             },
             {
-              "es": "Muestra grande",
-              "en": "Large sample"
+              "es": "Los valores más extremos de la lista",
+              "en": "The most extreme values in the list"
             }
           ],
           "answer": 1,
           "hint": {
-            "es": "Garantiza el procedimiento, no el resultado perfecto."
+            "es": "Un conglomerado es un grupo natural: un colegio, un barrio, una caja."
           },
           "solution": {
-            "es": "El muestreo aleatorio simple garantiza que cada individuo tenga la misma probabilidad de ser elegido, no que la muestra sea perfectamente representativa. La representatividad es probable, no segura."
+            "es": "El muestreo por conglomerados elige al azar grupos naturales completos (colegios, barrios, cajas) y estudia a todos sus elementos; es cómodo y barato cuando la población está dispersa."
           },
           "xp": 10,
           "explain": {
-            "es": "Si respondiste «representatividad perfecta», has convertido una garantía probabilística en una certeza. Incluso con sorteo, una muestra concreta puede desviarse por azar. Lo que el método asegura es el procedimiento, y de él se derivan los márgenes de error conocidos."
+            "es": "Si respondiste «individuos uno a uno», has descrito el muestreo aleatorio simple. El costo de los conglomerados es que los individuos de un mismo grupo se parecen entre sí y el error típico suele ser mayor para el mismo tamaño total."
           }
         }
       ]
@@ -1100,12 +1060,12 @@ export default {
         },
         {
           "id": "C0-L4-E4",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Si no conoces p, usa p=0,5 (peor caso).",
             "en": "If you don't know p, use p=0.5 (worst case)."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Es el valor que maximiza la varianza de una proporción."
           },
@@ -1113,16 +1073,6 @@ export default {
             "es": "Verdadero: si no se conoce la proporción se usa 0,5, porque maximiza p por uno menos p y garantiza un tamaño suficiente para cualquier valor real."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene ver el razonamiento conservador: con p igual a 0,5 el tamaño calculado es el mayor posible. Si luego la proporción real es 0,1, se habrá encuestado de más, pero nunca de menos. Esa es la lógica que hace que las encuestas de opinión usen medio punto."
           }

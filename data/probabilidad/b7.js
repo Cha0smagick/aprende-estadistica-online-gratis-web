@@ -84,12 +84,12 @@ export default {
       "exercises": [
         {
           "id": "B7-L1-E1",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "P(X=x) = 0 para una variable continua.",
             "en": "P(X=x) = 0 for a continuous variable."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "La probabilidad de un punto aislado es una integral de área cero."
           },
@@ -97,16 +97,6 @@ export default {
             "es": "Verdadero: en una variable continua, la probabilidad de un valor exacto es cero. Solo tienen probabilidad positiva los intervalos, porque el área de un punto es nula."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene ver la consecuencia práctica: preguntar por la probabilidad de medir exactamente 70,000 kilos no tiene sentido operativo. Se calculan probabilidades de rangos. Esa diferencia con las variables discretas es la razón de usar densidades y no funciones de probabilidad."
           }
@@ -115,8 +105,8 @@ export default {
           "id": "B7-L1-E2",
           "type": "short",
           "prompt": {
-            "es": "La densidad f(x) es:",
-            "en": "Density f(x) is:"
+            "es": "La función f(x) de una variable continua es:",
+            "en": "The function f(x) of a continuous variable is:"
           },
           "hint": {
             "es": "Hay que integrarla para obtener probabilidad."
@@ -136,12 +126,12 @@ export default {
         },
         {
           "id": "B7-L1-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La integral de f(x) sobre todo R es 1.",
             "en": "Integral of f(x) over all R is 1."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Toda la probabilidad se reparte sobre la recta real."
           },
@@ -149,16 +139,6 @@ export default {
             "es": "Verdadero: la integral de la densidad sobre toda la recta real es 1, porque cubre todos los resultados posibles sin solaparse."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene recordar la analogía con la función de probabilidad discreta: allí las probabilidades suman uno; aquí la densidad integra uno. Es la misma condición de exhaustividad expresada con integrales en lugar de sumas. Es la misma condición que exige que las probabilidades discretas sumen uno."
           }
@@ -299,12 +279,12 @@ export default {
         },
         {
           "id": "B7-L2-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La tabla Z da P(Z<=z).",
             "en": "Z-table gives P(Z<=z)."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "La tabla acumula de izquierda a derecha."
           },
@@ -312,16 +292,6 @@ export default {
             "es": "Verdadero: la tabla Z proporciona la probabilidad acumulada hasta z, es decir, el área a la izquierda. Para colas derechas se usa el complemento."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene recordar que la tabla acumulada es la forma estándar de publicar la normal. Para calcular una probabilidad mayor que z hay que restar de uno, y para un intervalo se restan dos acumuladas. Esa mecánica explica la mayoría de los errores de cálculo con tablas."
           }
@@ -484,12 +454,12 @@ export default {
         },
         {
           "id": "B7-L3-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La exponencial tiene la propiedad sin memoria.",
             "en": "Exponential has the memoryless property."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "El tiempo ya esperado no cambia la espera restante."
           },
@@ -497,16 +467,6 @@ export default {
             "es": "Verdadero: la exponencial tiene la propiedad sin memoria, de modo que la probabilidad de esperar más no depende del tiempo ya transcurrido. Esa propiedad la hace adecuada para procesos sin desgaste."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene compararlo con la vida de una persona o de una pieza: allí el desgaste hace que la espera restante dependa de la edad. La exponencial supone ausencia de desgaste, y por eso modela tiempos entre eventos independientes, no duraciones con envejecimiento."
           }

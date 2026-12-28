@@ -121,12 +121,12 @@ export default {
         },
         {
           "id": "B3-L1-E2",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La suma de las ramas de un nodo es 1.",
             "en": "Sum of branches at a node is 1."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Desde un nodo se cubren todas las alternativas posibles."
           },
@@ -134,16 +134,6 @@ export default {
             "es": "Verdadero: las ramas que salen de un nodo representan alternativas exhaustivas y excluyentes, así que sus probabilidades suman uno. Esa comprobación detecta errores al construir el árbol."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene pensar en el nodo inicial: desde él se despliegan todos los resultados posibles de la primera etapa, sin solaparse. Si la suma no da uno, falta una rama o alguna probabilidad está mal calculada. Es la misma comprobación que se hace con las frecuencias de una tabla."
           }
@@ -284,12 +274,12 @@ export default {
         },
         {
           "id": "B3-L2-E2",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Una particion cubre todo el espacio muestral.",
             "en": "A partition covers the whole sample space."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Sus partes no se solapan y juntas forman el todo."
           },
@@ -297,16 +287,6 @@ export default {
             "es": "Verdadero: una partición cubre todo el espacio muestral con partes disjuntas entre sí. Esa propiedad es la que permite descomponer la probabilidad total en casos."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene recordar la definición: los sucesos de una partición son incompatibles y su unión es el espacio completo. Si falta una parte o se solapan, la suma de probabilidades no da uno y el teorema de la probabilidad total deja de aplicarse."
           }

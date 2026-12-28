@@ -160,7 +160,7 @@ export default {
           "id": "A2-L1-E1",
           "type": "numeric",
           "prompt": {
-            "es": "Total 40, valor aparece 8 veces: frec. relativa.",
+            "es": "Total 40, valor aparece 8 veces: frecuencia relativa (tanto por uno, no en %).",
             "en": "Total 40, value appears 8 times: relative freq."
           },
           "answer": 0.2,
@@ -180,7 +180,7 @@ export default {
           "id": "A2-L1-E2",
           "type": "numeric",
           "prompt": {
-            "es": "Frecuencias relativas 0,25 y 0,35: acumulada.",
+            "es": "Frecuencias relativas 0,25 y 0,35: acumulada (tanto por uno, no en %).",
             "en": "Relative freqs 0.25 and 0.35: cumulative."
           },
           "answer": 0.6,

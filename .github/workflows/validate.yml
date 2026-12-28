@@ -24,6 +24,8 @@ jobs:
       - run: node scripts/audit-exercises.mjs
       - run: node scripts/lint-latex.mjs
       - run: node scripts/check-coherence.mjs
+      - run: node scripts/lint-boilerplate.mjs
+      - run: node scripts/check-items.mjs
       # prosa: 0 artefactos de chatbot, 0 muletillas de énfasis, 0 vocabulario de folleto
       - run: node scripts/lint-prose.mjs --strict
       # relleno: ninguna lección puede tener líneas-fragmento de relleno

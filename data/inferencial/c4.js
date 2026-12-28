@@ -210,12 +210,12 @@ export default {
         },
         {
           "id": "C4-L1-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Si σ es desconocida, usa la prueba z.",
             "en": "If σ unknown, use z-test."
           },
-          "answer": 1,
+          "answer": false,
           "hint": {
             "es": "Estimar la desviación añade incertidumbre."
           },
@@ -223,16 +223,6 @@ export default {
             "es": "Falso: si la desviación es desconocida se usa la prueba t, no la z. La t tiene colas más gruesas para compensar la estimación de sigma con los mismos datos."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «verdadero», has aplicado la prueba del caso ideal a una situación real. Usar z con s produce valores p demasiado pequeños, sobre todo con muestras pequeñas, y aumenta los falsos positivos. La corrección existe porque la incertidumbre se suma."
           }
@@ -262,12 +252,12 @@ export default {
         },
         {
           "id": "C4-L1-E5",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La prueba z es válida con n grande (TCL) aunque los datos no sean normales.",
             "en": "z-test is valid with large n (CLT) even if data aren't normal."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "El teorema central del límite permite la aproximación con muestras grandes."
           },
@@ -275,16 +265,6 @@ export default {
             "es": "Verdadero: con n grande, la prueba z es válida aunque los datos no sean normales, porque la media muestral se aproxima a la normal por el teorema central del límite."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», has exigido normalidad de los datos cuando el supuesto se refiere a la media. Con muestras grandes, la aproximación funciona para distribuciones razonables. El límite aparece con colas muy pesadas o con datos dependientes, donde ninguna tabla salva el análisis."
           }
@@ -536,12 +516,12 @@ export default {
         },
         {
           "id": "C4-L2-E4",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Con n grande, t ≈ z.",
             "en": "With large n, t ≈ z."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "La corrección pierde peso al crecer la muestra."
           },
@@ -549,16 +529,6 @@ export default {
             "es": "Verdadero: con n grande, la t de Student se aproxima a la normal estándar porque la estimación de la desviación se vuelve precisa. La diferencia es despreciable a partir de unos cien casos."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene pensar en el origen de la t: sus colas más gruesas compensan la incertidumbre de estimar sigma. Al aumentar la muestra, esa incertidumbre disminuye y la distribución converge. Por eso los paquetes modernos usan t siempre: con n grande no cuesta nada."
           }
@@ -785,12 +755,12 @@ export default {
         },
         {
           "id": "C4-L3-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "En la práctica, Welch es preferible a pooled.",
             "en": "In practice, Welch is preferred over pooled."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "La suposición de igualdad rara vez se cumple exactamente."
           },
@@ -798,16 +768,6 @@ export default {
             "es": "Verdadero: en la práctica se prefiere Welch porque no exige igualdad de varianzas y apenas pierde potencia cuando la suposición se cumple. Es la opción robusta y recomendada."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene pensar en el coste del error: suponer varianzas iguales cuando no lo son produce valores p engañosos, sobre todo con grupos de distinto tamaño. Welch elimina esa dependencia con una corrección de grados de libertad. Con grupos desiguales, el riesgo de la suposición crece."
           }
@@ -851,12 +811,12 @@ export default {
         },
         {
           "id": "C4-L3-E5",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Los grupos deben ser independientes.",
             "en": "Groups must be independent."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Cada unidad pertenece a un solo grupo."
           },
@@ -864,16 +824,6 @@ export default {
             "es": "Verdadero: los grupos deben ser independientes, es decir, cada unidad pertenece a uno solo y no hay emparejamiento ni medidas repetidas. Si hay dependencia, la prueba correcta es la pareada."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene imaginar el caso de medir a la misma persona antes y después: los datos están correlacionados y tratarlos como independientes infla el error estándar. La independencia no se comprueba con una fórmula: se garantiza con el diseño."
           }
@@ -1079,12 +1029,12 @@ export default {
         },
         {
           "id": "C4-L4-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La prueba pareada es más potente que la de dos muestras independientes con emparejamiento.",
             "en": "Paired test is more powerful than independent two-sample with pairing."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Eliminar la variabilidad entre sujetos aumenta la señal."
           },
@@ -1092,16 +1042,6 @@ export default {
             "es": "Verdadero: la prueba pareada es más potente que la de dos muestras independientes cuando existe emparejamiento, porque la variabilidad entre unidades se cancela al restar."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene comparar los errores estándar: el de la diferencia pareada depende de la correlación entre medidas, y esa correlación reduce la varianza. Si las medidas no están correlacionadas, la ganancia desaparece y la prueba pareada no aporta nada."
           }
@@ -1131,12 +1071,12 @@ export default {
         },
         {
           "id": "C4-L4-E5",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Usar prueba de dos muestras independientes para datos pareados es un error.",
             "en": "Using independent two-sample test for paired data is an error."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "La dependencia entre medidas invalida el error estándar."
           },
@@ -1144,16 +1084,6 @@ export default {
             "es": "Verdadero: usar la prueba de dos muestras independientes con datos pareados es un error, porque ignora la correlación y calcula un error estándar demasiado grande, lo que reduce la potencia."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene ver el efecto: la prueba independiente trata las mediciones como si vinieran de grupos distintos, perdiendo la información del emparejamiento. El resultado es un intervalo más ancho y una mayor probabilidad de no detectar un efecto que existe."
           }
@@ -1381,12 +1311,12 @@ export default {
         },
         {
           "id": "C4-L5-E4",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Un p-valor pequeño garantiza un efecto importante.",
             "en": "A small p-value guarantees an important effect."
           },
-          "answer": 1,
+          "answer": false,
           "hint": {
             "es": "La significación depende del tamaño de muestra, no de la magnitud."
           },
@@ -1394,16 +1324,6 @@ export default {
             "es": "Falso: un valor p pequeño no garantiza un efecto importante, porque con muestras grandes hasta diferencias triviales resultan significativas. El tamaño del efecto es el que informa de la magnitud."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «verdadero», has confundido detectabilidad con relevancia. El valor p responde a si el efecto es compatible con el azar; la d responde a cuánto cambia. Reportar ambos es lo que permite decidir si merece la pena intervenir. Con diez mil casos, una diferencia de décimas puede tener un p minúsculo."
           }

@@ -255,12 +255,12 @@ export default {
         },
         {
           "id": "C8-L1-E4",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Si el IC de la pendiente incluye 0, la pendiente es significativa.",
             "en": "If CI for slope includes 0, slope is significant."
           },
-          "answer": 1,
+          "answer": false,
           "hint": {
             "es": "El intervalo contiene los valores compatibles con los datos."
           },
@@ -268,16 +268,6 @@ export default {
             "es": "Falso: si el intervalo de la pendiente incluye cero, la pendiente no es significativa al nivel usado, porque cero es un valor compatible con los datos. La significación exige que todo el intervalo quede de un lado."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «verdadero», has invertido la equivalencia entre intervalo y contraste. Un intervalo que cruza el cero indica que la evidencia no descarta la ausencia de relación lineal. La misma información aparece en el valor p: sería mayor que el nivel."
           }
@@ -493,8 +483,8 @@ export default {
           "id": "C8-L2-E3",
           "type": "short",
           "prompt": {
-            "es": "El IC para la media es para:",
-            "en": "CI for mean is for:"
+            "es": "El intervalo de confianza de la respuesta para un valor fijo de x describe:",
+            "en": "The confidence interval of the response for a fixed value of x describes:"
           },
           "hint": {
             "es": "No describe un caso, sino el promedio en ese valor del predictor."
@@ -514,12 +504,12 @@ export default {
         },
         {
           "id": "C8-L2-E4",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "El intervalo de predicción siempre es más ancho que el IC.",
             "en": "Prediction interval is always wider than CI."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "El de predicción añade un término dentro de la raíz."
           },
@@ -527,16 +517,6 @@ export default {
             "es": "Verdadero: el intervalo de predicción es siempre más ancho que el de confianza, porque su error incluye el término de variabilidad individual además de la incertidumbre de la recta."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene comparar las fórmulas: la del intervalo de predicción añade un uno dentro de la raíz. Ese término nunca desaparece, ni siquiera con muestras enormes. Por eso la predicción de individuos tiene un límite de precisión que no depende del tamaño."
           }
@@ -769,12 +749,12 @@ export default {
         },
         {
           "id": "C8-L3-E4",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Si los residuos forman un embudo, hay heterocedasticidad.",
             "en": "If residuals form a funnel, there's heteroscedasticity."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "La dispersión crece con el valor ajustado."
           },
@@ -782,16 +762,6 @@ export default {
             "es": "Verdadero: si los residuos forman un embudo, hay heterocedasticidad, porque la varianza del error cambia con el nivel de la respuesta. Eso invalida los errores estándar calculados con varianza constante."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene ver el efecto: los intervalos serán demasiado estrechos en una zona y demasiado anchos en otra. La solución es transformar la respuesta, usar errores robustos o modelar la varianza. Ignorar el patrón produce conclusiones con precisión falsa."
           }
@@ -1041,12 +1011,12 @@ export default {
         },
         {
           "id": "C8-L4-E3",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "La multicolinealidad hace los coeficientes inestables.",
             "en": "Multicollinearity makes coefficients unstable."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "Dos predictores casi redundantes reparten su efecto."
           },
@@ -1054,16 +1024,6 @@ export default {
             "es": "Verdadero: la multicolinealidad hace los coeficientes inestables, porque el modelo no puede separar el efecto de predictores muy correlacionados. Los errores estándar crecen y los signos pueden cambiar."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene imaginar dos variables casi idénticas: el modelo reparte su efecto de forma arbitraria y pequeños cambios en los datos alteran los coeficientes. La predicción puede seguir siendo buena, pero la interpretación individual deja de ser fiable."
           }
@@ -1093,12 +1053,12 @@ export default {
         },
         {
           "id": "C8-L4-E5",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "R² ajustado penaliza por el número de predictores.",
             "en": "Adjusted R² penalizes for number of predictors."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "El bruto no descuenta los predictores inútiles."
           },
@@ -1106,16 +1066,6 @@ export default {
             "es": "Verdadero: el coeficiente de determinación ajustado penaliza por el número de predictores, de modo que solo sube si la nueva variable aporta más de lo que cuesta en complejidad."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene recordar que el bruto nunca baja al añadir variables, aunque sean ruido puro. El ajustado introduce una corrección por grados de libertad y por eso puede disminuir. Esa propiedad lo hace útil para elegir entre modelos de distinto tamaño."
           }

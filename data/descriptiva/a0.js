@@ -435,7 +435,7 @@ export default {
           "id": "A0-L2-E1",
           "type": "numeric",
           "prompt": {
-            "es": "Convierte 7/8 a decimal.",
+            "es": "Convierte 7/8 a decimal (en tanto por uno, no en %).",
             "en": "Convert 7/8 to decimal."
           },
           "answer": 0.875,
@@ -1779,7 +1779,7 @@ export default {
           "id": "A0-L7-E3",
           "type": "numeric",
           "prompt": {
-            "es": "En 120 partidas gané 36. Tasa de victoria por partida.",
+            "es": "En 120 partidas gané 36. Tasa de victoria por partida (en tanto por uno, no en %).",
             "en": "In 120 games I won 36. Win rate per game."
           },
           "answer": 0.3,

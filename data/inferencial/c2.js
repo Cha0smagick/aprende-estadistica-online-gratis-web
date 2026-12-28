@@ -106,12 +106,12 @@ export default {
         },
         {
           "id": "C2-L1-E2",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "El parametro es aleatorio.",
             "en": "The parameter is random."
           },
-          "answer": 1,
+          "answer": false,
           "hint": {
             "es": "Su valor no cambia al repetir el estudio."
           },
@@ -119,16 +119,6 @@ export default {
             "es": "Falso: el parámetro es fijo, no aleatorio. Lo que varía de una muestra a otra es el estadístico y, con él, el intervalo que se construye a su alrededor."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «verdadero», has trasladado la aleatoriedad del estimador al parámetro. La media poblacional es un número concreto, aunque desconocido; la media muestral cambia. Esa asimetría es la que hace necesario el intervalo: la incertidumbre está en la estimación, no en el valor real."
           }
@@ -261,12 +251,12 @@ export default {
         },
         {
           "id": "C2-L2-E2",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Con n grande, t approx z.",
             "en": "With large n, t approx z."
           },
-          "answer": 0,
+          "answer": true,
           "hint": {
             "es": "La corrección pierde importancia al crecer la muestra."
           },
@@ -274,16 +264,6 @@ export default {
             "es": "Verdadero: con n grande, la t de Student se aproxima a la normal estándar, porque la estimación de la desviación se vuelve muy precisa. La diferencia entre ambas es despreciable a partir de unos cien casos."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «falso», conviene recordar que la t tiene colas más gruesas precisamente porque sigma se estima. Al aumentar n, esa estimación mejora y las colas se acercan a las de la normal. La convergencia es gradual: con 10 casos la diferencia importa, con 100 apenas."
           }
@@ -439,12 +419,12 @@ export default {
         },
         {
           "id": "C2-L3-E2",
-          "type": "mcq",
+          "type": "truefalse",
           "prompt": {
             "es": "Si n*phat < 5, la aproximacion normal es valida.",
             "en": "If n*phat < 5, normal approximation is valid."
           },
-          "answer": 1,
+          "answer": false,
           "hint": {
             "es": "La aproximación exige suficientes éxitos y suficientes fracasos esperados."
           },
@@ -452,16 +432,6 @@ export default {
             "es": "Falso: si n por p hat es menor que 5, la aproximación normal no es válida y conviene usar un método exacto o la corrección de Wilson. La distribución es demasiado asimétrica y discreta."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "Verdadero",
-              "en": "True"
-            },
-            {
-              "es": "Falso",
-              "en": "False"
-            }
-          ],
           "explain": {
             "es": "Si respondiste «verdadero», has aplicado una regla sin comprobar su condición. La normal supone simetría, y con pocos éxitos esperados la distribución se concentra cerca de cero. En esos casos el intervalo de Wald puede dar límites imposibles, como proporciones negativas."
           }
