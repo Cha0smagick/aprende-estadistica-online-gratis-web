@@ -77,26 +77,21 @@ function nav({lang,base,courseTitle}){
   </nav>
 </header>`;
 }
-function footer({lang,base}){
+// scripts por plantilla, todos con defer: cada página carga solo lo que usa (F7.05)
+function footer({lang,base,scripts}){
   const b=base||"";
+  const list = scripts || ["i18n","progress","gamification","sound","quiz","diploma","symbols","translate"];
+  const tags = list.map((n)=>`<script defer src="${b}assets/js/${n}.js"></script>`).join("\n");
   return `<footer class="site-foot">
   <p>Jackpot Estadístico — aprende estadística gratis. <a href="${b}es/">ES</a></p>
   <p class="fineprint">Curso diseñado por el Prof. Alejandro Quintero Ruiz · Ing. de Sistemas · Antropólogo · Estadístico
     (<a href="https://www.linkedin.com/in/alejandroquinteroruiz/" target="_blank" rel="noopener">LinkedIn</a>).</p>
   <p class="fineprint">Juego responsable: aquí solo se apuesta conocimiento. Las fichas no valen dinero. · <a href="${b}es/privacidad/">Privacidad</a> · <a href="${b}es/aviso-legal/">Aviso legal</a></p>
 </footer>
-<script src="${b}assets/js/i18n.js"></script>
-<script src="${b}assets/js/progress.js"></script>
-<script src="${b}assets/js/charts.js"></script>
-<script src="${b}assets/js/gamification.js"></script>
-<script src="${b}assets/js/sound.js"></script>
+${tags}
 <script>document.addEventListener("DOMContentLoaded",function(){if(window.Sound&&document.getElementById("sound-toggle"))window.Sound.initToggle(document.getElementById("sound-toggle"));});</script>
-<script src="${b}assets/js/quiz.js"></script>
-<script src="${b}assets/js/diploma.js"></script>
-<script src="${b}assets/js/symbols.js"></script>
-<script src="${b}assets/js/translate.js"></script>
 <script>
-(function(){function upd(){var b=document.getElementById("review-badge");if(!b||!window.Progress)return;var n=window.Progress.dueSrs().length;if(n>0){b.textContent=n;b.style.display="inline";}else b.style.display="none";}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",()=>setTimeout(upd,300));else setTimeout(upd,300);})();
+document.addEventListener("DOMContentLoaded",function(){setTimeout(function(){var b=document.getElementById("review-badge");if(!b||!window.Progress)return;var n=window.Progress.dueSrs().length;if(n>0){b.textContent=n;b.style.display="inline";}else b.style.display="none";},300);});
 </script>`;
 }
 
@@ -135,9 +130,10 @@ ${nav({lang,base})}
   <section class="cards" aria-label="Cursos">${cards}</section>
   <div id="mega-banner" style="max-width:var(--max);margin:0 auto;padding:0 var(--gutter) 40px"></div>
 </main>
-${footer({lang,base})}
+${footer({lang,base,scripts:["i18n","progress","gamification","sound","diploma","translate"]})}
 <script>window.COURSES_COMPACT=${embed};</script>
 <script>
+document.addEventListener("DOMContentLoaded",function(){
 (function(){
   if(!window.COURSES_COMPACT) return;
   const courses=window.COURSES_COMPACT;
@@ -157,6 +153,7 @@ ${footer({lang,base})}
   }
   if(window.Diploma) window.Diploma.checkAndOffer(courses);
 })();
+});
 </script>
 </body></html>`;
 }
@@ -210,10 +207,10 @@ ${nav({lang,base,courseTitle:t(course.title,lang)})}
     <div id="exam-box"></div>
   </section>
 </main>
-${footer({lang,base:b})}
+${footer({lang,base:b,scripts:["i18n","progress","gamification","sound","quiz","diploma","translate","exam"]})}
 <script>window.COURSE_DATA=${embedCourse};</script>
-<script src="${b}assets/js/exam.js"></script>
 <script>
+document.addEventListener("DOMContentLoaded",function(){
 (function(){
   if(window.Exam && window.COURSE_DATA){
     window.Exam.panel(document.getElementById("mastery-panel"), window.COURSE_DATA);
@@ -231,8 +228,10 @@ ${footer({lang,base:b})}
     if(!doneAll){ const eb=document.querySelector("#exam-box .btn-primary"); if(eb){ eb.classList.remove("btn-primary"); eb.classList.add("btn-ghost"); } }
   }
 })();
+});
 </script>
 <script>
+document.addEventListener("DOMContentLoaded",function(){
 (function(){
   if(!window.COURSE_DATA) return;
   const c=window.COURSE_DATA;
@@ -253,6 +252,7 @@ ${footer({lang,base:b})}
   }
   if(window.Diploma) window.Diploma.checkAndOffer([c]);
 })();
+});
 </script>
 </body></html>`;
 }
@@ -400,9 +400,9 @@ ${nav({lang,base,courseTitle:t(course.title,lang)})}
     </div>`:""}
   </div>
 </main>
-${footer({lang,base:b})}
+${footer({lang,base:b,scripts:["i18n","progress","gamification","sound","quiz","symbols","translate"]})}
 <script>window.LESSON=${embedLesson};window.COURSE_META=${embedCourse};window.NAV=${embedNav};window.REVIEW_ITEMS=${embedReview};</script>
-<script src="${b}assets/js/lesson-engine.js"></script>
+<script defer src="${b}assets/js/lesson-engine.js"></script>
 </body></html>`;
 }
 

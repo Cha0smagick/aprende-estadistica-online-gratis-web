@@ -35,6 +35,31 @@ const jsFiles = walk(path.join(ROOT, "assets", "js")).filter((f) => f.endsWith("
 const jsGz = jsFiles.reduce((s, f) => s + gz(fs.readFileSync(f)), 0);
 if (jsGz > BUDGET.jsTotalGzKb * 1024) fails.push(`JS total fuera de presupuesto: ${kb(jsGz)} KB gz`);
 
+// F7.05: scripts por plantilla, todos con defer y sin duplicados
+const K = {
+  leccion: ["i18n","progress","gamification","sound","quiz","symbols","translate","lesson-engine"],
+  curso: ["i18n","progress","gamification","sound","quiz","diploma","translate","exam"],
+  portada: ["i18n","progress","gamification","sound","diploma","translate"],
+  "es/lab/index.html": ["i18n","progress","charts","gamification","formula-lab"],
+  "es/glosario/index.html": ["i18n","progress","gamification","symbols"],
+  "es/repaso/index.html": ["i18n","progress","gamification","quiz","diploma","exercises-index"],
+  "index.html": ["translate"],
+};
+const baseK = ["i18n","progress","gamification"];
+for (const f of html) {
+  const rel = path.relative(ROOT, f).replace(/\\/g, "/");
+  const txt = fs.readFileSync(f, "utf8");
+  const tags = [...txt.matchAll(/<script([^>]*)\ssrc="([^"]+)"([^>]*)>/g)];
+  const names = tags.map((m) => m[2].replace(/^(\.\.\/)+/, "").replace(/^assets\/js\//, "").replace(/\.js$/, ""));
+  const MANUAL = ["es/proyecto/index.html","es/datos/index.html","es/privacidad/index.html","es/aviso-legal/index.html"];
+  const kind = rel === "404.html" ? "404" : K[rel] ? rel : MANUAL.includes(rel) ? rel : /^es\/[^/]+\/[^/]+\/[^/]+\/index\.html$/.test(rel) ? "leccion" : /^es\/index\.html$/.test(rel) ? "portada" : /^es\/[^/]+\/index\.html$/.test(rel) ? "curso" : rel;
+  const expected = kind === "404" ? [] : K[kind] || (MANUAL.includes(kind) ? baseK : null);
+  if (expected === null) fails.push(`plantilla sin lista de scripts declarada: ${rel}`);
+  else if (JSON.stringify(names) !== JSON.stringify(expected)) fails.push(`scripts inesperados en ${rel}: ${names.join(",") || "ninguno"} (esperado ${expected.join(",") || "ninguno"})`);
+  for (const m of tags) if (!m[1].includes("defer") && !m[3].includes("defer")) fails.push(`script sin defer en ${rel}: ${m[2]}`);
+  if (new Set(names).size !== names.length) fails.push(`script duplicado en ${rel}`);
+}
+
 console.log(`budget: lección máx ${kb(maxLesson.gz)} KB gz / ${kb(maxLesson.raw)} KB (${maxLesson.f})`);
 console.log(`budget: página /es/<x>/ máx ${kb(maxCourse.gz)} KB gz / ${kb(maxCourse.raw)} KB (${maxCourse.f})`);
 console.log(`budget: HTML máx ${kb(maxAny.gz)} KB gz / ${kb(maxAny.raw)} KB (${maxAny.f}) · exercises-index ${kb(gz(exIdx))} KB gz · JS propio ${kb(jsGz)} KB gz`);
