@@ -83,13 +83,13 @@ export default {
       "exercises": [
         {
           "id": "B3-L1-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "Arbol: P(A)=0.4, P(B|A)=0.5. P(A y B).",
             "en": "Tree: P(A)=0.4, P(B|A)=0.5. P(A and B)."
           },
-          "answer": 2,
-          "tol": 0.001,
+          "answer": 0.2,
+          "tol": 0.01,
           "hint": {
             "es": "Multiplica la probabilidad del primer paso por la condicional del segundo."
           },
@@ -97,24 +97,6 @@ export default {
             "es": "0,4 por 0,5 es 0,2, así que la probabilidad conjunta es 0,2. En un árbol, la probabilidad de un camino se obtiene multiplicando las ramas que lo componen."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "1.2",
-              "en": "1.2"
-            },
-            {
-              "es": "0.4",
-              "en": "0.4"
-            },
-            {
-              "es": "0.2",
-              "en": "0.2"
-            },
-            {
-              "es": "-0.8",
-              "en": "-0.8"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 0,9, has sumado las probabilidades. Sumar corresponde a caminos alternativos; multiplicar, a pasos sucesivos de un mismo camino. La regla del producto refleja que hay que cumplir dos condiciones para llegar al final. El árbol hace visible esa multiplicación paso a paso y reduce los errores de planteamiento."
           }
@@ -236,13 +218,13 @@ export default {
       "exercises": [
         {
           "id": "B3-L2-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "P(B) si P(A)=0.6, P(B|A)=0.2, P(B|A^c)=0.5.",
             "en": "P(B) if P(A)=0.6, P(B|A)=0.2, P(B|A^c)=0.5."
           },
-          "answer": 3,
-          "tol": 0.001,
+          "answer": 0.32,
+          "tol": 0.01,
           "hint": {
             "es": "Suma las dos vías que llevan a B, cada una ponderada por su probabilidad."
           },
@@ -250,24 +232,6 @@ export default {
             "es": "0,6 por 0,2 da 0,12, y 0,4 por 0,5 da 0,20; el total es 0,32. Ese es el teorema de la probabilidad total: se suman los caminos que llevan al suceso."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "1.32",
-              "en": "1.32"
-            },
-            {
-              "es": "0.64",
-              "en": "0.64"
-            },
-            {
-              "es": "-0.68",
-              "en": "-0.68"
-            },
-            {
-              "es": "0.32",
-              "en": "0.32"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 0,7, has sumado las condicionales sin ponderarlas. Cada vía debe multiplicarse por la probabilidad de su punto de partida, porque no todas son igual de frecuentes. Olvidar ese peso es el error típico al aplicar probabilidad total. Sin los pesos, el resultado describiría una población en la que ambos grupos fueran igual de frecuentes."
           }

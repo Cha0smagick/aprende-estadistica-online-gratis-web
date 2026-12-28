@@ -356,13 +356,13 @@ export default {
       "exercises": [
         {
           "id": "C1-L3-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "SE: sigma=8, n=16.",
             "en": "SE: sigma=8, n=16."
           },
           "answer": 2,
-          "tol": 0.001,
+          "tol": 0.01,
           "hint": {
             "es": "Divide sigma entre la raíz del tamaño."
           },
@@ -370,37 +370,19 @@ export default {
             "es": "El error estándar es 8 dividido entre 4, es decir, 2. La raíz de 16 es 4 y el cociente da 2."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "3",
-              "en": "3"
-            },
-            {
-              "es": "1",
-              "en": "1"
-            },
-            {
-              "es": "2",
-              "en": "2"
-            },
-            {
-              "es": "4",
-              "en": "4"
-            }
-          ],
           "explain": {
             "es": "Has dividido entre 16 en lugar de entre su raíz. El error estándar baja con la raíz del tamaño, no linealmente: para reducirlo a la mitad hay que cuadruplicar la muestra. Esa relación explica el coste creciente de la precisión."
           }
         },
         {
           "id": "C1-L3-E2",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "SE: sigma=12, n=36.",
             "en": "SE: sigma=12, n=36."
           },
-          "answer": 0,
-          "tol": 0.001,
+          "answer": 2,
+          "tol": 0.01,
           "hint": {
             "es": "La raíz de 36 es 6."
           },
@@ -408,24 +390,6 @@ export default {
             "es": "El error estándar es 12 dividido entre 6, es decir, 2. Con 36 observaciones, el error se reduce a la sexta parte de la desviación original."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "2",
-              "en": "2"
-            },
-            {
-              "es": "3",
-              "en": "3"
-            },
-            {
-              "es": "4",
-              "en": "4"
-            },
-            {
-              "es": "1",
-              "en": "1"
-            }
-          ],
           "explain": {
             "es": "Has dividido entre 36. El error estándar usa la raíz del tamaño porque la varianza de la media es sigma al cuadrado entre n. Confundir el divisor cambia el resultado por un factor de seis en este caso. La raíz del tamaño es la que manda."
           }

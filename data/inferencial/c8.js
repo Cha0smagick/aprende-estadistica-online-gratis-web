@@ -156,13 +156,13 @@ export default {
       "exercises": [
         {
           "id": "C8-L1-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "t para pendiente: b1=3, SE=1.",
             "en": "t for slope: b1=3, SE=1."
           },
-          "answer": 2,
-          "tol": 0.001,
+          "answer": 3,
+          "tol": 0.01,
           "hint": {
             "es": "Divide la pendiente entre su error estándar."
           },
@@ -170,37 +170,19 @@ export default {
             "es": "El estadístico es 3 entre 1, es decir, 3. Con los grados de libertad del modelo, ese valor se compara con la distribución t para obtener el valor p."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "4",
-              "en": "4"
-            },
-            {
-              "es": "2",
-              "en": "2"
-            },
-            {
-              "es": "3",
-              "en": "3"
-            },
-            {
-              "es": "6",
-              "en": "6"
-            }
-          ],
           "explain": {
             "es": "Has invertido el cociente. El contraste de la pendiente estandariza la estimación por su error, igual que en una prueba de medias. Un valor de 3 indica que la pendiente está tres errores estándar lejos de cero, lo que sugiere una relación clara."
           }
         },
         {
           "id": "C8-L1-E2",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "gl si n=15.",
             "en": "df if n=15."
           },
-          "answer": 1,
-          "tol": 0.001,
+          "answer": 13,
+          "tol": 0.01,
           "hint": {
             "es": "Se estiman dos parámetros con los mismos datos."
           },
@@ -208,24 +190,6 @@ export default {
             "es": "Con 15 observaciones, los grados de libertad son 13, porque se estiman el intercepto y la pendiente. Cada parámetro consume una pieza de información."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "12",
-              "en": "12"
-            },
-            {
-              "es": "13",
-              "en": "13"
-            },
-            {
-              "es": "26",
-              "en": "26"
-            },
-            {
-              "es": "14",
-              "en": "14"
-            }
-          ],
           "explain": {
             "es": "Has restado solo uno. En una regresión simple se estiman dos parámetros, así que la pérdida es de dos grados. Ese valor determina el valor crítico y el ancho del intervalo de la pendiente. Esa pérdida explica por qué el intervalo es más ancho con muestras pequeñas."
           }

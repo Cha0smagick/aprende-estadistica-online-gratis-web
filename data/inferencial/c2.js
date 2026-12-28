@@ -270,13 +270,13 @@ export default {
         },
         {
           "id": "C2-L2-E3",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "ME = 2 x SE, si SE=3.",
             "en": "ME = 2 x SE, if SE=3."
           },
-          "answer": 1,
-          "tol": 0.001,
+          "answer": 6,
+          "tol": 0.01,
           "hint": {
             "es": "Multiplica el factor por el error estándar."
           },
@@ -284,24 +284,6 @@ export default {
             "es": "El margen de error es 2 por 3, es decir, 6. Ese valor se suma y se resta a la estimación para construir el intervalo."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "7",
-              "en": "7"
-            },
-            {
-              "es": "6",
-              "en": "6"
-            },
-            {
-              "es": "5",
-              "en": "5"
-            },
-            {
-              "es": "12",
-              "en": "12"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 1,5, has dividido en lugar de multiplicar. El margen es el producto del factor de cobertura por el error estándar: el factor depende del nivel de confianza y el error estándar de la muestra. Separar ambos componentes ayuda a interpretar de dónde viene el ancho del intervalo."
           }
@@ -381,13 +363,13 @@ export default {
       "exercises": [
         {
           "id": "C2-L3-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "phat=0.5, n=100: SE.",
             "en": "phat=0.5, n=100: SE."
           },
-          "answer": 3,
-          "tol": 0.001,
+          "answer": 0.05,
+          "tol": 0.01,
           "hint": {
             "es": "Multiplica p por uno menos p y divide entre n."
           },
@@ -395,24 +377,6 @@ export default {
             "es": "El error estándar es la raíz de 0,25 dividido entre 100, es decir, 0,05. Corresponde al caso de máxima varianza, con p igual a 0,5."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "-0.95",
-              "en": "-0.95"
-            },
-            {
-              "es": "0.1",
-              "en": "0.1"
-            },
-            {
-              "es": "1.05",
-              "en": "1.05"
-            },
-            {
-              "es": "0.05",
-              "en": "0.05"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 0,005, has olvidado la raíz. La varianza de la proporción es p por uno menos p entre n, y el error estándar es su raíz. Con p igual a 0,5 y cien casos, el margen al 95 % ronda los diez puntos porcentuales."
           }

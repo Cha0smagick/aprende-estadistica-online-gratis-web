@@ -151,13 +151,13 @@ export default {
       "exercises": [
         {
           "id": "B8-L1-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "House edge europea (en %).",
             "en": "European house edge (%)."
           },
-          "answer": 1,
-          "tol": 0.1,
+          "answer": 2.7,
+          "tol": 0.01,
           "hint": {
             "es": "Divide los números que no pagan entre el total de casillas."
           },
@@ -165,37 +165,19 @@ export default {
             "es": "La ventaja de la casa en la ruleta europea es 1 entre 37, aproximadamente 2,70 %. Hay 37 casillas y se paga como si hubiera 36."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "5.4",
-              "en": "5.4"
-            },
-            {
-              "es": "2.7",
-              "en": "2.7"
-            },
-            {
-              "es": "1.7",
-              "en": "1.7"
-            },
-            {
-              "es": "3.7",
-              "en": "3.7"
-            }
-          ],
           "explain": {
             "es": "Has ignorado el cero. El pago se calcula como si el cero no existiera, pero la bola puede caer en él, y esa casilla extra es la que sostiene la ventaja. Ese pequeño porcentaje repetido en miles de apuestas es el beneficio del casino."
           }
         },
         {
           "id": "B8-L1-E2",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "House edge americana (en %).",
             "en": "American house edge (%)."
           },
-          "answer": 0,
-          "tol": 0.1,
+          "answer": 5.26,
+          "tol": 0.01,
           "hint": {
             "es": "La ruleta americana añade una casilla más."
           },
@@ -203,24 +185,6 @@ export default {
             "es": "La ventaja en la ruleta americana es 2 entre 38, aproximadamente 5,26 %. El doble cero añade una casilla sin aumentar los pagos."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "5.26",
-              "en": "5.26"
-            },
-            {
-              "es": "10.52",
-              "en": "10.52"
-            },
-            {
-              "es": "6.26",
-              "en": "6.26"
-            },
-            {
-              "es": "4.26",
-              "en": "4.26"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 2,70, has usado la versión europea. La casilla extra del 00 encarece cada apuesta y casi duplica la ventaja del casino. Comparar ambas versiones es el ejemplo clásico de cómo una regla aparentemente menor cambia el resultado a largo plazo."
           }
@@ -433,13 +397,13 @@ export default {
       "exercises": [
         {
           "id": "B8-L2-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "P(7) con dos dados.",
             "en": "P(7) with two dice."
           },
-          "answer": 2,
-          "tol": 0.001,
+          "answer": 0.1667,
+          "tol": 0.01,
           "hint": {
             "es": "Cuenta cuántas combinaciones suman siete."
           },
@@ -447,24 +411,6 @@ export default {
             "es": "Hay seis formas de sumar siete con dos dados, sobre 36 resultados posibles: 6 entre 36, es decir, 1/6 o 0,1667."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "1.1667",
-              "en": "1.1667"
-            },
-            {
-              "es": "0.3334",
-              "en": "0.3334"
-            },
-            {
-              "es": "0.1667",
-              "en": "0.1667"
-            },
-            {
-              "es": "-0.8333",
-              "en": "-0.8333"
-            }
-          ],
           "explain": {
             "es": "Has contado sumas distintas en lugar de pares. El siete es el resultado más probable porque se puede formar con más combinaciones: uno y seis, dos y cinco, tres y cuatro, y sus simétricas. Esa abundancia explica su protagonismo en el craps."
           }
@@ -987,12 +933,12 @@ export default {
       "exercises": [
         {
           "id": "B8-L4-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "RTP 96 %: house edge (%).",
             "en": "RTP 96%: house edge (%)."
           },
-          "answer": 3,
+          "answer": 4,
           "tol": 0.01,
           "hint": {
             "es": "La ventaja de la casa es el complemento del retorno."
@@ -1001,36 +947,18 @@ export default {
             "es": "Si el retorno al jugador es 96 %, la ventaja de la casa es 4 %. Ambas cifras suman cien porque describen la misma repartición."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "5",
-              "en": "5"
-            },
-            {
-              "es": "8",
-              "en": "8"
-            },
-            {
-              "es": "3",
-              "en": "3"
-            },
-            {
-              "es": "4",
-              "en": "4"
-            }
-          ],
           "explain": {
             "es": "Has repetido el retorno. El RTP es lo que vuelve al jugador; la ventaja es lo que retiene el casino. Expresar una u otra es una decisión de comunicación, pero no son intercambiables y confundirlas cambia la interpretación del margen."
           }
         },
         {
           "id": "B8-L4-E2",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "House edge 3 %: RTP (%).",
             "en": "House edge 3%: RTP (%)."
           },
-          "answer": 0,
+          "answer": 97,
           "tol": 0.01,
           "hint": {
             "es": "Suma la ventaja y el retorno."
@@ -1039,24 +967,6 @@ export default {
             "es": "Con una ventaja de 3 %, el retorno al jugador es 97 %. Es el complemento exacto de la ventaja de la casa."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "97",
-              "en": "97"
-            },
-            {
-              "es": "194",
-              "en": "194"
-            },
-            {
-              "es": "96",
-              "en": "96"
-            },
-            {
-              "es": "98",
-              "en": "98"
-            }
-          ],
           "explain": {
             "es": "Has confundido ambos conceptos. El retorno es siempre mayor que la ventaja en estos juegos, porque la mayor parte del dinero se devuelve. La diferencia entre ambos es el margen que sostiene la operación. Esa relación de complemento permite pasar de una cifra a otra sin cálculos."
           }

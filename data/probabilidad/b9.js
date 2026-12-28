@@ -343,13 +343,13 @@ export default {
       "exercises": [
         {
           "id": "B9-L3-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "Entropia de moneda justa (bits).",
             "en": "Entropy of fair coin (bits)."
           },
-          "answer": 0,
-          "tol": 0.001,
+          "answer": 1,
+          "tol": 0.01,
           "hint": {
             "es": "Una moneda justa aporta un bit por lanzamiento."
           },
@@ -357,37 +357,19 @@ export default {
             "es": "La entropía de una moneda justa es 1 bit, porque hay dos resultados equiprobables y cada lanzamiento resuelve una decisión binaria."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "1",
-              "en": "1"
-            },
-            {
-              "es": "0",
-              "en": "0"
-            },
-            {
-              "es": "0.5",
-              "en": "0.5"
-            },
-            {
-              "es": "2",
-              "en": "2"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 0,5, has dado la probabilidad de cara. La entropía mide información esperada, no probabilidad de un resultado. Con dos opciones igual de probables, hacen falta exactamente dos valores para describir el resultado, y eso equivale a un bit."
           }
         },
         {
           "id": "B9-L3-E2",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "Entropia si p=1 (certeza) (bits).",
             "en": "Entropy if p=1 (certainty) (bits)."
           },
-          "answer": 3,
-          "tol": 0.001,
+          "answer": 0,
+          "tol": 0.01,
           "hint": {
             "es": "Si el resultado es seguro, no hay información que obtener."
           },
@@ -395,24 +377,6 @@ export default {
             "es": "La entropía es 0 bits cuando la probabilidad es 1, porque el resultado es seguro y no aporta información. La certeza no reduce incertidumbre: la elimina."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "-1",
-              "en": "-1"
-            },
-            {
-              "es": "1",
-              "en": "1"
-            },
-            {
-              "es": "0.5",
-              "en": "0.5"
-            },
-            {
-              "es": "0",
-              "en": "0"
-            }
-          ],
           "explain": {
             "es": "Has aplicado el caso de la moneda justa. La entropía mide sorpresa esperada: si se sabe qué va a pasar, no hay sorpresa posible. Por eso una distribución degenerada tiene entropía nula, y ese caso extremo ayuda a entender la escala de la medida."
           }

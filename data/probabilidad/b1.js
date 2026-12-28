@@ -91,13 +91,13 @@ export default {
       "exercises": [
         {
           "id": "B1-L1-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "P(no A) si P(A)=0.6.",
             "en": "P(not A) if P(A)=0.6."
           },
-          "answer": 2,
-          "tol": 0.001,
+          "answer": 0.4,
+          "tol": 0.01,
           "hint": {
             "es": "El complemento completa la probabilidad hasta uno."
           },
@@ -105,37 +105,19 @@ export default {
             "es": "La probabilidad de no A es 1 menos 0,6, es decir, 0,4. El suceso y su complemento cubren todo el espacio muestral y no se solapan."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "0.8",
-              "en": "0.8"
-            },
-            {
-              "es": "1.4",
-              "en": "1.4"
-            },
-            {
-              "es": "0.4",
-              "en": "0.4"
-            },
-            {
-              "es": "-0.6",
-              "en": "-0.6"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 0,6, has repetido la probabilidad del suceso. La regla del complemento dice que las probabilidades de un evento y su contrario suman uno, porque juntos cubren todos los resultados posibles sin solaparse. Esa relación permite calcular de forma indirecta cuando el complemento es más fácil."
           }
         },
         {
           "id": "B1-L1-E2",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "P(A union B): P(A)=0.5, P(B)=0.4, interseccion=0.2.",
             "en": "P(A union B): P(A)=0.5, P(B)=0.4, intersection=0.2."
           },
-          "answer": 1,
-          "tol": 0.001,
+          "answer": 0.7,
+          "tol": 0.01,
           "hint": {
             "es": "Suma y resta la intersección para no contarla dos veces."
           },
@@ -143,24 +125,6 @@ export default {
             "es": "0,5 más 0,4 da 0,9, y al restar 0,2 queda 0,7. La resta corrige el doble conteo de los resultados que pertenecen a ambos eventos."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "-0.3",
-              "en": "-0.3"
-            },
-            {
-              "es": "0.7",
-              "en": "0.7"
-            },
-            {
-              "es": "1.7",
-              "en": "1.7"
-            },
-            {
-              "es": "1.4",
-              "en": "1.4"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 0,9, has contado dos veces la intersección. La fórmula de la unión exige restarla porque esos resultados están incluidos en los dos conjuntos. El error es frecuente y crece con el tamaño de la intersección. Es la regla de inclusión-exclusión aplicada a dos conjuntos."
           }
@@ -260,13 +224,13 @@ export default {
       "exercises": [
         {
           "id": "B1-L2-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "P(A interseccion B) independientes: 0.4 y 0.25.",
             "en": "P(A intersection B) independent: 0.4 and 0.25."
           },
-          "answer": 2,
-          "tol": 0.001,
+          "answer": 0.1,
+          "tol": 0.01,
           "hint": {
             "es": "Con independencia, las probabilidades se multiplican."
           },
@@ -274,24 +238,6 @@ export default {
             "es": "0,4 por 0,25 es 0,1, así que la probabilidad de la intersección es 0,1. La independencia permite multiplicar porque la ocurrencia de uno no altera la del otro."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "-0.9",
-              "en": "-0.9"
-            },
-            {
-              "es": "1.1",
-              "en": "1.1"
-            },
-            {
-              "es": "0.1",
-              "en": "0.1"
-            },
-            {
-              "es": "0.2",
-              "en": "0.2"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 0,65, has sumado. La suma corresponde a la unión de eventos disjuntos, no a la intersección de independientes. Para que ocurran ambos sucesos hay que cumplir dos condiciones, y eso reduce la probabilidad en lugar de aumentarla. La multiplicación refleja que ambos sucesos deben cumplirse a la vez."
           }

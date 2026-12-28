@@ -172,12 +172,12 @@ export default {
           "exercises": [
             {
               "id": "B0-L1-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "Cuantos resultados en el espacio muestral de 3 monedas?",
                 "en": "Outcomes in sample space of 3 coins?"
               },
-              "answer": 0,
+              "answer": 8,
               "tol": 0.01,
               "hint": {
                 "es": "Cada moneda duplica las posibilidades de la anterior."
@@ -186,24 +186,6 @@ export default {
                 "es": "Tres monedas producen 2 elevado a 3, es decir, 8 resultados posibles: CCC, CCX, CXC, CXX, XCC, XCX, XXC y XXX. Cada moneda añade un factor dos al espacio muestral."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "8",
-                  "en": "8"
-                },
-                {
-                  "es": "16",
-                  "en": "16"
-                },
-                {
-                  "es": "9",
-                  "en": "9"
-                },
-                {
-                  "es": "7",
-                  "en": "7"
-                }
-              ],
               "explain": {
                 "es": "Has contado mal las combinaciones. El espacio muestral incluye todos los resultados, incluso los que parecen improbables, como tres caras o tres cruces. La regla del producto es la forma rápida de contarlos sin enumerarlos. Cuenta los resultados del espacio muestral uno a uno si hace falta."
               }
@@ -275,12 +257,12 @@ export default {
             },
             {
               "id": "B0-L1-E5",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "Dos dados: resultados posibles.",
                 "en": "Two dice: possible outcomes."
               },
-              "answer": 1,
+              "answer": 36,
               "tol": 0.01,
               "hint": {
                 "es": "Cada dado aporta seis posibilidades independientes."
@@ -289,24 +271,6 @@ export default {
                 "es": "Dos dados producen 6 por 6, es decir, 36 resultados posibles. Cada par ordenado de resultados es un elemento del espacio muestral."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "72",
-                  "en": "72"
-                },
-                {
-                  "es": "36",
-                  "en": "36"
-                },
-                {
-                  "es": "35",
-                  "en": "35"
-                },
-                {
-                  "es": "37",
-                  "en": "37"
-                }
-              ],
               "explain": {
                 "es": "Has sumado en lugar de multiplicar. La regla del producto se aplica cuando cada elección es independiente de la anterior: seis opciones para el primero y seis para el segundo dan 36 combinaciones. Sumar solo contaría los resultados de un dado por separado."
               }
@@ -408,13 +372,13 @@ export default {
           "exercises": [
             {
               "id": "B1-L1-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "P(no A) si P(A)=0.6.",
                 "en": "P(not A) if P(A)=0.6."
               },
-              "answer": 2,
-              "tol": 0.001,
+              "answer": 0.4,
+              "tol": 0.01,
               "hint": {
                 "es": "El complemento completa la probabilidad hasta uno."
               },
@@ -422,37 +386,19 @@ export default {
                 "es": "La probabilidad de no A es 1 menos 0,6, es decir, 0,4. El suceso y su complemento cubren todo el espacio muestral y no se solapan."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "0.8",
-                  "en": "0.8"
-                },
-                {
-                  "es": "1.4",
-                  "en": "1.4"
-                },
-                {
-                  "es": "0.4",
-                  "en": "0.4"
-                },
-                {
-                  "es": "-0.6",
-                  "en": "-0.6"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 0,6, has repetido la probabilidad del suceso. La regla del complemento dice que las probabilidades de un evento y su contrario suman uno, porque juntos cubren todos los resultados posibles sin solaparse. Esa relación permite calcular de forma indirecta cuando el complemento es más fácil."
               }
             },
             {
               "id": "B1-L1-E2",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "P(A union B): P(A)=0.5, P(B)=0.4, interseccion=0.2.",
                 "en": "P(A union B): P(A)=0.5, P(B)=0.4, intersection=0.2."
               },
-              "answer": 1,
-              "tol": 0.001,
+              "answer": 0.7,
+              "tol": 0.01,
               "hint": {
                 "es": "Suma y resta la intersección para no contarla dos veces."
               },
@@ -460,24 +406,6 @@ export default {
                 "es": "0,5 más 0,4 da 0,9, y al restar 0,2 queda 0,7. La resta corrige el doble conteo de los resultados que pertenecen a ambos eventos."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "-0.3",
-                  "en": "-0.3"
-                },
-                {
-                  "es": "0.7",
-                  "en": "0.7"
-                },
-                {
-                  "es": "1.7",
-                  "en": "1.7"
-                },
-                {
-                  "es": "1.4",
-                  "en": "1.4"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 0,9, has contado dos veces la intersección. La fórmula de la unión exige restarla porque esos resultados están incluidos en los dos conjuntos. El error es frecuente y crece con el tamaño de la intersección. Es la regla de inclusión-exclusión aplicada a dos conjuntos."
               }
@@ -577,13 +505,13 @@ export default {
           "exercises": [
             {
               "id": "B1-L2-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "P(A interseccion B) independientes: 0.4 y 0.25.",
                 "en": "P(A intersection B) independent: 0.4 and 0.25."
               },
-              "answer": 2,
-              "tol": 0.001,
+              "answer": 0.1,
+              "tol": 0.01,
               "hint": {
                 "es": "Con independencia, las probabilidades se multiplican."
               },
@@ -591,24 +519,6 @@ export default {
                 "es": "0,4 por 0,25 es 0,1, así que la probabilidad de la intersección es 0,1. La independencia permite multiplicar porque la ocurrencia de uno no altera la del otro."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "-0.9",
-                  "en": "-0.9"
-                },
-                {
-                  "es": "1.1",
-                  "en": "1.1"
-                },
-                {
-                  "es": "0.1",
-                  "en": "0.1"
-                },
-                {
-                  "es": "0.2",
-                  "en": "0.2"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 0,65, has sumado. La suma corresponde a la unión de eventos disjuntos, no a la intersección de independientes. Para que ocurran ambos sucesos hay que cumplir dos condiciones, y eso reduce la probabilidad en lugar de aumentarla. La multiplicación refleja que ambos sucesos deben cumplirse a la vez."
               }
@@ -744,12 +654,12 @@ export default {
           "exercises": [
             {
               "id": "B2-L1-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "Menu: 5 entrantes x 4 principales x 3 postres.",
                 "en": "Menu: 5 starters x 4 mains x 3 desserts."
               },
-              "answer": 3,
+              "answer": 60,
               "tol": 0.01,
               "hint": {
                 "es": "Cada elección multiplica las posibilidades de la anterior."
@@ -758,36 +668,18 @@ export default {
                 "es": "El menú tiene 5 por 4 por 3, es decir, 60 combinaciones. La regla del producto se aplica porque las elecciones son sucesivas e independientes entre sí."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "59",
-                  "en": "59"
-                },
-                {
-                  "es": "61",
-                  "en": "61"
-                },
-                {
-                  "es": "120",
-                  "en": "120"
-                },
-                {
-                  "es": "60",
-                  "en": "60"
-                }
-              ],
               "explain": {
                 "es": "Has sumado las opciones en lugar de multiplicarlas. La suma se usa cuando las alternativas son excluyentes entre sí; aquí se eligen las tres cosas a la vez, y cada entrante se combina con cada principal y cada postre. Esa combinación produce el producto."
               }
             },
             {
               "id": "B2-L1-E2",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "Dado de 6 caras lanzado 2 veces: resultados.",
                 "en": "6-sided die rolled twice: outcomes."
               },
-              "answer": 3,
+              "answer": 36,
               "tol": 0.01,
               "hint": {
                 "es": "Cada tirada duplica… en realidad, multiplica por seis las posibilidades."
@@ -796,24 +688,6 @@ export default {
                 "es": "Dos tiradas de un dado de seis caras producen 6 por 6, es decir, 36 resultados ordenados. Cada par (primera, segunda) es un resultado distinto."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "35",
-                  "en": "35"
-                },
-                {
-                  "es": "37",
-                  "en": "37"
-                },
-                {
-                  "es": "72",
-                  "en": "72"
-                },
-                {
-                  "es": "36",
-                  "en": "36"
-                }
-              ],
               "explain": {
                 "es": "Has sumado en lugar de multiplicar. La regla del producto cuenta pares ordenados: (1,2) y (2,1) son resultados diferentes. Esa distinción entre ordenado y no ordenado es la que separa el conteo de permutaciones del de combinaciones. Multiplica las opciones de cada etapa: es la regla del producto."
               }
@@ -916,12 +790,12 @@ export default {
           "exercises": [
             {
               "id": "B2-L2-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "P(6,2) =",
                 "en": "P(6,2) ="
               },
-              "answer": 3,
+              "answer": 30,
               "tol": 0.01,
               "hint": {
                 "es": "Multiplica 6 por 5, sin repetir el primero."
@@ -930,36 +804,18 @@ export default {
                 "es": "Las permutaciones de 6 elementos tomados de 2 en 2 son 6 por 5, es decir, 30. Se elige el primero entre seis y el segundo entre los cinco restantes."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "60",
-                  "en": "60"
-                },
-                {
-                  "es": "29",
-                  "en": "29"
-                },
-                {
-                  "es": "31",
-                  "en": "31"
-                },
-                {
-                  "es": "30",
-                  "en": "30"
-                }
-              ],
               "explain": {
                 "es": "Has permitido repetir el mismo elemento. En una permutación sin repetición, el segundo lugar no puede ocuparlo el primero, y por eso el factor baja a cinco. Esa reducción progresiva es la diferencia entre permutaciones y pares con reemplazo. Sin repetición, cada elección reduce en uno las opciones siguientes."
               }
             },
             {
               "id": "B2-L2-E2",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "4! =",
                 "en": "4! ="
               },
-              "answer": 1,
+              "answer": 24,
               "tol": 0.01,
               "hint": {
                 "es": "Multiplica todos los enteros desde el 1 hasta el 4."
@@ -968,24 +824,6 @@ export default {
                 "es": "El factorial de 4 es 4 por 3 por 2 por 1, es decir, 24. Cuenta las formas de ordenar cuatro elementos distintos."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "23",
-                  "en": "23"
-                },
-                {
-                  "es": "24",
-                  "en": "24"
-                },
-                {
-                  "es": "48",
-                  "en": "48"
-                },
-                {
-                  "es": "25",
-                  "en": "25"
-                }
-              ],
               "explain": {
                 "es": "Has multiplicado solo parte de los factores. El factorial incluye todos los enteros hasta uno, porque cada posición reduce en uno las opciones disponibles. El factorial de 0 se define como 1 para que las fórmulas de combinaciones funcionen. Un factorial multiplica todos los enteros desde n hasta 1."
               }
@@ -1090,12 +928,12 @@ export default {
           "exercises": [
             {
               "id": "B2-L3-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "C(8,2) =",
                 "en": "C(8,2) ="
               },
-              "answer": 3,
+              "answer": 28,
               "tol": 0.01,
               "hint": {
                 "es": "Usa el factorial del total entre el producto de los factoriales."
@@ -1104,36 +942,18 @@ export default {
                 "es": "Las combinaciones de 8 elementos tomados de 2 en 2 son 28. El orden no cuenta, así que se divide el número de permutaciones entre las formas de ordenar la pareja."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "27",
-                  "en": "27"
-                },
-                {
-                  "es": "29",
-                  "en": "29"
-                },
-                {
-                  "es": "56",
-                  "en": "56"
-                },
-                {
-                  "es": "28",
-                  "en": "28"
-                }
-              ],
               "explain": {
                 "es": "Has calculado permutaciones y olvidado dividir entre 2 factorial. Cada pareja se puede ordenar de dos formas, y como el orden no importa, ambas cuentan una sola vez. Esa división es la que convierte permutaciones en combinaciones. Las combinaciones no distinguen el orden; las permutaciones sí."
               }
             },
             {
               "id": "B2-L3-E2",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "C(10,3) =",
                 "en": "C(10,3) ="
               },
-              "answer": 3,
+              "answer": 120,
               "tol": 0.01,
               "hint": {
                 "es": "Diez factorial entre tres factorial por siete factorial."
@@ -1142,24 +962,6 @@ export default {
                 "es": "Las combinaciones de 10 elementos tomados de 3 en 3 son 120. Se obtiene multiplicando 10 por 9 por 8 y dividiendo entre 3 por 2 por 1."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "240",
-                  "en": "240"
-                },
-                {
-                  "es": "119",
-                  "en": "119"
-                },
-                {
-                  "es": "121",
-                  "en": "121"
-                },
-                {
-                  "es": "120",
-                  "en": "120"
-                }
-              ],
               "explain": {
                 "es": "Has calculado permutaciones. Dividir entre 3 factorial elimina las seis formas de ordenar cada trío, porque todas representan la misma combinación. Ese factor de corrección crece rápido con el tamaño del grupo elegido. Comprobar el orden de magnitud evita confundir combinaciones con permutaciones."
               }
@@ -1277,13 +1079,13 @@ export default {
           "exercises": [
             {
               "id": "B3-L1-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "Arbol: P(A)=0.4, P(B|A)=0.5. P(A y B).",
                 "en": "Tree: P(A)=0.4, P(B|A)=0.5. P(A and B)."
               },
-              "answer": 2,
-              "tol": 0.001,
+              "answer": 0.2,
+              "tol": 0.01,
               "hint": {
                 "es": "Multiplica la probabilidad del primer paso por la condicional del segundo."
               },
@@ -1291,24 +1093,6 @@ export default {
                 "es": "0,4 por 0,5 es 0,2, así que la probabilidad conjunta es 0,2. En un árbol, la probabilidad de un camino se obtiene multiplicando las ramas que lo componen."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "1.2",
-                  "en": "1.2"
-                },
-                {
-                  "es": "0.4",
-                  "en": "0.4"
-                },
-                {
-                  "es": "0.2",
-                  "en": "0.2"
-                },
-                {
-                  "es": "-0.8",
-                  "en": "-0.8"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 0,9, has sumado las probabilidades. Sumar corresponde a caminos alternativos; multiplicar, a pasos sucesivos de un mismo camino. La regla del producto refleja que hay que cumplir dos condiciones para llegar al final. El árbol hace visible esa multiplicación paso a paso y reduce los errores de planteamiento."
               }
@@ -1430,13 +1214,13 @@ export default {
           "exercises": [
             {
               "id": "B3-L2-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "P(B) si P(A)=0.6, P(B|A)=0.2, P(B|A^c)=0.5.",
                 "en": "P(B) if P(A)=0.6, P(B|A)=0.2, P(B|A^c)=0.5."
               },
-              "answer": 3,
-              "tol": 0.001,
+              "answer": 0.32,
+              "tol": 0.01,
               "hint": {
                 "es": "Suma las dos vías que llevan a B, cada una ponderada por su probabilidad."
               },
@@ -1444,24 +1228,6 @@ export default {
                 "es": "0,6 por 0,2 da 0,12, y 0,4 por 0,5 da 0,20; el total es 0,32. Ese es el teorema de la probabilidad total: se suman los caminos que llevan al suceso."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "1.32",
-                  "en": "1.32"
-                },
-                {
-                  "es": "0.64",
-                  "en": "0.64"
-                },
-                {
-                  "es": "-0.68",
-                  "en": "-0.68"
-                },
-                {
-                  "es": "0.32",
-                  "en": "0.32"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 0,7, has sumado las condicionales sin ponderarlas. Cada vía debe multiplicarse por la probabilidad de su punto de partida, porque no todas son igual de frecuentes. Olvidar ese peso es el error típico al aplicar probabilidad total. Sin los pesos, el resultado describiría una población en la que ambos grupos fueran igual de frecuentes."
               }
@@ -1597,13 +1363,13 @@ export default {
           "exercises": [
             {
               "id": "B4-L1-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "P(A|B) si P(B|A)=0.8, P(A)=0.3, P(B)=0.4.",
                 "en": "P(A|B) if P(B|A)=0.8, P(A)=0.3, P(B)=0.4."
               },
-              "answer": 1,
-              "tol": 0.001,
+              "answer": 0.6,
+              "tol": 0.01,
               "hint": {
                 "es": "Aplica Bayes: verosimilitud por prior, dividido por la probabilidad del dato."
               },
@@ -1611,24 +1377,6 @@ export default {
                 "es": "0,8 por 0,3 es 0,24, y dividido entre 0,4 da 0,6. La probabilidad posterior de A dado B es 0,6."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "1.6",
-                  "en": "1.6"
-                },
-                {
-                  "es": "0.6",
-                  "en": "0.6"
-                },
-                {
-                  "es": "1.2",
-                  "en": "1.2"
-                },
-                {
-                  "es": "-0.4",
-                  "en": "-0.4"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 0,24, has calculado la intersección y olvidado dividir. El teorema de Bayes normaliza por la probabilidad del dato observado, porque esa es la evidencia que se conoce. Sin esa división, el resultado no es una probabilidad condicionada. La división es la que convierte la intersección en probabilidad condicionada."
               }
@@ -2051,13 +1799,13 @@ export default {
           "exercises": [
             {
               "id": "B5-L2-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "Si p(0)=0.3 y p(1)=0.5, p(2) para que sume 1.",
                 "en": "If p(0)=0.3 and p(1)=0.5, p(2) to sum to 1."
               },
-              "answer": 3,
-              "tol": 0.001,
+              "answer": 0.2,
+              "tol": 0.01,
               "hint": {
                 "es": "Las probabilidades deben sumar uno."
               },
@@ -2065,24 +1813,6 @@ export default {
                 "es": "0,3 más 0,5 es 0,8, así que falta 0,2 para llegar a uno. La probabilidad de 2 es 0,2."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "1.2",
-                  "en": "1.2"
-                },
-                {
-                  "es": "0.4",
-                  "en": "0.4"
-                },
-                {
-                  "es": "-0.8",
-                  "en": "-0.8"
-                },
-                {
-                  "es": "0.2",
-                  "en": "0.2"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 0,8, has dado la suma parcial. Toda función de probabilidad debe sumar uno sobre todos los valores posibles, porque el espacio muestral es exhaustivo. Esa comprobación detecta errores en tablas y en modelos. Esa comprobación es el primer control de calidad de cualquier distribución."
               }
@@ -2108,13 +1838,13 @@ export default {
             },
             {
               "id": "B5-L2-E3",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "F(1) si p(0)=0.25, p(1)=0.5.",
                 "en": "F(1) if p(0)=0.25, p(1)=0.5."
               },
-              "answer": 3,
-              "tol": 0.001,
+              "answer": 0.75,
+              "tol": 0.01,
               "hint": {
                 "es": "La función de distribución acumula hasta ese valor."
               },
@@ -2122,24 +1852,6 @@ export default {
                 "es": "La función de distribución en 1 es 0,25 más 0,5, es decir, 0,75. Acumula la probabilidad de todos los valores menores o iguales que 1."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "-0.25",
-                  "en": "-0.25"
-                },
-                {
-                  "es": "1.5",
-                  "en": "1.5"
-                },
-                {
-                  "es": "1.75",
-                  "en": "1.75"
-                },
-                {
-                  "es": "0.75",
-                  "en": "0.75"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 0,5, has tomado solo la probabilidad de 1. La función de distribución acumula, así que incluye todos los valores anteriores. Esa diferencia explica por qué es no decreciente y termina en uno. La acumulada nunca disminuye y termina valiendo uno en el máximo."
               }
@@ -2219,13 +1931,13 @@ export default {
           "exercises": [
             {
               "id": "B5-L3-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "E(X): X=1 (p=0.5), X=2 (p=0.5).",
                 "en": "E(X): X=1 (p=0.5), X=2 (p=0.5)."
               },
-              "answer": 1,
-              "tol": 0.001,
+              "answer": 1.5,
+              "tol": 0.01,
               "hint": {
                 "es": "Suma cada valor multiplicado por su probabilidad."
               },
@@ -2233,37 +1945,19 @@ export default {
                 "es": "1 por 0,5 más 2 por 0,5 da 0,5 más 1, es decir, 1,5. La esperanza es el valor medio ponderado por las probabilidades."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "2.5",
-                  "en": "2.5"
-                },
-                {
-                  "es": "1.5",
-                  "en": "1.5"
-                },
-                {
-                  "es": "3",
-                  "en": "3"
-                },
-                {
-                  "es": "0.5",
-                  "en": "0.5"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 1,5 por intuición, coincide con el punto medio de la distribución. La esperanza no tiene por qué ser un valor posible: 1,5 no se puede obtener al lanzar una moneda, y sin embargo es el centro de gravedad de la distribución."
               }
             },
             {
               "id": "B5-L3-E2",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "Dado justo: E(X).",
                 "en": "Fair die: E(X)."
               },
-              "answer": 2,
-              "tol": 0.001,
+              "answer": 3.5,
+              "tol": 0.01,
               "hint": {
                 "es": "Suma las seis caras y divide entre seis."
               },
@@ -2271,37 +1965,19 @@ export default {
                 "es": "La suma de 1 a 6 es 21, y dividida entre 6 da 3,5. La esperanza de un dado justo es 3,5, aunque ese valor no esté en las caras."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "2.5",
-                  "en": "2.5"
-                },
-                {
-                  "es": "7",
-                  "en": "7"
-                },
-                {
-                  "es": "3.5",
-                  "en": "3.5"
-                },
-                {
-                  "es": "4.5",
-                  "en": "4.5"
-                }
-              ],
               "explain": {
                 "es": "Has elegido la cara central en lugar de promediar. La esperanza es un promedio ponderado, no una moda ni una mediana. Su interpretación es la del valor medio que se obtendría al repetir el experimento muchas veces. Pondera cada valor por su probabilidad antes de sumar."
               }
             },
             {
               "id": "B5-L3-E3",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "E(2X+3) si E(X)=4.",
                 "en": "E(2X+3) if E(X)=4."
               },
-              "answer": 3,
-              "tol": 0.001,
+              "answer": 11,
+              "tol": 0.01,
               "hint": {
                 "es": "La esperanza es lineal: saca constantes y suma términos."
               },
@@ -2309,24 +1985,6 @@ export default {
                 "es": "2 por 4 más 3 es 11. La linealidad permite transformar la esperanza sin conocer la distribución completa, solo su media."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "12",
-                  "en": "12"
-                },
-                {
-                  "es": "10",
-                  "en": "10"
-                },
-                {
-                  "es": "22",
-                  "en": "22"
-                },
-                {
-                  "es": "11",
-                  "en": "11"
-                }
-              ],
               "explain": {
                 "es": "Has multiplicado pero olvidado sumar el término constante. La propiedad E(aX+b) = aE(X)+b es una de las más útiles de la esperanza porque no exige independencia ni supuestos sobre la forma de la distribución. Es la propiedad que permite calcular con medias sin manejar la distribución entera."
               }
@@ -2406,13 +2064,13 @@ export default {
           "exercises": [
             {
               "id": "B5-L4-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "Var(X) si E(X^2)=10 y E(X)=2.",
                 "en": "Var(X) if E(X^2)=10 and E(X)=2."
               },
-              "answer": 1,
-              "tol": 0.001,
+              "answer": 6,
+              "tol": 0.01,
               "hint": {
                 "es": "Resta al momento de orden dos el cuadrado de la media."
               },
@@ -2420,37 +2078,19 @@ export default {
                 "es": "10 menos 2 al cuadrado, es decir, 10 menos 4, da 6. Esa es la varianza de la variable."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "7",
-                  "en": "7"
-                },
-                {
-                  "es": "6",
-                  "en": "6"
-                },
-                {
-                  "es": "5",
-                  "en": "5"
-                },
-                {
-                  "es": "12",
-                  "en": "12"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 6 pero dudaste del signo, el cálculo es correcto: la varianza siempre es no negativa. Si obtuviste 8, has restado la media en lugar de su cuadrado. La fórmula exige elevar al cuadrado antes de restar. Esa fórmula es la versión computacional de la definición de varianza."
               }
             },
             {
               "id": "B5-L4-E2",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "SD si la varianza es 9.",
                 "en": "SD if variance is 9."
               },
-              "answer": 2,
-              "tol": 0.001,
+              "answer": 3,
+              "tol": 0.01,
               "hint": {
                 "es": "La desviación es la raíz de la varianza."
               },
@@ -2458,24 +2098,6 @@ export default {
                 "es": "La raíz cuadrada de 9 es 3, así que la desviación típica es 3. Esa cifra vuelve a las unidades originales de la variable."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "2",
-                  "en": "2"
-                },
-                {
-                  "es": "6",
-                  "en": "6"
-                },
-                {
-                  "es": "3",
-                  "en": "3"
-                },
-                {
-                  "es": "4",
-                  "en": "4"
-                }
-              ],
               "explain": {
                 "es": "Has elevado al cuadrado en lugar de extraer la raíz. La varianza está en unidades al cuadrado y la desviación la devuelve a la escala de los datos. Por eso se reporta junto a la media y no en su lugar."
               }
@@ -2601,7 +2223,6 @@ export default {
                 "en": "E(X) if p=0.3."
               },
               "answer": 0,
-              "tol": 0.001,
               "hint": {
                 "es": "En una Bernoulli, la media es la probabilidad de éxito."
               },
@@ -2609,37 +2230,37 @@ export default {
                 "es": "La esperanza es 0,3, igual a la probabilidad de éxito. Una Bernoulli solo toma los valores 0 y 1, y su media es exactamente p."
               },
               "xp": 10,
+              "explain": {
+                "es": "Si respondiste 0,5, has supuesto una moneda justa. La esperanza de una Bernoulli es p, sea cual sea su valor. Esa simplicidad explica por qué la Bernoulli es el ladrillo con el que se construyen modelos más complejos. Esa media simple es la que después se multiplica al sumar ensayos."
+              },
               "choices": [
                 {
-                  "es": "0.3",
+                  "es": "0,3",
                   "en": "0.3"
                 },
                 {
-                  "es": "1.3",
+                  "es": "1,3",
                   "en": "1.3"
                 },
                 {
-                  "es": "-0.7",
+                  "es": "-0,7",
                   "en": "-0.7"
                 },
                 {
-                  "es": "0.6",
+                  "es": "0,6",
                   "en": "0.6"
                 }
-              ],
-              "explain": {
-                "es": "Si respondiste 0,5, has supuesto una moneda justa. La esperanza de una Bernoulli es p, sea cual sea su valor. Esa simplicidad explica por qué la Bernoulli es el ladrillo con el que se construyen modelos más complejos. Esa media simple es la que después se multiplica al sumar ensayos."
-              }
+              ]
             },
             {
               "id": "B6-L1-E2",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "Var(X) si p=0.3.",
                 "en": "Var(X) if p=0.3."
               },
-              "answer": 3,
-              "tol": 0.001,
+              "answer": 0.21,
+              "tol": 0.01,
               "hint": {
                 "es": "Multiplica la probabilidad de éxito por la de fracaso."
               },
@@ -2647,24 +2268,6 @@ export default {
                 "es": "La varianza es 0,3 por 0,7, es decir, 0,21. Es máxima cuando p vale 0,5 y se anula en los extremos."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "0.42",
-                  "en": "0.42"
-                },
-                {
-                  "es": "1.21",
-                  "en": "1.21"
-                },
-                {
-                  "es": "-0.79",
-                  "en": "-0.79"
-                },
-                {
-                  "es": "0.21",
-                  "en": "0.21"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 0,3, has repetido la media. La varianza de una Bernoulli es p por uno menos p, y esa fórmula muestra por qué los sucesos casi seguros o casi imposibles tienen poca variabilidad: no hay incertidumbre que medir. Por eso la varianza de una proporción se calcula con el mismo producto."
               }
@@ -2770,13 +2373,13 @@ export default {
           "exercises": [
             {
               "id": "B6-L2-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "X~B(10,0.5): E(X).",
                 "en": "X~B(10,0.5): E(X)."
               },
-              "answer": 1,
-              "tol": 0.001,
+              "answer": 5,
+              "tol": 0.01,
               "hint": {
                 "es": "Multiplica el número de ensayos por la probabilidad de éxito."
               },
@@ -2784,37 +2387,19 @@ export default {
                 "es": "La esperanza es 10 por 0,5, es decir, 5. En diez lanzamientos de moneda justa se esperan cinco caras."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "4",
-                  "en": "4"
-                },
-                {
-                  "es": "5",
-                  "en": "5"
-                },
-                {
-                  "es": "10",
-                  "en": "10"
-                },
-                {
-                  "es": "6",
-                  "en": "6"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 0,5, has dado la probabilidad de un ensayo. La media de la binomial escala con el número de ensayos: si se duplican los lanzamientos, se duplica el número esperado de éxitos. Esa proporcionalidad es la que hace útil el modelo."
               }
             },
             {
               "id": "B6-L2-E2",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "X~B(10,0.5): Var(X).",
                 "en": "X~B(10,0.5): Var(X)."
               },
-              "answer": 2,
-              "tol": 0.001,
+              "answer": 2.5,
+              "tol": 0.01,
               "hint": {
                 "es": "Multiplica n por p y por uno menos p."
               },
@@ -2822,24 +2407,6 @@ export default {
                 "es": "La varianza es 10 por 0,5 por 0,5, es decir, 2,5. Su raíz, la desviación, es aproximadamente 1,58."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "1.5",
-                  "en": "1.5"
-                },
-                {
-                  "es": "3.5",
-                  "en": "3.5"
-                },
-                {
-                  "es": "2.5",
-                  "en": "2.5"
-                },
-                {
-                  "es": "5",
-                  "en": "5"
-                }
-              ],
               "explain": {
                 "es": "Has dado la media. La varianza de la binomial alcanza su máximo con p igual a 0,5 y disminuye hacia los extremos. Esa dependencia explica por qué una proporción cercana a cero tiene menos variabilidad. Su raíz cuadrada, la desviación, se mide en número de éxitos."
               }
@@ -3025,13 +2592,13 @@ export default {
             },
             {
               "id": "B6-L3-E3",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "P(X=0) si lambda=2: e^{-2}.",
                 "en": "P(X=0) if lambda=2: e^{-2}."
               },
-              "answer": 2,
-              "tol": 0.001,
+              "answer": 0.1353,
+              "tol": 0.01,
               "hint": {
                 "es": "Aplica la fórmula de Poisson para cero eventos."
               },
@@ -3039,24 +2606,6 @@ export default {
                 "es": "La probabilidad de cero eventos con lambda igual a 2 es e elevado a menos 2, aproximadamente 0,1353. Es decir, un 13,5 %."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "1.1353",
-                  "en": "1.1353"
-                },
-                {
-                  "es": "-0.8647",
-                  "en": "-0.8647"
-                },
-                {
-                  "es": "0.1353",
-                  "en": "0.1353"
-                },
-                {
-                  "es": "0.2706",
-                  "en": "0.2706"
-                }
-              ],
               "explain": {
                 "es": "Has supuesto que cero eventos es imposible. En Poisson, la probabilidad de cero es positiva y decrece a medida que aumenta lambda. Ese valor es la base para calcular la probabilidad de al menos un evento, que es su complemento."
               }
@@ -3583,13 +3132,13 @@ export default {
           "exercises": [
             {
               "id": "B7-L3-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "lambda=2: E(X) (exponencial).",
                 "en": "lambda=2: E(X) (exponential)."
               },
-              "answer": 0,
-              "tol": 0.001,
+              "answer": 0.5,
+              "tol": 0.01,
               "hint": {
                 "es": "La media es el inverso de la tasa."
               },
@@ -3597,37 +3146,19 @@ export default {
                 "es": "La esperanza es 1 dividido entre 2, es decir, 0,5. Si lambda representa eventos por unidad de tiempo, el tiempo medio entre eventos es su inverso."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "0.5",
-                  "en": "0.5"
-                },
-                {
-                  "es": "-0.5",
-                  "en": "-0.5"
-                },
-                {
-                  "es": "1",
-                  "en": "1"
-                },
-                {
-                  "es": "1.5",
-                  "en": "1.5"
-                }
-              ],
               "explain": {
                 "es": "Has dado la tasa en lugar de la media. En la exponencial, lambda mide frecuencia y la media mide tiempo: son magnitudes inversas. Confundirlas cambia por completo la interpretación del resultado. Si lambda se expresa en eventos por hora, la media se expresa en horas por evento."
               }
             },
             {
               "id": "B7-L3-E2",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "lambda=2: P(X > 1) = e^{-2}.",
                 "en": "lambda=2: P(X > 1) = e^{-2}."
               },
-              "answer": 1,
-              "tol": 0.001,
+              "answer": 0.1353,
+              "tol": 0.01,
               "hint": {
                 "es": "La supervivencia decae exponencialmente con el tiempo."
               },
@@ -3635,24 +3166,6 @@ export default {
                 "es": "La probabilidad de superar una unidad de tiempo es e elevado a menos 2, aproximadamente 0,1353. Es decir, un 13,5 %."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "0.2706",
-                  "en": "0.2706"
-                },
-                {
-                  "es": "0.1353",
-                  "en": "0.1353"
-                },
-                {
-                  "es": "-0.8647",
-                  "en": "-0.8647"
-                },
-                {
-                  "es": "1.1353",
-                  "en": "1.1353"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 0,5, has usado la media como probabilidad. La media indica el tiempo esperado, no la probabilidad de superar un umbral concreto. La función de supervivencia decae de forma exponencial y su valor depende del tiempo transcurrido. El complemento, uno menos ese valor, es la probabilidad de no superar la unidad."
               }
@@ -3833,13 +3346,13 @@ export default {
           "exercises": [
             {
               "id": "B8-L1-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "House edge europea (en %).",
                 "en": "European house edge (%)."
               },
-              "answer": 1,
-              "tol": 0.1,
+              "answer": 2.7,
+              "tol": 0.01,
               "hint": {
                 "es": "Divide los números que no pagan entre el total de casillas."
               },
@@ -3847,37 +3360,19 @@ export default {
                 "es": "La ventaja de la casa en la ruleta europea es 1 entre 37, aproximadamente 2,70 %. Hay 37 casillas y se paga como si hubiera 36."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "5.4",
-                  "en": "5.4"
-                },
-                {
-                  "es": "2.7",
-                  "en": "2.7"
-                },
-                {
-                  "es": "1.7",
-                  "en": "1.7"
-                },
-                {
-                  "es": "3.7",
-                  "en": "3.7"
-                }
-              ],
               "explain": {
                 "es": "Has ignorado el cero. El pago se calcula como si el cero no existiera, pero la bola puede caer en él, y esa casilla extra es la que sostiene la ventaja. Ese pequeño porcentaje repetido en miles de apuestas es el beneficio del casino."
               }
             },
             {
               "id": "B8-L1-E2",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "House edge americana (en %).",
                 "en": "American house edge (%)."
               },
-              "answer": 0,
-              "tol": 0.1,
+              "answer": 5.26,
+              "tol": 0.01,
               "hint": {
                 "es": "La ruleta americana añade una casilla más."
               },
@@ -3885,24 +3380,6 @@ export default {
                 "es": "La ventaja en la ruleta americana es 2 entre 38, aproximadamente 5,26 %. El doble cero añade una casilla sin aumentar los pagos."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "5.26",
-                  "en": "5.26"
-                },
-                {
-                  "es": "10.52",
-                  "en": "10.52"
-                },
-                {
-                  "es": "6.26",
-                  "en": "6.26"
-                },
-                {
-                  "es": "4.26",
-                  "en": "4.26"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 2,70, has usado la versión europea. La casilla extra del 00 encarece cada apuesta y casi duplica la ventaja del casino. Comparar ambas versiones es el ejemplo clásico de cómo una regla aparentemente menor cambia el resultado a largo plazo."
               }
@@ -4115,13 +3592,13 @@ export default {
           "exercises": [
             {
               "id": "B8-L2-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "P(7) con dos dados.",
                 "en": "P(7) with two dice."
               },
-              "answer": 2,
-              "tol": 0.001,
+              "answer": 0.1667,
+              "tol": 0.01,
               "hint": {
                 "es": "Cuenta cuántas combinaciones suman siete."
               },
@@ -4129,24 +3606,6 @@ export default {
                 "es": "Hay seis formas de sumar siete con dos dados, sobre 36 resultados posibles: 6 entre 36, es decir, 1/6 o 0,1667."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "1.1667",
-                  "en": "1.1667"
-                },
-                {
-                  "es": "0.3334",
-                  "en": "0.3334"
-                },
-                {
-                  "es": "0.1667",
-                  "en": "0.1667"
-                },
-                {
-                  "es": "-0.8333",
-                  "en": "-0.8333"
-                }
-              ],
               "explain": {
                 "es": "Has contado sumas distintas en lugar de pares. El siete es el resultado más probable porque se puede formar con más combinaciones: uno y seis, dos y cinco, tres y cuatro, y sus simétricas. Esa abundancia explica su protagonismo en el craps."
               }
@@ -4669,12 +4128,12 @@ export default {
           "exercises": [
             {
               "id": "B8-L4-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "RTP 96 %: house edge (%).",
                 "en": "RTP 96%: house edge (%)."
               },
-              "answer": 3,
+              "answer": 4,
               "tol": 0.01,
               "hint": {
                 "es": "La ventaja de la casa es el complemento del retorno."
@@ -4683,36 +4142,18 @@ export default {
                 "es": "Si el retorno al jugador es 96 %, la ventaja de la casa es 4 %. Ambas cifras suman cien porque describen la misma repartición."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "5",
-                  "en": "5"
-                },
-                {
-                  "es": "8",
-                  "en": "8"
-                },
-                {
-                  "es": "3",
-                  "en": "3"
-                },
-                {
-                  "es": "4",
-                  "en": "4"
-                }
-              ],
               "explain": {
                 "es": "Has repetido el retorno. El RTP es lo que vuelve al jugador; la ventaja es lo que retiene el casino. Expresar una u otra es una decisión de comunicación, pero no son intercambiables y confundirlas cambia la interpretación del margen."
               }
             },
             {
               "id": "B8-L4-E2",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "House edge 3 %: RTP (%).",
                 "en": "House edge 3%: RTP (%)."
               },
-              "answer": 0,
+              "answer": 97,
               "tol": 0.01,
               "hint": {
                 "es": "Suma la ventaja y el retorno."
@@ -4721,24 +4162,6 @@ export default {
                 "es": "Con una ventaja de 3 %, el retorno al jugador es 97 %. Es el complemento exacto de la ventaja de la casa."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "97",
-                  "en": "97"
-                },
-                {
-                  "es": "194",
-                  "en": "194"
-                },
-                {
-                  "es": "96",
-                  "en": "96"
-                },
-                {
-                  "es": "98",
-                  "en": "98"
-                }
-              ],
               "explain": {
                 "es": "Has confundido ambos conceptos. El retorno es siempre mayor que la ventaja en estos juegos, porque la mayor parte del dinero se devuelve. La diferencia entre ambos es el margen que sostiene la operación. Esa relación de complemento permite pasar de una cifra a otra sin cálculos."
               }
@@ -5433,13 +4856,13 @@ export default {
           "exercises": [
             {
               "id": "B9-L3-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "Entropia de moneda justa (bits).",
                 "en": "Entropy of fair coin (bits)."
               },
-              "answer": 0,
-              "tol": 0.001,
+              "answer": 1,
+              "tol": 0.01,
               "hint": {
                 "es": "Una moneda justa aporta un bit por lanzamiento."
               },
@@ -5447,37 +4870,19 @@ export default {
                 "es": "La entropía de una moneda justa es 1 bit, porque hay dos resultados equiprobables y cada lanzamiento resuelve una decisión binaria."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "1",
-                  "en": "1"
-                },
-                {
-                  "es": "0",
-                  "en": "0"
-                },
-                {
-                  "es": "0.5",
-                  "en": "0.5"
-                },
-                {
-                  "es": "2",
-                  "en": "2"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 0,5, has dado la probabilidad de cara. La entropía mide información esperada, no probabilidad de un resultado. Con dos opciones igual de probables, hacen falta exactamente dos valores para describir el resultado, y eso equivale a un bit."
               }
             },
             {
               "id": "B9-L3-E2",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "Entropia si p=1 (certeza) (bits).",
                 "en": "Entropy if p=1 (certainty) (bits)."
               },
-              "answer": 3,
-              "tol": 0.001,
+              "answer": 0,
+              "tol": 0.01,
               "hint": {
                 "es": "Si el resultado es seguro, no hay información que obtener."
               },
@@ -5485,24 +4890,6 @@ export default {
                 "es": "La entropía es 0 bits cuando la probabilidad es 1, porque el resultado es seguro y no aporta información. La certeza no reduce incertidumbre: la elimina."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "-1",
-                  "en": "-1"
-                },
-                {
-                  "es": "1",
-                  "en": "1"
-                },
-                {
-                  "es": "0.5",
-                  "en": "0.5"
-                },
-                {
-                  "es": "0",
-                  "en": "0"
-                }
-              ],
               "explain": {
                 "es": "Has aplicado el caso de la moneda justa. La entropía mide sorpresa esperada: si se sabe qué va a pasar, no hay sorpresa posible. Por eso una distribución degenerada tiene entropía nula, y ese caso extremo ayuda a entender la escala de la medida."
               }

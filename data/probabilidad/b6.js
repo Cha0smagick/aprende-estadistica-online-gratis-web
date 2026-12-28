@@ -96,7 +96,6 @@ export default {
             "en": "E(X) if p=0.3."
           },
           "answer": 0,
-          "tol": 0.001,
           "hint": {
             "es": "En una Bernoulli, la media es la probabilidad de éxito."
           },
@@ -104,37 +103,37 @@ export default {
             "es": "La esperanza es 0,3, igual a la probabilidad de éxito. Una Bernoulli solo toma los valores 0 y 1, y su media es exactamente p."
           },
           "xp": 10,
+          "explain": {
+            "es": "Si respondiste 0,5, has supuesto una moneda justa. La esperanza de una Bernoulli es p, sea cual sea su valor. Esa simplicidad explica por qué la Bernoulli es el ladrillo con el que se construyen modelos más complejos. Esa media simple es la que después se multiplica al sumar ensayos."
+          },
           "choices": [
             {
-              "es": "0.3",
+              "es": "0,3",
               "en": "0.3"
             },
             {
-              "es": "1.3",
+              "es": "1,3",
               "en": "1.3"
             },
             {
-              "es": "-0.7",
+              "es": "-0,7",
               "en": "-0.7"
             },
             {
-              "es": "0.6",
+              "es": "0,6",
               "en": "0.6"
             }
-          ],
-          "explain": {
-            "es": "Si respondiste 0,5, has supuesto una moneda justa. La esperanza de una Bernoulli es p, sea cual sea su valor. Esa simplicidad explica por qué la Bernoulli es el ladrillo con el que se construyen modelos más complejos. Esa media simple es la que después se multiplica al sumar ensayos."
-          }
+          ]
         },
         {
           "id": "B6-L1-E2",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "Var(X) si p=0.3.",
             "en": "Var(X) if p=0.3."
           },
-          "answer": 3,
-          "tol": 0.001,
+          "answer": 0.21,
+          "tol": 0.01,
           "hint": {
             "es": "Multiplica la probabilidad de éxito por la de fracaso."
           },
@@ -142,24 +141,6 @@ export default {
             "es": "La varianza es 0,3 por 0,7, es decir, 0,21. Es máxima cuando p vale 0,5 y se anula en los extremos."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "0.42",
-              "en": "0.42"
-            },
-            {
-              "es": "1.21",
-              "en": "1.21"
-            },
-            {
-              "es": "-0.79",
-              "en": "-0.79"
-            },
-            {
-              "es": "0.21",
-              "en": "0.21"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 0,3, has repetido la media. La varianza de una Bernoulli es p por uno menos p, y esa fórmula muestra por qué los sucesos casi seguros o casi imposibles tienen poca variabilidad: no hay incertidumbre que medir. Por eso la varianza de una proporción se calcula con el mismo producto."
           }
@@ -265,13 +246,13 @@ export default {
       "exercises": [
         {
           "id": "B6-L2-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "X~B(10,0.5): E(X).",
             "en": "X~B(10,0.5): E(X)."
           },
-          "answer": 1,
-          "tol": 0.001,
+          "answer": 5,
+          "tol": 0.01,
           "hint": {
             "es": "Multiplica el número de ensayos por la probabilidad de éxito."
           },
@@ -279,37 +260,19 @@ export default {
             "es": "La esperanza es 10 por 0,5, es decir, 5. En diez lanzamientos de moneda justa se esperan cinco caras."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "4",
-              "en": "4"
-            },
-            {
-              "es": "5",
-              "en": "5"
-            },
-            {
-              "es": "10",
-              "en": "10"
-            },
-            {
-              "es": "6",
-              "en": "6"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 0,5, has dado la probabilidad de un ensayo. La media de la binomial escala con el número de ensayos: si se duplican los lanzamientos, se duplica el número esperado de éxitos. Esa proporcionalidad es la que hace útil el modelo."
           }
         },
         {
           "id": "B6-L2-E2",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "X~B(10,0.5): Var(X).",
             "en": "X~B(10,0.5): Var(X)."
           },
-          "answer": 2,
-          "tol": 0.001,
+          "answer": 2.5,
+          "tol": 0.01,
           "hint": {
             "es": "Multiplica n por p y por uno menos p."
           },
@@ -317,24 +280,6 @@ export default {
             "es": "La varianza es 10 por 0,5 por 0,5, es decir, 2,5. Su raíz, la desviación, es aproximadamente 1,58."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "1.5",
-              "en": "1.5"
-            },
-            {
-              "es": "3.5",
-              "en": "3.5"
-            },
-            {
-              "es": "2.5",
-              "en": "2.5"
-            },
-            {
-              "es": "5",
-              "en": "5"
-            }
-          ],
           "explain": {
             "es": "Has dado la media. La varianza de la binomial alcanza su máximo con p igual a 0,5 y disminuye hacia los extremos. Esa dependencia explica por qué una proporción cercana a cero tiene menos variabilidad. Su raíz cuadrada, la desviación, se mide en número de éxitos."
           }
@@ -520,13 +465,13 @@ export default {
         },
         {
           "id": "B6-L3-E3",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "P(X=0) si lambda=2: e^{-2}.",
             "en": "P(X=0) if lambda=2: e^{-2}."
           },
-          "answer": 2,
-          "tol": 0.001,
+          "answer": 0.1353,
+          "tol": 0.01,
           "hint": {
             "es": "Aplica la fórmula de Poisson para cero eventos."
           },
@@ -534,24 +479,6 @@ export default {
             "es": "La probabilidad de cero eventos con lambda igual a 2 es e elevado a menos 2, aproximadamente 0,1353. Es decir, un 13,5 %."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "1.1353",
-              "en": "1.1353"
-            },
-            {
-              "es": "-0.8647",
-              "en": "-0.8647"
-            },
-            {
-              "es": "0.1353",
-              "en": "0.1353"
-            },
-            {
-              "es": "0.2706",
-              "en": "0.2706"
-            }
-          ],
           "explain": {
             "es": "Has supuesto que cero eventos es imposible. En Poisson, la probabilidad de cero es positiva y decrece a medida que aumenta lambda. Ese valor es la base para calcular la probabilidad de al menos un evento, que es su complemento."
           }

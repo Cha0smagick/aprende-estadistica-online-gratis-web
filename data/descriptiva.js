@@ -1010,30 +1010,12 @@ export default {
             },
             {
               "id": "A0-L4-E3",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "¿Cuántas cifras significativas tiene 0,02030?",
                 "en": "Significant figures in 0.02030?"
               },
-              "choices": [
-                {
-                  "es": "2",
-                  "en": "2"
-                },
-                {
-                  "es": "3",
-                  "en": "3"
-                },
-                {
-                  "es": "4",
-                  "en": "4"
-                },
-                {
-                  "es": "5",
-                  "en": "5"
-                }
-              ],
-              "answer": 2,
+              "answer": 4,
               "hint": {
                 "es": "Los ceros iniciales no cuentan; los finales tras la coma sí."
               },
@@ -1043,7 +1025,8 @@ export default {
               "explain": {
                 "es": "Si contaste dos, ignoraste los ceros intermedios y finales. Entre las cifras significativas se cuentan las que aportan información sobre la precisión, incluidos los ceros situados entre cifras distintas de cero o al final. Los ceros finales tras la coma sí cuentan porque indican precisión medida."
               },
-              "xp": 10
+              "xp": 10,
+              "tol": 0.01
             },
             {
               "id": "A0-L4-E4",
@@ -8992,30 +8975,12 @@ export default {
             },
             {
               "id": "A5-L4-E5",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "Fuera de ±3σ en una normal, la probabilidad es aprox.:",
                 "en": "Outside ±3σ in a normal, probability is approx.:"
               },
-              "choices": [
-                {
-                  "es": "5 %",
-                  "en": "5%"
-                },
-                {
-                  "es": "0,3 %",
-                  "en": "0.3%"
-                },
-                {
-                  "es": "32 %",
-                  "en": "32%"
-                },
-                {
-                  "es": "95 %",
-                  "en": "95%"
-                }
-              ],
-              "answer": 1,
+              "answer": 0.3,
               "hint": {
                 "es": "Es el complemento del 99,7 %."
               },
@@ -9025,7 +8990,8 @@ export default {
               "explain": {
                 "es": "Has mezclado el tramo de dos desviaciones. Fuera de dos desviaciones queda alrededor del 5 %; fuera de tres, solo tres décimas. Confundir ambos umbrales cambia por completo la evaluación de un suceso extremo. En control de calidad, ese 0,3 % justifica los límites de aviso de los gráficos de control."
               },
-              "xp": 10
+              "xp": 10,
+              "tol": 0.01
             }
           ]
         },

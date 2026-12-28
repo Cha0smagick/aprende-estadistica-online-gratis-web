@@ -466,13 +466,13 @@ export default {
         },
         {
           "id": "C7-L2-E3",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "gl1 si k=4.",
             "en": "df1 if k=4."
           },
-          "answer": 2,
-          "tol": 0.001,
+          "answer": 3,
+          "tol": 0.01,
           "hint": {
             "es": "Se estima una media por grupo menos la global."
           },
@@ -480,37 +480,19 @@ export default {
             "es": "Con cuatro grupos, los grados de libertad del numerador son 3, porque se calculan cuatro medias y una media global. El resultado es k menos uno."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "2",
-              "en": "2"
-            },
-            {
-              "es": "4",
-              "en": "4"
-            },
-            {
-              "es": "3",
-              "en": "3"
-            },
-            {
-              "es": "6",
-              "en": "6"
-            }
-          ],
           "explain": {
             "es": "Has usado el número de grupos sin restar la media global. Los grados de libertad reflejan cuánta información independiente queda tras estimar los parámetros. Ese valor determina la distribución F y, con ella, el valor crítico. Ese número también se llama grados de libertad del numerador."
           }
         },
         {
           "id": "C7-L2-E4",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "gl2 si N=30, k=3.",
             "en": "df2 if N=30, k=3."
           },
-          "answer": 0,
-          "tol": 0.001,
+          "answer": 27,
+          "tol": 0.01,
           "hint": {
             "es": "Cada grupo consume un grado de libertad."
           },
@@ -518,24 +500,6 @@ export default {
             "es": "Con 30 observaciones y 3 grupos, los grados de libertad del denominador son 27, es decir, N menos k. Esa cifra mide la información disponible para estimar la variabilidad interna."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "27",
-              "en": "27"
-            },
-            {
-              "es": "26",
-              "en": "26"
-            },
-            {
-              "es": "28",
-              "en": "28"
-            },
-            {
-              "es": "54",
-              "en": "54"
-            }
-          ],
           "explain": {
             "es": "Has restado solo uno. El denominador de la ANOVA estima la variabilidad dentro de cada grupo, y cada grupo requiere su propia media. Por eso se restan tantos grados como grupos, no solo uno. Con grupos muy desiguales, ese reparto cambia y conviene revisarlo."
           }
@@ -1013,13 +977,13 @@ export default {
         },
         {
           "id": "C7-L4-E4",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "Bonferroni: α=0,05, 4 comparaciones → α por comparación.",
             "en": "Bonferroni: α=0.05, 4 comparisons → α per comparison."
           },
-          "answer": 0,
-          "tol": 0.0001,
+          "answer": 0.0125,
+          "tol": 0.01,
           "hint": {
             "es": "Divide el nivel entre el número de comparaciones."
           },
@@ -1027,24 +991,6 @@ export default {
             "es": "0,05 entre 4 es 0,0125, así que cada comparación se evalúa con ese nivel ajustado. El resultado es más exigente que el 5 % original."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "0.0125",
-              "en": "0.0125"
-            },
-            {
-              "es": "0.025",
-              "en": "0.025"
-            },
-            {
-              "es": "-0.9875",
-              "en": "-0.9875"
-            },
-            {
-              "es": "1.0125",
-              "en": "1.0125"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 0,2, has invertido el cociente. Bonferroni reparte el presupuesto de error entre las comparaciones, de modo que el nivel por contraste baja al aumentar el número. Ese reparto garantiza que el error global no supere el nivel original."
           }

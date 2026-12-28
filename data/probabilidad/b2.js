@@ -84,12 +84,12 @@ export default {
       "exercises": [
         {
           "id": "B2-L1-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "Menu: 5 entrantes x 4 principales x 3 postres.",
             "en": "Menu: 5 starters x 4 mains x 3 desserts."
           },
-          "answer": 3,
+          "answer": 60,
           "tol": 0.01,
           "hint": {
             "es": "Cada elección multiplica las posibilidades de la anterior."
@@ -98,36 +98,18 @@ export default {
             "es": "El menú tiene 5 por 4 por 3, es decir, 60 combinaciones. La regla del producto se aplica porque las elecciones son sucesivas e independientes entre sí."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "59",
-              "en": "59"
-            },
-            {
-              "es": "61",
-              "en": "61"
-            },
-            {
-              "es": "120",
-              "en": "120"
-            },
-            {
-              "es": "60",
-              "en": "60"
-            }
-          ],
           "explain": {
             "es": "Has sumado las opciones en lugar de multiplicarlas. La suma se usa cuando las alternativas son excluyentes entre sí; aquí se eligen las tres cosas a la vez, y cada entrante se combina con cada principal y cada postre. Esa combinación produce el producto."
           }
         },
         {
           "id": "B2-L1-E2",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "Dado de 6 caras lanzado 2 veces: resultados.",
             "en": "6-sided die rolled twice: outcomes."
           },
-          "answer": 3,
+          "answer": 36,
           "tol": 0.01,
           "hint": {
             "es": "Cada tirada duplica… en realidad, multiplica por seis las posibilidades."
@@ -136,24 +118,6 @@ export default {
             "es": "Dos tiradas de un dado de seis caras producen 6 por 6, es decir, 36 resultados ordenados. Cada par (primera, segunda) es un resultado distinto."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "35",
-              "en": "35"
-            },
-            {
-              "es": "37",
-              "en": "37"
-            },
-            {
-              "es": "72",
-              "en": "72"
-            },
-            {
-              "es": "36",
-              "en": "36"
-            }
-          ],
           "explain": {
             "es": "Has sumado en lugar de multiplicar. La regla del producto cuenta pares ordenados: (1,2) y (2,1) son resultados diferentes. Esa distinción entre ordenado y no ordenado es la que separa el conteo de permutaciones del de combinaciones. Multiplica las opciones de cada etapa: es la regla del producto."
           }
@@ -256,12 +220,12 @@ export default {
       "exercises": [
         {
           "id": "B2-L2-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "P(6,2) =",
             "en": "P(6,2) ="
           },
-          "answer": 3,
+          "answer": 30,
           "tol": 0.01,
           "hint": {
             "es": "Multiplica 6 por 5, sin repetir el primero."
@@ -270,36 +234,18 @@ export default {
             "es": "Las permutaciones de 6 elementos tomados de 2 en 2 son 6 por 5, es decir, 30. Se elige el primero entre seis y el segundo entre los cinco restantes."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "60",
-              "en": "60"
-            },
-            {
-              "es": "29",
-              "en": "29"
-            },
-            {
-              "es": "31",
-              "en": "31"
-            },
-            {
-              "es": "30",
-              "en": "30"
-            }
-          ],
           "explain": {
             "es": "Has permitido repetir el mismo elemento. En una permutación sin repetición, el segundo lugar no puede ocuparlo el primero, y por eso el factor baja a cinco. Esa reducción progresiva es la diferencia entre permutaciones y pares con reemplazo. Sin repetición, cada elección reduce en uno las opciones siguientes."
           }
         },
         {
           "id": "B2-L2-E2",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "4! =",
             "en": "4! ="
           },
-          "answer": 1,
+          "answer": 24,
           "tol": 0.01,
           "hint": {
             "es": "Multiplica todos los enteros desde el 1 hasta el 4."
@@ -308,24 +254,6 @@ export default {
             "es": "El factorial de 4 es 4 por 3 por 2 por 1, es decir, 24. Cuenta las formas de ordenar cuatro elementos distintos."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "23",
-              "en": "23"
-            },
-            {
-              "es": "24",
-              "en": "24"
-            },
-            {
-              "es": "48",
-              "en": "48"
-            },
-            {
-              "es": "25",
-              "en": "25"
-            }
-          ],
           "explain": {
             "es": "Has multiplicado solo parte de los factores. El factorial incluye todos los enteros hasta uno, porque cada posición reduce en uno las opciones disponibles. El factorial de 0 se define como 1 para que las fórmulas de combinaciones funcionen. Un factorial multiplica todos los enteros desde n hasta 1."
           }
@@ -430,12 +358,12 @@ export default {
       "exercises": [
         {
           "id": "B2-L3-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "C(8,2) =",
             "en": "C(8,2) ="
           },
-          "answer": 3,
+          "answer": 28,
           "tol": 0.01,
           "hint": {
             "es": "Usa el factorial del total entre el producto de los factoriales."
@@ -444,36 +372,18 @@ export default {
             "es": "Las combinaciones de 8 elementos tomados de 2 en 2 son 28. El orden no cuenta, así que se divide el número de permutaciones entre las formas de ordenar la pareja."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "27",
-              "en": "27"
-            },
-            {
-              "es": "29",
-              "en": "29"
-            },
-            {
-              "es": "56",
-              "en": "56"
-            },
-            {
-              "es": "28",
-              "en": "28"
-            }
-          ],
           "explain": {
             "es": "Has calculado permutaciones y olvidado dividir entre 2 factorial. Cada pareja se puede ordenar de dos formas, y como el orden no importa, ambas cuentan una sola vez. Esa división es la que convierte permutaciones en combinaciones. Las combinaciones no distinguen el orden; las permutaciones sí."
           }
         },
         {
           "id": "B2-L3-E2",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "C(10,3) =",
             "en": "C(10,3) ="
           },
-          "answer": 3,
+          "answer": 120,
           "tol": 0.01,
           "hint": {
             "es": "Diez factorial entre tres factorial por siete factorial."
@@ -482,24 +392,6 @@ export default {
             "es": "Las combinaciones de 10 elementos tomados de 3 en 3 son 120. Se obtiene multiplicando 10 por 9 por 8 y dividiendo entre 3 por 2 por 1."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "240",
-              "en": "240"
-            },
-            {
-              "es": "119",
-              "en": "119"
-            },
-            {
-              "es": "121",
-              "en": "121"
-            },
-            {
-              "es": "120",
-              "en": "120"
-            }
-          ],
           "explain": {
             "es": "Has calculado permutaciones. Dividir entre 3 factorial elimina las seis formas de ordenar cada trío, porque todas representan la misma combinación. Ese factor de corrección crece rápido con el tamaño del grupo elegido. Comprobar el orden de magnitud evita confundir combinaciones con permutaciones."
           }

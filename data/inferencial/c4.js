@@ -149,13 +149,13 @@ export default {
       "exercises": [
         {
           "id": "C4-L1-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "z: x̄=105, μ0=100, σ=10, n=25.",
             "en": "z: x̄=105, μ0=100, σ=10, n=25."
           },
-          "answer": 1,
-          "tol": 0.001,
+          "answer": 2.5,
+          "tol": 0.01,
           "hint": {
             "es": "Resta el valor nulo y divide por el error estándar."
           },
@@ -163,24 +163,6 @@ export default {
             "es": "El error estándar es 10 entre 5, es decir, 2; la diferencia es 5, y el cociente da 2,5. El valor está dos desviaciones y media por encima del valor nulo."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "3.5",
-              "en": "3.5"
-            },
-            {
-              "es": "2.5",
-              "en": "2.5"
-            },
-            {
-              "es": "1.5",
-              "en": "1.5"
-            },
-            {
-              "es": "5",
-              "en": "5"
-            }
-          ],
           "explain": {
             "es": "Has dividido por sigma en lugar de por el error estándar. La estandarización usa sigma entre raíz de n, porque la media tiene menos variabilidad que una observación individual. Ese detalle cambia el resultado por un factor de raíz de n."
           }
@@ -416,13 +398,13 @@ export default {
       "exercises": [
         {
           "id": "C4-L2-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "t: x̄=102, μ0=100, s=4, n=16.",
             "en": "t: x̄=102, μ0=100, s=4, n=16."
           },
           "answer": 2,
-          "tol": 0.001,
+          "tol": 0.01,
           "hint": {
             "es": "Divide la diferencia por s entre raíz de n."
           },
@@ -430,37 +412,19 @@ export default {
             "es": "El error estándar es 4 entre 4, es decir, 1; la diferencia es 2, y el estadístico resulta 2. Con 15 grados de libertad, el valor p bilateral ronda 0,06."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "3",
-              "en": "3"
-            },
-            {
-              "es": "4",
-              "en": "4"
-            },
-            {
-              "es": "2",
-              "en": "2"
-            },
-            {
-              "es": "1",
-              "en": "1"
-            }
-          ],
           "explain": {
             "es": "Has dividido por s sin tener en cuenta la raíz de n. El error estándar de la media es s entre raíz de 16, que es 4. Ese paso es el que convierte la diferencia en unidades comparables con la distribución de referencia."
           }
         },
         {
           "id": "C4-L2-E2",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "gl si n=20.",
             "en": "df if n=20."
           },
-          "answer": 2,
-          "tol": 0.001,
+          "answer": 19,
+          "tol": 0.01,
           "hint": {
             "es": "Se estima la media y por eso se pierde una pieza de información."
           },
@@ -468,24 +432,6 @@ export default {
             "es": "Con 20 observaciones, los grados de libertad son 19, porque se estima un parámetro con los mismos datos. El resultado se busca en la tabla t con ese valor."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "38",
-              "en": "38"
-            },
-            {
-              "es": "18",
-              "en": "18"
-            },
-            {
-              "es": "19",
-              "en": "19"
-            },
-            {
-              "es": "20",
-              "en": "20"
-            }
-          ],
           "explain": {
             "es": "Has usado el tamaño de muestra como grados de libertad. La estimación de la media consume una pieza de información, y esa es la razón del menos uno. El error cambia el valor crítico y, con él, la decisión en los casos límite."
           }
@@ -1228,13 +1174,13 @@ export default {
       "exercises": [
         {
           "id": "C4-L5-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "d de Cohen: diferencia=4, sp=2.",
             "en": "Cohen's d: difference=4, sp=2."
           },
-          "answer": 1,
-          "tol": 0.001,
+          "answer": 2,
+          "tol": 0.01,
           "hint": {
             "es": "Divide la diferencia entre la desviación combinada."
           },
@@ -1242,24 +1188,6 @@ export default {
             "es": "La d de Cohen es 4 entre 2, es decir, 2, un efecto muy grande. La medida estandariza la diferencia para compararla entre escalas distintas."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "4",
-              "en": "4"
-            },
-            {
-              "es": "2",
-              "en": "2"
-            },
-            {
-              "es": "1",
-              "en": "1"
-            },
-            {
-              "es": "3",
-              "en": "3"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 2 pero dudaste de su interpretación, el valor es correcto y corresponde a dos desviaciones de diferencia, un efecto poco frecuente en ciencias sociales. La d no tiene unidades y por eso permite comparar intervenciones medidas con instrumentos distintos."
           }

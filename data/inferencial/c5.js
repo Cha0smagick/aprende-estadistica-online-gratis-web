@@ -83,12 +83,12 @@ export default {
       "exercises": [
         {
           "id": "C5-L1-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "z: phat=0.06, p0=0.05, n=200.",
             "en": "z: phat=0.06, p0=0.05, n=200."
           },
-          "answer": 1,
+          "answer": 0.648,
           "tol": 0.01,
           "hint": {
             "es": "Resta la proporción nula y divide por el error estándar bajo esa nula."
@@ -97,24 +97,6 @@ export default {
             "es": "El error estándar es la raíz de 0,05 por 0,95 entre 200, aproximadamente 0,0154; la diferencia es 0,01 y el cociente ronda 0,65. El resultado es muy compatible con la proporción nula."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "1.648",
-              "en": "1.648"
-            },
-            {
-              "es": "0.648",
-              "en": "0.648"
-            },
-            {
-              "es": "-0.352",
-              "en": "-0.352"
-            },
-            {
-              "es": "1.296",
-              "en": "1.296"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 0,01, has dado la diferencia sin estandarizar. La prueba divide por la variabilidad esperada bajo la nula, y esa división es la que permite comparar con una distribución conocida. Sin ella, el número depende de la escala y no se puede interpretar."
           }

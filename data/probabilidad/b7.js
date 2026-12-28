@@ -378,13 +378,13 @@ export default {
       "exercises": [
         {
           "id": "B7-L3-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "lambda=2: E(X) (exponencial).",
             "en": "lambda=2: E(X) (exponential)."
           },
-          "answer": 0,
-          "tol": 0.001,
+          "answer": 0.5,
+          "tol": 0.01,
           "hint": {
             "es": "La media es el inverso de la tasa."
           },
@@ -392,37 +392,19 @@ export default {
             "es": "La esperanza es 1 dividido entre 2, es decir, 0,5. Si lambda representa eventos por unidad de tiempo, el tiempo medio entre eventos es su inverso."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "0.5",
-              "en": "0.5"
-            },
-            {
-              "es": "-0.5",
-              "en": "-0.5"
-            },
-            {
-              "es": "1",
-              "en": "1"
-            },
-            {
-              "es": "1.5",
-              "en": "1.5"
-            }
-          ],
           "explain": {
             "es": "Has dado la tasa en lugar de la media. En la exponencial, lambda mide frecuencia y la media mide tiempo: son magnitudes inversas. Confundirlas cambia por completo la interpretación del resultado. Si lambda se expresa en eventos por hora, la media se expresa en horas por evento."
           }
         },
         {
           "id": "B7-L3-E2",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "lambda=2: P(X > 1) = e^{-2}.",
             "en": "lambda=2: P(X > 1) = e^{-2}."
           },
-          "answer": 1,
-          "tol": 0.001,
+          "answer": 0.1353,
+          "tol": 0.01,
           "hint": {
             "es": "La supervivencia decae exponencialmente con el tiempo."
           },
@@ -430,24 +412,6 @@ export default {
             "es": "La probabilidad de superar una unidad de tiempo es e elevado a menos 2, aproximadamente 0,1353. Es decir, un 13,5 %."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "0.2706",
-              "en": "0.2706"
-            },
-            {
-              "es": "0.1353",
-              "en": "0.1353"
-            },
-            {
-              "es": "-0.8647",
-              "en": "-0.8647"
-            },
-            {
-              "es": "1.1353",
-              "en": "1.1353"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 0,5, has usado la media como probabilidad. La media indica el tiempo esperado, no la probabilidad de superar un umbral concreto. La función de supervivencia decae de forma exponencial y su valor depende del tiempo transcurrido. El complemento, uno menos ese valor, es la probabilidad de no superar la unidad."
           }

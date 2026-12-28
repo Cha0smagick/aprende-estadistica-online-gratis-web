@@ -947,13 +947,13 @@ export default {
       "exercises": [
         {
           "id": "C0-L4-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "n para media: z=1,96, σ=10, E=2.",
             "en": "n for mean: z=1.96, σ=10, E=2."
           },
-          "answer": 0,
-          "tol": 0.5,
+          "answer": 97,
+          "tol": 0.01,
           "hint": {
             "es": "Eleva al cuadrado el cociente entre z por sigma y el margen."
           },
@@ -961,37 +961,19 @@ export default {
             "es": "El tamaño necesario es 96,04, que se redondea a 97 personas. Se obtiene elevando al cuadrado 1,96 por 10 dividido entre 2."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "97",
-              "en": "97"
-            },
-            {
-              "es": "192.08",
-              "en": "192.08"
-            },
-            {
-              "es": "96.04",
-              "en": "96.04"
-            },
-            {
-              "es": "95.04",
-              "en": "95.04"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 96,04, has dejado el número sin redondear: el tamaño de muestra se redondea siempre hacia arriba (97 personas). Si te quedaste en 9,8, has dejado el cociente sin elevar: la fórmula incluye un cuadrado porque la precisión crece con la raíz del tamaño."
           }
         },
         {
           "id": "C0-L4-E2",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "n para proporción: z=1,96, p=0,5, E=0,05.",
             "en": "n for proportion: z=1.96, p=0.5, E=0.05."
           },
-          "answer": 0,
-          "tol": 1,
+          "answer": 385,
+          "tol": 0.01,
           "hint": {
             "es": "Aplica la fórmula de proporción con p igual a medio."
           },
@@ -999,24 +981,6 @@ export default {
             "es": "El tamaño necesario es 384,16, que se redondea a 385 personas. Corresponde al caso de máxima varianza, con p igual a 0,5 y un margen de 0,05 al 95 %."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "385",
-              "en": "385"
-            },
-            {
-              "es": "383.16",
-              "en": "383.16"
-            },
-            {
-              "es": "384.16",
-              "en": "384.16"
-            },
-            {
-              "es": "385.16",
-              "en": "385.16"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 384,16, has dejado el número sin redondear: se redondea hacia arriba a 385 personas. La fórmula de proporciones usa p(1−p), y su máximo está en p = 0,5: ese caso conservador garantiza el tamaño suficiente para cualquier proporción real, a costa de encuestar algo más si el valor verdadero está en los extremos."
           }

@@ -18,7 +18,7 @@
 
   // Orden barajado y determinista de opciones por id del ejercicio: quita el sesgo de posición sin tocar los datos
   function optionOrder(id, n){
-    let h=2166136261; for(let k=0;k<id.length;k++){ h^=id.charCodeAt(k); h=Math.imul(h,16777619)>>>0; }
+    let h=(2166136261^53)>>>0; for(let k=0;k<id.length;k++){ h^=id.charCodeAt(k); h=Math.imul(h,16777619)>>>0; }
     const a=Array.from({length:n},(_,i)=>i);
     for(let i=n-1;i>0;i--){ h=(Math.imul(h,1664525)+1013904223)>>>0; const j=h%(i+1); [a[i],a[j]]=[a[j],a[i]]; }
     return a;

@@ -19,6 +19,8 @@
     "legal": "node scripts/check-legal.mjs",
     "ux": "node scripts/check-ux.mjs",
     "e2e": "node scripts/test-e2e.mjs",
+    "budget": "node scripts/check-budget.mjs",
+    "meta": "node scripts/audit-meta.mjs",
     "lint": "node scripts/lint-prose.mjs --strict && node scripts/lint-filler.mjs --strict",
     "build": "node scripts/generate.mjs",
     "serve": "node scripts/serve-site.mjs",

@@ -150,12 +150,12 @@ export default {
       "exercises": [
         {
           "id": "B0-L1-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "Cuantos resultados en el espacio muestral de 3 monedas?",
             "en": "Outcomes in sample space of 3 coins?"
           },
-          "answer": 0,
+          "answer": 8,
           "tol": 0.01,
           "hint": {
             "es": "Cada moneda duplica las posibilidades de la anterior."
@@ -164,24 +164,6 @@ export default {
             "es": "Tres monedas producen 2 elevado a 3, es decir, 8 resultados posibles: CCC, CCX, CXC, CXX, XCC, XCX, XXC y XXX. Cada moneda añade un factor dos al espacio muestral."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "8",
-              "en": "8"
-            },
-            {
-              "es": "16",
-              "en": "16"
-            },
-            {
-              "es": "9",
-              "en": "9"
-            },
-            {
-              "es": "7",
-              "en": "7"
-            }
-          ],
           "explain": {
             "es": "Has contado mal las combinaciones. El espacio muestral incluye todos los resultados, incluso los que parecen improbables, como tres caras o tres cruces. La regla del producto es la forma rápida de contarlos sin enumerarlos. Cuenta los resultados del espacio muestral uno a uno si hace falta."
           }
@@ -253,12 +235,12 @@ export default {
         },
         {
           "id": "B0-L1-E5",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "Dos dados: resultados posibles.",
             "en": "Two dice: possible outcomes."
           },
-          "answer": 1,
+          "answer": 36,
           "tol": 0.01,
           "hint": {
             "es": "Cada dado aporta seis posibilidades independientes."
@@ -267,24 +249,6 @@ export default {
             "es": "Dos dados producen 6 por 6, es decir, 36 resultados posibles. Cada par ordenado de resultados es un elemento del espacio muestral."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "72",
-              "en": "72"
-            },
-            {
-              "es": "36",
-              "en": "36"
-            },
-            {
-              "es": "35",
-              "en": "35"
-            },
-            {
-              "es": "37",
-              "en": "37"
-            }
-          ],
           "explain": {
             "es": "Has sumado en lugar de multiplicar. La regla del producto se aplica cuando cada elección es independiente de la anterior: seis opciones para el primero y seis para el segundo dan 36 combinaciones. Sumar solo contaría los resultados de un dado por separado."
           }

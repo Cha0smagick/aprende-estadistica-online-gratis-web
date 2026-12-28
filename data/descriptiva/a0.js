@@ -988,30 +988,12 @@ export default {
         },
         {
           "id": "A0-L4-E3",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "¿Cuántas cifras significativas tiene 0,02030?",
             "en": "Significant figures in 0.02030?"
           },
-          "choices": [
-            {
-              "es": "2",
-              "en": "2"
-            },
-            {
-              "es": "3",
-              "en": "3"
-            },
-            {
-              "es": "4",
-              "en": "4"
-            },
-            {
-              "es": "5",
-              "en": "5"
-            }
-          ],
-          "answer": 2,
+          "answer": 4,
           "hint": {
             "es": "Los ceros iniciales no cuentan; los finales tras la coma sí."
           },
@@ -1021,7 +1003,8 @@ export default {
           "explain": {
             "es": "Si contaste dos, ignoraste los ceros intermedios y finales. Entre las cifras significativas se cuentan las que aportan información sobre la precisión, incluidos los ceros situados entre cifras distintas de cero o al final. Los ceros finales tras la coma sí cuentan porque indican precisión medida."
           },
-          "xp": 10
+          "xp": 10,
+          "tol": 0.01
         },
         {
           "id": "A0-L4-E4",

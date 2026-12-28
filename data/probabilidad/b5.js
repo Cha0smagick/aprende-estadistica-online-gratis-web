@@ -229,13 +229,13 @@ export default {
       "exercises": [
         {
           "id": "B5-L2-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "Si p(0)=0.3 y p(1)=0.5, p(2) para que sume 1.",
             "en": "If p(0)=0.3 and p(1)=0.5, p(2) to sum to 1."
           },
-          "answer": 3,
-          "tol": 0.001,
+          "answer": 0.2,
+          "tol": 0.01,
           "hint": {
             "es": "Las probabilidades deben sumar uno."
           },
@@ -243,24 +243,6 @@ export default {
             "es": "0,3 más 0,5 es 0,8, así que falta 0,2 para llegar a uno. La probabilidad de 2 es 0,2."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "1.2",
-              "en": "1.2"
-            },
-            {
-              "es": "0.4",
-              "en": "0.4"
-            },
-            {
-              "es": "-0.8",
-              "en": "-0.8"
-            },
-            {
-              "es": "0.2",
-              "en": "0.2"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 0,8, has dado la suma parcial. Toda función de probabilidad debe sumar uno sobre todos los valores posibles, porque el espacio muestral es exhaustivo. Esa comprobación detecta errores en tablas y en modelos. Esa comprobación es el primer control de calidad de cualquier distribución."
           }
@@ -286,13 +268,13 @@ export default {
         },
         {
           "id": "B5-L2-E3",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "F(1) si p(0)=0.25, p(1)=0.5.",
             "en": "F(1) if p(0)=0.25, p(1)=0.5."
           },
-          "answer": 3,
-          "tol": 0.001,
+          "answer": 0.75,
+          "tol": 0.01,
           "hint": {
             "es": "La función de distribución acumula hasta ese valor."
           },
@@ -300,24 +282,6 @@ export default {
             "es": "La función de distribución en 1 es 0,25 más 0,5, es decir, 0,75. Acumula la probabilidad de todos los valores menores o iguales que 1."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "-0.25",
-              "en": "-0.25"
-            },
-            {
-              "es": "1.5",
-              "en": "1.5"
-            },
-            {
-              "es": "1.75",
-              "en": "1.75"
-            },
-            {
-              "es": "0.75",
-              "en": "0.75"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 0,5, has tomado solo la probabilidad de 1. La función de distribución acumula, así que incluye todos los valores anteriores. Esa diferencia explica por qué es no decreciente y termina en uno. La acumulada nunca disminuye y termina valiendo uno en el máximo."
           }
@@ -397,13 +361,13 @@ export default {
       "exercises": [
         {
           "id": "B5-L3-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "E(X): X=1 (p=0.5), X=2 (p=0.5).",
             "en": "E(X): X=1 (p=0.5), X=2 (p=0.5)."
           },
-          "answer": 1,
-          "tol": 0.001,
+          "answer": 1.5,
+          "tol": 0.01,
           "hint": {
             "es": "Suma cada valor multiplicado por su probabilidad."
           },
@@ -411,37 +375,19 @@ export default {
             "es": "1 por 0,5 más 2 por 0,5 da 0,5 más 1, es decir, 1,5. La esperanza es el valor medio ponderado por las probabilidades."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "2.5",
-              "en": "2.5"
-            },
-            {
-              "es": "1.5",
-              "en": "1.5"
-            },
-            {
-              "es": "3",
-              "en": "3"
-            },
-            {
-              "es": "0.5",
-              "en": "0.5"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 1,5 por intuición, coincide con el punto medio de la distribución. La esperanza no tiene por qué ser un valor posible: 1,5 no se puede obtener al lanzar una moneda, y sin embargo es el centro de gravedad de la distribución."
           }
         },
         {
           "id": "B5-L3-E2",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "Dado justo: E(X).",
             "en": "Fair die: E(X)."
           },
-          "answer": 2,
-          "tol": 0.001,
+          "answer": 3.5,
+          "tol": 0.01,
           "hint": {
             "es": "Suma las seis caras y divide entre seis."
           },
@@ -449,37 +395,19 @@ export default {
             "es": "La suma de 1 a 6 es 21, y dividida entre 6 da 3,5. La esperanza de un dado justo es 3,5, aunque ese valor no esté en las caras."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "2.5",
-              "en": "2.5"
-            },
-            {
-              "es": "7",
-              "en": "7"
-            },
-            {
-              "es": "3.5",
-              "en": "3.5"
-            },
-            {
-              "es": "4.5",
-              "en": "4.5"
-            }
-          ],
           "explain": {
             "es": "Has elegido la cara central en lugar de promediar. La esperanza es un promedio ponderado, no una moda ni una mediana. Su interpretación es la del valor medio que se obtendría al repetir el experimento muchas veces. Pondera cada valor por su probabilidad antes de sumar."
           }
         },
         {
           "id": "B5-L3-E3",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "E(2X+3) si E(X)=4.",
             "en": "E(2X+3) if E(X)=4."
           },
-          "answer": 3,
-          "tol": 0.001,
+          "answer": 11,
+          "tol": 0.01,
           "hint": {
             "es": "La esperanza es lineal: saca constantes y suma términos."
           },
@@ -487,24 +415,6 @@ export default {
             "es": "2 por 4 más 3 es 11. La linealidad permite transformar la esperanza sin conocer la distribución completa, solo su media."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "12",
-              "en": "12"
-            },
-            {
-              "es": "10",
-              "en": "10"
-            },
-            {
-              "es": "22",
-              "en": "22"
-            },
-            {
-              "es": "11",
-              "en": "11"
-            }
-          ],
           "explain": {
             "es": "Has multiplicado pero olvidado sumar el término constante. La propiedad E(aX+b) = aE(X)+b es una de las más útiles de la esperanza porque no exige independencia ni supuestos sobre la forma de la distribución. Es la propiedad que permite calcular con medias sin manejar la distribución entera."
           }
@@ -584,13 +494,13 @@ export default {
       "exercises": [
         {
           "id": "B5-L4-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "Var(X) si E(X^2)=10 y E(X)=2.",
             "en": "Var(X) if E(X^2)=10 and E(X)=2."
           },
-          "answer": 1,
-          "tol": 0.001,
+          "answer": 6,
+          "tol": 0.01,
           "hint": {
             "es": "Resta al momento de orden dos el cuadrado de la media."
           },
@@ -598,37 +508,19 @@ export default {
             "es": "10 menos 2 al cuadrado, es decir, 10 menos 4, da 6. Esa es la varianza de la variable."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "7",
-              "en": "7"
-            },
-            {
-              "es": "6",
-              "en": "6"
-            },
-            {
-              "es": "5",
-              "en": "5"
-            },
-            {
-              "es": "12",
-              "en": "12"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 6 pero dudaste del signo, el cálculo es correcto: la varianza siempre es no negativa. Si obtuviste 8, has restado la media en lugar de su cuadrado. La fórmula exige elevar al cuadrado antes de restar. Esa fórmula es la versión computacional de la definición de varianza."
           }
         },
         {
           "id": "B5-L4-E2",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "SD si la varianza es 9.",
             "en": "SD if variance is 9."
           },
-          "answer": 2,
-          "tol": 0.001,
+          "answer": 3,
+          "tol": 0.01,
           "hint": {
             "es": "La desviación es la raíz de la varianza."
           },
@@ -636,24 +528,6 @@ export default {
             "es": "La raíz cuadrada de 9 es 3, así que la desviación típica es 3. Esa cifra vuelve a las unidades originales de la variable."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "2",
-              "en": "2"
-            },
-            {
-              "es": "6",
-              "en": "6"
-            },
-            {
-              "es": "3",
-              "en": "3"
-            },
-            {
-              "es": "4",
-              "en": "4"
-            }
-          ],
           "explain": {
             "es": "Has elevado al cuadrado en lugar de extraer la raíz. La varianza está en unidades al cuadrado y la desviación la devuelve a la escala de los datos. Por eso se reporta junto a la media y no en su lugar."
           }

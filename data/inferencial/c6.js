@@ -83,13 +83,13 @@ export default {
       "exercises": [
         {
           "id": "C6-L1-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "chi^2 si O=15, E=10 para una categoria.",
             "en": "chi^2 if O=15, E=10 for one category."
           },
-          "answer": 1,
-          "tol": 0.001,
+          "answer": 2.5,
+          "tol": 0.01,
           "hint": {
             "es": "Eleva la diferencia al cuadrado y divide por lo esperado."
           },
@@ -97,24 +97,6 @@ export default {
             "es": "La diferencia es 5, su cuadrado 25, y dividido entre 10 da 2,5. Ese valor es el aporte de esa categoría al estadístico chi-cuadrado."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "1.5",
-              "en": "1.5"
-            },
-            {
-              "es": "2.5",
-              "en": "2.5"
-            },
-            {
-              "es": "5",
-              "en": "5"
-            },
-            {
-              "es": "3.5",
-              "en": "3.5"
-            }
-          ],
           "explain": {
             "es": "Has dividido antes de elevar. El estadístico pondera las discrepancias por lo esperado porque una diferencia de 5 sobre 10 es grave, mientras la misma sobre 1.000 sería irrelevante. El cuadrado evita que las desviaciones positivas y negativas se cancelen."
           }

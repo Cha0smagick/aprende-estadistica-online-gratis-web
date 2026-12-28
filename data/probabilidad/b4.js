@@ -83,13 +83,13 @@ export default {
       "exercises": [
         {
           "id": "B4-L1-E1",
-          "type": "mcq",
+          "type": "numeric",
           "prompt": {
             "es": "P(A|B) si P(B|A)=0.8, P(A)=0.3, P(B)=0.4.",
             "en": "P(A|B) if P(B|A)=0.8, P(A)=0.3, P(B)=0.4."
           },
-          "answer": 1,
-          "tol": 0.001,
+          "answer": 0.6,
+          "tol": 0.01,
           "hint": {
             "es": "Aplica Bayes: verosimilitud por prior, dividido por la probabilidad del dato."
           },
@@ -97,24 +97,6 @@ export default {
             "es": "0,8 por 0,3 es 0,24, y dividido entre 0,4 da 0,6. La probabilidad posterior de A dado B es 0,6."
           },
           "xp": 10,
-          "choices": [
-            {
-              "es": "1.6",
-              "en": "1.6"
-            },
-            {
-              "es": "0.6",
-              "en": "0.6"
-            },
-            {
-              "es": "1.2",
-              "en": "1.2"
-            },
-            {
-              "es": "-0.4",
-              "en": "-0.4"
-            }
-          ],
           "explain": {
             "es": "Si respondiste 0,24, has calculado la intersección y olvidado dividir. El teorema de Bayes normaliza por la probabilidad del dato observado, porque esa es la evidencia que se conoce. Sin esa división, el resultado no es una probabilidad condicionada. La división es la que convierte la intersección en probabilidad condicionada."
           }

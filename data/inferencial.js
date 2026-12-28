@@ -969,13 +969,13 @@ export default {
           "exercises": [
             {
               "id": "C0-L4-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "n para media: z=1,96, σ=10, E=2.",
                 "en": "n for mean: z=1.96, σ=10, E=2."
               },
-              "answer": 0,
-              "tol": 0.5,
+              "answer": 97,
+              "tol": 0.01,
               "hint": {
                 "es": "Eleva al cuadrado el cociente entre z por sigma y el margen."
               },
@@ -983,37 +983,19 @@ export default {
                 "es": "El tamaño necesario es 96,04, que se redondea a 97 personas. Se obtiene elevando al cuadrado 1,96 por 10 dividido entre 2."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "97",
-                  "en": "97"
-                },
-                {
-                  "es": "192.08",
-                  "en": "192.08"
-                },
-                {
-                  "es": "96.04",
-                  "en": "96.04"
-                },
-                {
-                  "es": "95.04",
-                  "en": "95.04"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 96,04, has dejado el número sin redondear: el tamaño de muestra se redondea siempre hacia arriba (97 personas). Si te quedaste en 9,8, has dejado el cociente sin elevar: la fórmula incluye un cuadrado porque la precisión crece con la raíz del tamaño."
               }
             },
             {
               "id": "C0-L4-E2",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "n para proporción: z=1,96, p=0,5, E=0,05.",
                 "en": "n for proportion: z=1.96, p=0.5, E=0.05."
               },
-              "answer": 0,
-              "tol": 1,
+              "answer": 385,
+              "tol": 0.01,
               "hint": {
                 "es": "Aplica la fórmula de proporción con p igual a medio."
               },
@@ -1021,24 +1003,6 @@ export default {
                 "es": "El tamaño necesario es 384,16, que se redondea a 385 personas. Corresponde al caso de máxima varianza, con p igual a 0,5 y un margen de 0,05 al 95 %."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "385",
-                  "en": "385"
-                },
-                {
-                  "es": "383.16",
-                  "en": "383.16"
-                },
-                {
-                  "es": "384.16",
-                  "en": "384.16"
-                },
-                {
-                  "es": "385.16",
-                  "en": "385.16"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 384,16, has dejado el número sin redondear: se redondea hacia arriba a 385 personas. La fórmula de proporciones usa p(1−p), y su máximo está en p = 0,5: ese caso conservador garantiza el tamaño suficiente para cualquier proporción real, a costa de encuestar algo más si el valor verdadero está en los extremos."
               }
@@ -1498,13 +1462,13 @@ export default {
           "exercises": [
             {
               "id": "C1-L3-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "SE: sigma=8, n=16.",
                 "en": "SE: sigma=8, n=16."
               },
               "answer": 2,
-              "tol": 0.001,
+              "tol": 0.01,
               "hint": {
                 "es": "Divide sigma entre la raíz del tamaño."
               },
@@ -1512,37 +1476,19 @@ export default {
                 "es": "El error estándar es 8 dividido entre 4, es decir, 2. La raíz de 16 es 4 y el cociente da 2."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "3",
-                  "en": "3"
-                },
-                {
-                  "es": "1",
-                  "en": "1"
-                },
-                {
-                  "es": "2",
-                  "en": "2"
-                },
-                {
-                  "es": "4",
-                  "en": "4"
-                }
-              ],
               "explain": {
                 "es": "Has dividido entre 16 en lugar de entre su raíz. El error estándar baja con la raíz del tamaño, no linealmente: para reducirlo a la mitad hay que cuadruplicar la muestra. Esa relación explica el coste creciente de la precisión."
               }
             },
             {
               "id": "C1-L3-E2",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "SE: sigma=12, n=36.",
                 "en": "SE: sigma=12, n=36."
               },
-              "answer": 0,
-              "tol": 0.001,
+              "answer": 2,
+              "tol": 0.01,
               "hint": {
                 "es": "La raíz de 36 es 6."
               },
@@ -1550,24 +1496,6 @@ export default {
                 "es": "El error estándar es 12 dividido entre 6, es decir, 2. Con 36 observaciones, el error se reduce a la sexta parte de la desviación original."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "2",
-                  "en": "2"
-                },
-                {
-                  "es": "3",
-                  "en": "3"
-                },
-                {
-                  "es": "4",
-                  "en": "4"
-                },
-                {
-                  "es": "1",
-                  "en": "1"
-                }
-              ],
               "explain": {
                 "es": "Has dividido entre 36. El error estándar usa la raíz del tamaño porque la varianza de la media es sigma al cuadrado entre n. Confundir el divisor cambia el resultado por un factor de seis en este caso. La raíz del tamaño es la que manda."
               }
@@ -1867,13 +1795,13 @@ export default {
             },
             {
               "id": "C2-L2-E3",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "ME = 2 x SE, si SE=3.",
                 "en": "ME = 2 x SE, if SE=3."
               },
-              "answer": 1,
-              "tol": 0.001,
+              "answer": 6,
+              "tol": 0.01,
               "hint": {
                 "es": "Multiplica el factor por el error estándar."
               },
@@ -1881,24 +1809,6 @@ export default {
                 "es": "El margen de error es 2 por 3, es decir, 6. Ese valor se suma y se resta a la estimación para construir el intervalo."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "7",
-                  "en": "7"
-                },
-                {
-                  "es": "6",
-                  "en": "6"
-                },
-                {
-                  "es": "5",
-                  "en": "5"
-                },
-                {
-                  "es": "12",
-                  "en": "12"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 1,5, has dividido en lugar de multiplicar. El margen es el producto del factor de cobertura por el error estándar: el factor depende del nivel de confianza y el error estándar de la muestra. Separar ambos componentes ayuda a interpretar de dónde viene el ancho del intervalo."
               }
@@ -1978,13 +1888,13 @@ export default {
           "exercises": [
             {
               "id": "C2-L3-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "phat=0.5, n=100: SE.",
                 "en": "phat=0.5, n=100: SE."
               },
-              "answer": 3,
-              "tol": 0.001,
+              "answer": 0.05,
+              "tol": 0.01,
               "hint": {
                 "es": "Multiplica p por uno menos p y divide entre n."
               },
@@ -1992,24 +1902,6 @@ export default {
                 "es": "El error estándar es la raíz de 0,25 dividido entre 100, es decir, 0,05. Corresponde al caso de máxima varianza, con p igual a 0,5."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "-0.95",
-                  "en": "-0.95"
-                },
-                {
-                  "es": "0.1",
-                  "en": "0.1"
-                },
-                {
-                  "es": "1.05",
-                  "en": "1.05"
-                },
-                {
-                  "es": "0.05",
-                  "en": "0.05"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 0,005, has olvidado la raíz. La varianza de la proporción es p por uno menos p entre n, y el error estándar es su raíz. Con p igual a 0,5 y cien casos, el margen al 95 % ronda los diez puntos porcentuales."
               }
@@ -2650,13 +2542,13 @@ export default {
           "exercises": [
             {
               "id": "C4-L1-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "z: x̄=105, μ0=100, σ=10, n=25.",
                 "en": "z: x̄=105, μ0=100, σ=10, n=25."
               },
-              "answer": 1,
-              "tol": 0.001,
+              "answer": 2.5,
+              "tol": 0.01,
               "hint": {
                 "es": "Resta el valor nulo y divide por el error estándar."
               },
@@ -2664,24 +2556,6 @@ export default {
                 "es": "El error estándar es 10 entre 5, es decir, 2; la diferencia es 5, y el cociente da 2,5. El valor está dos desviaciones y media por encima del valor nulo."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "3.5",
-                  "en": "3.5"
-                },
-                {
-                  "es": "2.5",
-                  "en": "2.5"
-                },
-                {
-                  "es": "1.5",
-                  "en": "1.5"
-                },
-                {
-                  "es": "5",
-                  "en": "5"
-                }
-              ],
               "explain": {
                 "es": "Has dividido por sigma en lugar de por el error estándar. La estandarización usa sigma entre raíz de n, porque la media tiene menos variabilidad que una observación individual. Ese detalle cambia el resultado por un factor de raíz de n."
               }
@@ -2917,13 +2791,13 @@ export default {
           "exercises": [
             {
               "id": "C4-L2-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "t: x̄=102, μ0=100, s=4, n=16.",
                 "en": "t: x̄=102, μ0=100, s=4, n=16."
               },
               "answer": 2,
-              "tol": 0.001,
+              "tol": 0.01,
               "hint": {
                 "es": "Divide la diferencia por s entre raíz de n."
               },
@@ -2931,37 +2805,19 @@ export default {
                 "es": "El error estándar es 4 entre 4, es decir, 1; la diferencia es 2, y el estadístico resulta 2. Con 15 grados de libertad, el valor p bilateral ronda 0,06."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "3",
-                  "en": "3"
-                },
-                {
-                  "es": "4",
-                  "en": "4"
-                },
-                {
-                  "es": "2",
-                  "en": "2"
-                },
-                {
-                  "es": "1",
-                  "en": "1"
-                }
-              ],
               "explain": {
                 "es": "Has dividido por s sin tener en cuenta la raíz de n. El error estándar de la media es s entre raíz de 16, que es 4. Ese paso es el que convierte la diferencia en unidades comparables con la distribución de referencia."
               }
             },
             {
               "id": "C4-L2-E2",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "gl si n=20.",
                 "en": "df if n=20."
               },
-              "answer": 2,
-              "tol": 0.001,
+              "answer": 19,
+              "tol": 0.01,
               "hint": {
                 "es": "Se estima la media y por eso se pierde una pieza de información."
               },
@@ -2969,24 +2825,6 @@ export default {
                 "es": "Con 20 observaciones, los grados de libertad son 19, porque se estima un parámetro con los mismos datos. El resultado se busca en la tabla t con ese valor."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "38",
-                  "en": "38"
-                },
-                {
-                  "es": "18",
-                  "en": "18"
-                },
-                {
-                  "es": "19",
-                  "en": "19"
-                },
-                {
-                  "es": "20",
-                  "en": "20"
-                }
-              ],
               "explain": {
                 "es": "Has usado el tamaño de muestra como grados de libertad. La estimación de la media consume una pieza de información, y esa es la razón del menos uno. El error cambia el valor crítico y, con él, la decisión en los casos límite."
               }
@@ -3729,13 +3567,13 @@ export default {
           "exercises": [
             {
               "id": "C4-L5-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "d de Cohen: diferencia=4, sp=2.",
                 "en": "Cohen's d: difference=4, sp=2."
               },
-              "answer": 1,
-              "tol": 0.001,
+              "answer": 2,
+              "tol": 0.01,
               "hint": {
                 "es": "Divide la diferencia entre la desviación combinada."
               },
@@ -3743,24 +3581,6 @@ export default {
                 "es": "La d de Cohen es 4 entre 2, es decir, 2, un efecto muy grande. La medida estandariza la diferencia para compararla entre escalas distintas."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "4",
-                  "en": "4"
-                },
-                {
-                  "es": "2",
-                  "en": "2"
-                },
-                {
-                  "es": "1",
-                  "en": "1"
-                },
-                {
-                  "es": "3",
-                  "en": "3"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 2 pero dudaste de su interpretación, el valor es correcto y corresponde a dos desviaciones de diferencia, un efecto poco frecuente en ciencias sociales. La d no tiene unidades y por eso permite comparar intervenciones medidas con instrumentos distintos."
               }
@@ -3940,12 +3760,12 @@ export default {
           "exercises": [
             {
               "id": "C5-L1-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "z: phat=0.06, p0=0.05, n=200.",
                 "en": "z: phat=0.06, p0=0.05, n=200."
               },
-              "answer": 1,
+              "answer": 0.648,
               "tol": 0.01,
               "hint": {
                 "es": "Resta la proporción nula y divide por el error estándar bajo esa nula."
@@ -3954,24 +3774,6 @@ export default {
                 "es": "El error estándar es la raíz de 0,05 por 0,95 entre 200, aproximadamente 0,0154; la diferencia es 0,01 y el cociente ronda 0,65. El resultado es muy compatible con la proporción nula."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "1.648",
-                  "en": "1.648"
-                },
-                {
-                  "es": "0.648",
-                  "en": "0.648"
-                },
-                {
-                  "es": "-0.352",
-                  "en": "-0.352"
-                },
-                {
-                  "es": "1.296",
-                  "en": "1.296"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 0,01, has dado la diferencia sin estandarizar. La prueba divide por la variabilidad esperada bajo la nula, y esa división es la que permite comparar con una distribución conocida. Sin ella, el número depende de la escala y no se puede interpretar."
               }
@@ -4244,13 +4046,13 @@ export default {
           "exercises": [
             {
               "id": "C6-L1-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "chi^2 si O=15, E=10 para una categoria.",
                 "en": "chi^2 if O=15, E=10 for one category."
               },
-              "answer": 1,
-              "tol": 0.001,
+              "answer": 2.5,
+              "tol": 0.01,
               "hint": {
                 "es": "Eleva la diferencia al cuadrado y divide por lo esperado."
               },
@@ -4258,24 +4060,6 @@ export default {
                 "es": "La diferencia es 5, su cuadrado 25, y dividido entre 10 da 2,5. Ese valor es el aporte de esa categoría al estadístico chi-cuadrado."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "1.5",
-                  "en": "1.5"
-                },
-                {
-                  "es": "2.5",
-                  "en": "2.5"
-                },
-                {
-                  "es": "5",
-                  "en": "5"
-                },
-                {
-                  "es": "3.5",
-                  "en": "3.5"
-                }
-              ],
               "explain": {
                 "es": "Has dividido antes de elevar. El estadístico pondera las discrepancias por lo esperado porque una diferencia de 5 sobre 10 es grave, mientras la misma sobre 1.000 sería irrelevante. El cuadrado evita que las desviaciones positivas y negativas se cancelen."
               }
@@ -4938,13 +4722,13 @@ export default {
             },
             {
               "id": "C7-L2-E3",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "gl1 si k=4.",
                 "en": "df1 if k=4."
               },
-              "answer": 2,
-              "tol": 0.001,
+              "answer": 3,
+              "tol": 0.01,
               "hint": {
                 "es": "Se estima una media por grupo menos la global."
               },
@@ -4952,37 +4736,19 @@ export default {
                 "es": "Con cuatro grupos, los grados de libertad del numerador son 3, porque se calculan cuatro medias y una media global. El resultado es k menos uno."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "2",
-                  "en": "2"
-                },
-                {
-                  "es": "4",
-                  "en": "4"
-                },
-                {
-                  "es": "3",
-                  "en": "3"
-                },
-                {
-                  "es": "6",
-                  "en": "6"
-                }
-              ],
               "explain": {
                 "es": "Has usado el número de grupos sin restar la media global. Los grados de libertad reflejan cuánta información independiente queda tras estimar los parámetros. Ese valor determina la distribución F y, con ella, el valor crítico. Ese número también se llama grados de libertad del numerador."
               }
             },
             {
               "id": "C7-L2-E4",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "gl2 si N=30, k=3.",
                 "en": "df2 if N=30, k=3."
               },
-              "answer": 0,
-              "tol": 0.001,
+              "answer": 27,
+              "tol": 0.01,
               "hint": {
                 "es": "Cada grupo consume un grado de libertad."
               },
@@ -4990,24 +4756,6 @@ export default {
                 "es": "Con 30 observaciones y 3 grupos, los grados de libertad del denominador son 27, es decir, N menos k. Esa cifra mide la información disponible para estimar la variabilidad interna."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "27",
-                  "en": "27"
-                },
-                {
-                  "es": "26",
-                  "en": "26"
-                },
-                {
-                  "es": "28",
-                  "en": "28"
-                },
-                {
-                  "es": "54",
-                  "en": "54"
-                }
-              ],
               "explain": {
                 "es": "Has restado solo uno. El denominador de la ANOVA estima la variabilidad dentro de cada grupo, y cada grupo requiere su propia media. Por eso se restan tantos grados como grupos, no solo uno. Con grupos muy desiguales, ese reparto cambia y conviene revisarlo."
               }
@@ -5485,13 +5233,13 @@ export default {
             },
             {
               "id": "C7-L4-E4",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "Bonferroni: α=0,05, 4 comparaciones → α por comparación.",
                 "en": "Bonferroni: α=0.05, 4 comparisons → α per comparison."
               },
-              "answer": 0,
-              "tol": 0.0001,
+              "answer": 0.0125,
+              "tol": 0.01,
               "hint": {
                 "es": "Divide el nivel entre el número de comparaciones."
               },
@@ -5499,24 +5247,6 @@ export default {
                 "es": "0,05 entre 4 es 0,0125, así que cada comparación se evalúa con ese nivel ajustado. El resultado es más exigente que el 5 % original."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "0.0125",
-                  "en": "0.0125"
-                },
-                {
-                  "es": "0.025",
-                  "en": "0.025"
-                },
-                {
-                  "es": "-0.9875",
-                  "en": "-0.9875"
-                },
-                {
-                  "es": "1.0125",
-                  "en": "1.0125"
-                }
-              ],
               "explain": {
                 "es": "Si respondiste 0,2, has invertido el cociente. Bonferroni reparte el presupuesto de error entre las comparaciones, de modo que el nivel por contraste baja al aumentar el número. Ese reparto garantiza que el error global no supere el nivel original."
               }
@@ -5702,13 +5432,13 @@ export default {
           "exercises": [
             {
               "id": "C8-L1-E1",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "t para pendiente: b1=3, SE=1.",
                 "en": "t for slope: b1=3, SE=1."
               },
-              "answer": 2,
-              "tol": 0.001,
+              "answer": 3,
+              "tol": 0.01,
               "hint": {
                 "es": "Divide la pendiente entre su error estándar."
               },
@@ -5716,37 +5446,19 @@ export default {
                 "es": "El estadístico es 3 entre 1, es decir, 3. Con los grados de libertad del modelo, ese valor se compara con la distribución t para obtener el valor p."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "4",
-                  "en": "4"
-                },
-                {
-                  "es": "2",
-                  "en": "2"
-                },
-                {
-                  "es": "3",
-                  "en": "3"
-                },
-                {
-                  "es": "6",
-                  "en": "6"
-                }
-              ],
               "explain": {
                 "es": "Has invertido el cociente. El contraste de la pendiente estandariza la estimación por su error, igual que en una prueba de medias. Un valor de 3 indica que la pendiente está tres errores estándar lejos de cero, lo que sugiere una relación clara."
               }
             },
             {
               "id": "C8-L1-E2",
-              "type": "mcq",
+              "type": "numeric",
               "prompt": {
                 "es": "gl si n=15.",
                 "en": "df if n=15."
               },
-              "answer": 1,
-              "tol": 0.001,
+              "answer": 13,
+              "tol": 0.01,
               "hint": {
                 "es": "Se estiman dos parámetros con los mismos datos."
               },
@@ -5754,24 +5466,6 @@ export default {
                 "es": "Con 15 observaciones, los grados de libertad son 13, porque se estiman el intercepto y la pendiente. Cada parámetro consume una pieza de información."
               },
               "xp": 10,
-              "choices": [
-                {
-                  "es": "12",
-                  "en": "12"
-                },
-                {
-                  "es": "13",
-                  "en": "13"
-                },
-                {
-                  "es": "26",
-                  "en": "26"
-                },
-                {
-                  "es": "14",
-                  "en": "14"
-                }
-              ],
               "explain": {
                 "es": "Has restado solo uno. En una regresión simple se estiman dos parámetros, así que la pérdida es de dos grados. Ese valor determina el valor crítico y el ancho del intervalo de la pendiente. Esa pérdida explica por qué el intervalo es más ancho con muestras pequeñas."
               }
