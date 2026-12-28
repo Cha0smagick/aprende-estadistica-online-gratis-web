@@ -11,7 +11,7 @@ function findChrome() {
     "/usr/bin/google-chrome", "/usr/bin/google-chrome-stable", "/usr/bin/chromium", "/usr/bin/chromium-browser", "/snap/bin/chromium", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"].filter(Boolean);
   return c.find((p) => fs.existsSync(p));
 }
-async function waitJson(url, tries = 60) {
+async function waitJson(url, tries = 150) {
   for (let i = 0; i < tries; i++) { try { const r = await fetch(url); if (r.ok) return await r.json(); } catch {} await sleep(250); }
   throw new Error("no responde el depurador en " + url);
 }

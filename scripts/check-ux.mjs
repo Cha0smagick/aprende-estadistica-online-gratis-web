@@ -89,15 +89,24 @@ try { await fetch(base + "/es/"); } catch {
   if (!up) { console.error("check-ux: no arrancó el servidor local"); process.exit(2); }
 }
 
-const userDir = fs.mkdtempSync(path.join(os.tmpdir(), "ux-"));
-const chrome = spawn(chromePath, ["--headless=new", "--disable-gpu", "--no-sandbox", "--no-first-run", "--remote-debugging-port=" + CDP_PORT, "--user-data-dir=" + userDir, "about:blank"], { stdio: "ignore" });
+let userDir = fs.mkdtempSync(path.join(os.tmpdir(), "ux-"));
+let cdpPort = CDP_PORT;
+const startChrome = () => spawn(chromePath, ["--headless=new", "--disable-gpu", "--no-sandbox", "--no-first-run", "--remote-debugging-port=" + cdpPort, "--user-data-dir=" + userDir, "about:blank"], { stdio: "ignore" });
+let chrome = startChrome();
 let failed = 0;
+// el arranque de Chrome en CI puede tardar: hasta 30 s y un reintento con otro puerto
+const waitCdp = async () => { for (let i = 0; i < 150; i++) { try { if ((await fetch(`http://127.0.0.1:${cdpPort}/json/version`)).ok) return true; } catch {} if (chrome.exitCode !== null) return false; await sleep(200); } return false; };
 
 try {
-  let ok = false; for (let i = 0; i < 60 && !ok; i++) { try { ok = (await fetch(`http://127.0.0.1:${CDP_PORT}/json/version`)).ok; } catch { await sleep(200); } }
+  let ok = await waitCdp();
+  if (!ok) {
+    chrome.kill(); try { fs.rmSync(userDir, { recursive: true, force: true }); } catch {}
+    userDir = fs.mkdtempSync(path.join(os.tmpdir(), "ux-")); cdpPort = CDP_PORT + 1; chrome = startChrome();
+    ok = await waitCdp();
+  }
   if (!ok) { console.error("check-ux: Chrome no abrió CDP"); process.exit(2); }
   for (const rel of pages) {
-    const target = await (await fetch(`http://127.0.0.1:${CDP_PORT}/json/new?${encodeURIComponent(base + rel)}`, { method: "PUT" })).json();
+    const target = await (await fetch(`http://127.0.0.1:${cdpPort}/json/new?${encodeURIComponent(base + rel)}`, { method: "PUT" })).json();
     const ws = new WebSocket(target.webSocketDebuggerUrl);
     await new Promise((res, rej) => { ws.addEventListener("open", res); ws.addEventListener("error", rej); });
     let id = 0; const pending = new Map();

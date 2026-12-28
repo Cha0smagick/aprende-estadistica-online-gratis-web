@@ -36,7 +36,7 @@ const userDir = fs.mkdtempSync(path.join(os.tmpdir(), "e2e-"));
 const chrome = spawn(chromePath, ["--headless=new", "--disable-gpu", "--no-sandbox", "--no-first-run", "--remote-debugging-port=" + CDP, "--user-data-dir=" + userDir, "about:blank"], { stdio: "ignore" });
 
 try {
-  let up = false; for (let i = 0; i < 60 && !up; i++) { try { up = (await fetch(`http://127.0.0.1:${CDP}/json/version`)).ok; } catch { await sleep(200); } }
+  let up = false; for (let i = 0; i < 150 && !up; i++) { try { up = (await fetch(`http://127.0.0.1:${CDP}/json/version`)).ok; } catch { await sleep(200); } }
   if (!up) { console.error("test-e2e: Chrome no abrió CDP"); process.exit(2); }
   const target = await (await fetch(`http://127.0.0.1:${CDP}/json/new?about:blank`, { method: "PUT" })).json();
   const ws = new WebSocket(target.webSocketDebuggerUrl);
