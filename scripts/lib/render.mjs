@@ -29,7 +29,9 @@ function t(obj,lang){ if(obj==null) return ""; if(typeof obj==="string") return 
 function basePrefix(base){ return base||""; }
 
 const FAVICON="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffb703'/%3E%3Ctext x='32' y='47' font-size='42' text-anchor='middle' fill='%230b0d12'%3E%E2%99%A0%3C/text%3E%3C/svg%3E";
-function head({lang,title,desc,canonical,jsonLd,base,totalLessons}){
+// quita los campos `en` (legado no publicado) de todo lo que se embebe en el HTML o en exercises-index.js
+const pruneEn = (o) => JSON.parse(JSON.stringify(o, (k, v) => (k === "en" ? undefined : v)));
+function head({lang,title,desc,canonical,jsonLd,base,totalLessons,katex}){
   const b=base||"";
   return `<!doctype html>
 <html lang="${lang}">
@@ -50,7 +52,7 @@ function head({lang,title,desc,canonical,jsonLd,base,totalLessons}){
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="${b}assets/css/main.css">
 <link rel="stylesheet" href="${b}assets/css/lesson.css">
-<link rel="stylesheet" href="${b}vendor/katex/katex.min.css">
+${katex ? `<link rel="stylesheet" href="${b}vendor/katex/katex.min.css">` : ""}
 <script>window.SITE_BASE="${b}";window.SITE_LANG="${lang}";window.TOTAL_LESSONS=${Number(totalLessons)||0};</script>
 ${jsonLd?`<script type="application/ld+json">${jsonLd}</script>`:""}
 </head>`;
@@ -116,7 +118,7 @@ export function indexPage({lang,base,courses,totalLessons}){
       <a class="btn btn-primary" href="${url}">${lang==="es"?"Entrar":"Enter"}</a>
     </article>`;
   }
-  const compact = courses.map(c=>({id:c.id, title:c.title, modules:c.modules.map(m=>({id:m.id,lessons:m.lessons.map(l=>l.id)}))}));
+  const compact = pruneEn(courses.map(c=>({id:c.id, title:c.title, modules:c.modules.map(m=>({id:m.id,lessons:m.lessons.map(l=>l.id)}))})));
   const embed=J(compact);
   return `${head({lang,title,desc,canonical:SITE_URL+"/"+lang+"/",jsonLd:J({"@context":"https://schema.org","@type":"WebSite","name":"Jackpot Estadístico","inLanguage":[lang]}),base:b,totalLessons})}
 <body class="landing">
@@ -181,7 +183,7 @@ export function coursePage({lang,base,course,totalLessons}){
       <ul>${lessons}</ul>
     </section>`;
   }
-  const embedCourse=J(course);
+  const embedCourse=J(pruneEn(course));
   return `${head({lang,title,desc,canonical:SITE_URL+"/"+lang+"/"+course.slug+"/",jsonLd,base:b,totalLessons})}
 <body>
 ${nav({lang,base,courseTitle:t(course.title,lang)})}
@@ -326,11 +328,11 @@ export function lessonPage({lang,base,lesson,course,module,navInfo,reviewItems,d
   const prev = (navInfo&&navInfo.prev) ? {url:`${b}${navInfo.prev.url}`, title:t(navInfo.prev.title,lang)} : null;
   const next = (navInfo&&navInfo.next) ? {url:`${b}${navInfo.next.url}`, title:t(navInfo.next.title,lang)} : null;
   const courseUrl = `${b}${lang}/${course.slug}/`;
-  const embedLesson=J(lesson);
+  const embedLesson=J(pruneEn(lesson));
   const embedCourse=J({id:course.id,title:course.title,slug:course.slug});
   const embedNav=J({prev,next,courseUrl: (navInfo&&navInfo.courseUrl)? navInfo.courseUrl : `${lang}/${course.slug}/`});
-  const embedReview=J(reviewItems||[]);
-  return `${head({lang,title,desc,canonical:SITE_URL+"/"+lang+"/"+course.slug+"/"+module.slug+"/"+lesson.slug+"/",jsonLd,base:b,totalLessons})}
+  const embedReview=J(pruneEn(reviewItems||[]));
+  return `${head({lang,title,desc,canonical:SITE_URL+"/"+lang+"/"+course.slug+"/"+module.slug+"/"+lesson.slug+"/",jsonLd,base:b,totalLessons,katex:true})}
 <body>
 ${nav({lang,base,courseTitle:t(course.title,lang)})}
 <main id="main" class="lesson-wrap">

@@ -118,7 +118,7 @@ async function main(){
       }
     }
   }
-  await writeFile(path.join(SITE,"exercises-index.js"), "window.EXERCISES="+JSON.stringify(exIndex)+";");
+  await writeFile(path.join(SITE,"exercises-index.js"), "window.EXERCISES="+JSON.stringify(exIndex,(k,v)=>k==="en"?undefined:v)+";");
 
   // sitemap (URLs absolutas: el protocolo exige dominio completo; incluye home y paginas manuales)
   const urls=["/"];

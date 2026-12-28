@@ -39,3 +39,6 @@ jobs:
       - name: UX (contraste AA + movil 360)
         run: |
           node scripts/check-ux.mjs --port=4180 > ux.log 2>&1 || { tail -n 30 ux.log | sed 's/^/::error::/'; exit 1; }
+      - name: E2E (subruta, quiz, repaso, examen)
+        run: |
+          node scripts/test-e2e.mjs > e2e.log 2>&1 || { tail -n 30 e2e.log | sed 's/^/::error::/'; exit 1; }
