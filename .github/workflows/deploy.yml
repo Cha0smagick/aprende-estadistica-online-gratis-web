@@ -15,29 +15,50 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build:
+  validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Install KaTeX
-        run: npm i katex@0.16.9 --no-save
+      - run: npm ci --no-audit --no-fund
+      - run: node scripts/validate.mjs
+      - run: node scripts/validate-content.mjs --all
+      - run: node scripts/validate-feedback.mjs --strict
+      - run: node scripts/audit-exercises.mjs
+      - run: node scripts/lint-latex.mjs
+      - run: node scripts/check-coherence.mjs
+      - run: node scripts/lint-boilerplate.mjs
+      - run: node scripts/check-items.mjs
+      - run: node scripts/lint-prose.mjs --strict
+      - run: node scripts/lint-filler.mjs --strict
+      - run: node scripts/check-alignment.mjs
+      - run: node scripts/generate.mjs
+      - run: node scripts/check-a11y.mjs
+      - run: node scripts/check-links.mjs
+
+  build:
+    needs: validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm ci --no-audit --no-fund
       - name: Stage KaTeX vendor
         run: |
           mkdir -p vendor/katex
           cp -r node_modules/katex/dist/* vendor/katex/
-      - name: Validate content
-        run: node scripts/validate.mjs
-      - name: Validate deep dive content
-        run: node scripts/validate-content.mjs
+          cp node_modules/katex/LICENSE vendor/katex/LICENSE 2>/dev/null || true
       - name: Generate site
         run: node scripts/generate.mjs
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+
   deploy:
     needs: build
     runs-on: ubuntu-latest
