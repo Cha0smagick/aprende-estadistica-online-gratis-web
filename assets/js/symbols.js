@@ -22,7 +22,7 @@
     "σ": { name:{es:"Sigma (desv. estándar poblacional)",en:"Sigma (population std. dev.)"}, desc:{es:"Dispersión de toda la población. Estimada por s.",en:"Spread of the whole population. Estimated by s."}, latex:"\\sigma" },
     "τ": { name:{es:"Tau",en:"Tau"}, desc:{es:"Tiempo o parámetro de escala.",en:"Time or scale parameter."}, latex:"\\tau" },
     "υ": { name:{es:"Ípsilon",en:"Upsilon"}, desc:{es:"Velocidad o parámetro.",en:"Velocity or parameter."}, latex:"\\upsilon" },
-    "φ": { name:{es:"Fi",en:"Phi"}, desc:{es:"Función de distribución normal estándar o ángulo.",en:"Standard normal CDF or angle."}, latex:"\\phi" },
+    "φ": { name:{es:"Fi",en:"Phi"}, desc:{es:"Función de densidad normal estándar o ángulo.",en:"Standard normal PDF or angle."}, latex:"\\phi" },
     "χ": { name:{es:"Ji (chi)",en:"Chi"}, desc:{es:"Estadístico chi-cuadrada.",en:"Chi-square statistic."}, latex:"\\chi" },
     "χ²": { name:{es:"Chi-cuadrada",en:"Chi-square"}, desc:{es:"Estadístico que mide discrepancia entre frecuencias observadas y esperadas.",en:"Statistic measuring discrepancy between observed and expected frequencies."}, latex:"\\chi^2" },
     "ψ": { name:{es:"Psi",en:"Psi"}, desc:{es:"Función característica o parámetro.",en:"Characteristic function or parameter."}, latex:"\\psi" },

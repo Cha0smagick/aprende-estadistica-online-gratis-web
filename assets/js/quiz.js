@@ -6,6 +6,13 @@
   // normaliza texto libre: minúsculas, sin tildes, sin puntuación, espacios simples
   function norm(s){ return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim(); }
 
+  // Orden barajado y determinista de opciones por id del ejercicio: quita el sesgo de posición sin tocar los datos
+  function optionOrder(id, n){
+    let h=2166136261; for(let k=0;k<id.length;k++){ h^=id.charCodeAt(k); h=Math.imul(h,16777619)>>>0; }
+    const a=Array.from({length:n},(_,i)=>i);
+    for(let i=n-1;i>0;i--){ h=(Math.imul(h,1664525)+1013904223)>>>0; const j=h%(i+1); [a[i],a[j]]=[a[j],a[i]]; }
+    return a;
+  }
   window.Quiz = {
     render(container, exercises, opts={}){
       container.innerHTML="";
@@ -35,10 +42,13 @@
         const promptDiv=el("div",{class:"q-prompt",id:promptId},[`${i+1}. `+ (window.SITE_LANG==="en"?q.prompt.en:q.prompt.es)]);
         item.appendChild(promptDiv);
         if(q.latex){ const d=el("div",{class:"q-latex"}); d.innerHTML=q.latex; item.appendChild(d); }
-        let inputWrap=null, selected=null;
+        let inputWrap=null, selected=null, answerKey=q.answer;
         if(q.type==="mcq"){
+          const order=optionOrder(q.id,q.choices.length);
+          answerKey=order.indexOf(q.answer);
           const choices=el("div",{class:"choices",role:"radiogroup","aria-labelledby":promptId});
-          q.choices.forEach((ch,idx)=>{
+          order.forEach((orig,idx)=>{
+            const ch=q.choices[orig];
             const lab=el("label",{class:"choice"});
             const inp=el("input",{type:"radio",name:q.id,value:idx});
             inp.addEventListener("change",()=>{ selected=idx; });
@@ -99,7 +109,8 @@
           if(q.type==="order"){ return Array.from(item._orderInputs).map(i=>parseInt(i.value,10)); }
         }
         function isCorrect(ans){
-          if(q.type==="mcq"||q.type==="truefalse") return ans===q.answer;
+          if(q.type==="mcq") return ans===answerKey;
+          if(q.type==="truefalse") return ans===q.answer;
           if(q.type==="numeric") return checkNumeric(ans,q.answer,q.tol||0.01);
           if(q.type==="short"){ const list=[].concat(q.answers||q.answer||[]).map(norm); return list.includes(norm(ans)); }
           if(q.type==="order"){ if(!ans.every(n=>Number.isInteger(n)&&n>=1&&n<=q.choices.length)) return false; if(new Set(ans).size!==ans.length) return false; const order=ans.map((n,i)=>({n,i})).sort((a,b)=>a.n-b.n).map(x=>x.i); return JSON.stringify(order)===JSON.stringify(q.answer); }

@@ -53,7 +53,7 @@
     }
     function erf(x){ const s=Math.sign(x); x=Math.abs(x); const a1=0.254829592,a2=-0.284496736,a3=1.421413741,a4=-1.453152027,a5=1.061405429,p=0.3275911; const t=1/(1+p*x); const y=1-(((((a5*t+a4)*t+a3)*t+a2)*t+a1)*t*Math.exp(-x*x)); return s*y; }
     container.appendChild(mkSlider("mu","μ (media)", -5, 5, 0.1, mu, v=>{mu=v;redraw();grantXP();}));
-    container.appendChild(mkSlider("sigma","σ (desv. estándar)", 0.3, 4, 0.1, sd, v=>{sd=v;redraw();grantXP();}));
+    container.appendChild(mkSlider("sigma","σ (desv. típica)", 0.3, 4, 0.1, sd, v=>{sd=v;redraw();grantXP();}));
     redraw();
   }
 
@@ -84,7 +84,7 @@
     }
     container.appendChild(mkSlider("x","x (valor)", -10, 20, 0.5, x, v=>{x=v;redraw();grantXP();}));
     container.appendChild(mkSlider("mu","μ (media)", -10, 20, 0.5, mu, v=>{mu=v;redraw();grantXP();}));
-    container.appendChild(mkSlider("sigma","σ (desv. estándar)", 0.5, 8, 0.5, sd, v=>{sd=v;redraw();grantXP();}));
+    container.appendChild(mkSlider("sigma","σ (desv. típica)", 0.5, 8, 0.5, sd, v=>{sd=v;redraw();grantXP();}));
     redraw();
   }
 
@@ -165,7 +165,7 @@
     }
     container.appendChild(mkSlider("n","n (muestra)", 5, 200, 5, n, v=>{n=Math.round(v);redraw();grantXP();}));
     container.appendChild(mkSlider("mean","x̄ (media)", 50, 150, 1, mean, v=>{mean=v;redraw();grantXP();}));
-    container.appendChild(mkSlider("sd","s (desv. estándar)", 1, 40, 1, sd, v=>{sd=v;redraw();grantXP();}));
+    container.appendChild(mkSlider("sd","s (desv. típica)", 1, 40, 1, sd, v=>{sd=v;redraw();grantXP();}));
     const sel=document.createElement("select"); sel.style.padding="6px"; sel.style.marginLeft="8px"; sel.style.background="var(--panel)"; sel.style.color="var(--text)"; sel.style.border="1px solid var(--line)"; sel.style.borderRadius="6px";
     [0.90,0.95,0.99].forEach(c=>{const o=document.createElement("option");o.value=c;o.textContent=c*100+"%";if(c===conf)o.selected=true;sel.appendChild(o);});
     sel.addEventListener("change",()=>{conf=parseFloat(sel.value);redraw();grantXP();});
