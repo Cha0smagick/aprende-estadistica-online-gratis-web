@@ -112,7 +112,10 @@ try {
     let id = 0; const pending = new Map();
     ws.addEventListener("message", (ev) => { const m = JSON.parse(ev.data); if (m.id && pending.has(m.id)) { pending.get(m.id)(m); pending.delete(m.id); } });
     const send = (method, params = {}) => new Promise((resolve) => { const i = ++id; pending.set(i, resolve); ws.send(JSON.stringify({ id: i, method, params })); });
-    await send("Runtime.enable"); await sleep(1100);
+    await send("Runtime.enable");
+    // espera a load + un respiro para que corran los scripts diferidos y los inline de DOMContentLoaded
+    for (let i = 0; i < 50; i++) { const r = await send("Runtime.evaluate", { expression: "document.readyState", returnByValue: true }); if (r.result && r.result.result && r.result.result.value === "complete") break; await sleep(100); }
+    await sleep(900);
     console.log(`\n${rel}`);
     for (const mode of ["light", "dark"]) {
       await send("Emulation.setEmulatedMedia", { features: [{ name: "prefers-color-scheme", value: mode }] });

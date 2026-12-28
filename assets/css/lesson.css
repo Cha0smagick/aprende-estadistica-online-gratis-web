@@ -111,3 +111,27 @@
 .mastery-bar{flex:1;height:10px;background:var(--panel-2);border:1px solid var(--line);border-radius:999px;overflow:hidden}
 .mastery-bar>span{display:block;height:100%;background:var(--ok)}
 .mastery-pct{min-width:44px;text-align:right;font-variant-numeric:tabular-nums}
+
+/* F7.06: altura reservada de los bloques del lab (formula-lab los rellena tras DOMContentLoaded) */
+[data-lab="discovery"]{min-height:570px}
+[data-lab="normal"]{min-height:615px}
+[data-lab="z"]{min-height:620px}
+[data-lab="binomial"]{min-height:600px}
+[data-lab="regression"]{min-height:655px}
+[data-lab="ci"]{min-height:470px}
+[data-lab="ttest"]{min-height:590px}
+[data-lab="bayes"]{min-height:590px}
+[data-lab="entropy"]{min-height:360px}
+[data-lab="histogram"]{min-height:575px}
+@media (max-width:640px){
+  [data-lab="discovery"]{min-height:630px}
+  [data-lab="normal"]{min-height:700px}
+  [data-lab="z"]{min-height:705px}
+  [data-lab="binomial"]{min-height:675px}
+  [data-lab="regression"]{min-height:775px}
+  [data-lab="ci"]{min-height:690px}
+  [data-lab="ttest"]{min-height:750px}
+  [data-lab="bayes"]{min-height:795px}
+  [data-lab="entropy"]{min-height:520px}
+  [data-lab="histogram"]{min-height:640px}
+}

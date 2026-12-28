@@ -1,4 +1,5 @@
 import fs from "node:fs/promises";
+import vm from "node:vm";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import render, { SITE_URL } from "./lib/render.mjs";
@@ -76,6 +77,28 @@ async function main(){
     courses.push(mod.default);
   }
   const totalLessons = courses.reduce((s,c)=>s+(c.modules||[]).reduce((s2,m)=>s2+(m.lessons||[]).length,0),0);
+
+  // F7.06: tabla del glosario generada en build (antes se inyectaba en DOMContentLoaded → CLS)
+  await (async () => {
+    const symSrc = await fs.readFile(path.join(ROOT,"assets","js","symbols.js"),"utf8");
+    const ctx = { window:{}, document:{ readyState:"complete", querySelector:()=>null, addEventListener(){}, createElement:()=>({style:{},addEventListener(){}}), createTextNode:()=>({}), body:{appendChild(){}}, createTreeWalker:()=>({}) }, setTimeout(){}, NodeFilter:{SHOW_TEXT:4} };
+    vm.runInNewContext(symSrc, ctx);
+    const dict = ctx.window.Symbols.dict;
+    const esc = (s)=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+    const cell = "padding:8px;border-bottom:1px solid var(--line)";
+    let rows = "";
+    for (const sym in dict) {
+      const info = dict[sym];
+      rows += `<tr><td style='${cell};font-size:1.4rem;color:var(--accent)'>${esc(sym)}</td><td style='${cell}'>${esc(info.name.es)}</td><td style='${cell};font-family:var(--mono);color:var(--accent);font-size:.85rem'>${esc(info.latex)}</td><td style='${cell};color:var(--muted)'>${esc(info.desc.es)}</td></tr>`;
+    }
+    const table = `<div class="table-wrap"><table style="width:100%;border-collapse:collapse"><thead><tr><th style="text-align:left;${cell}">Símbolo</th><th style="text-align:left;${cell}">Nombre</th><th style="text-align:left;${cell}">LaTeX</th><th style="text-align:left;${cell}">Descripción</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+    const gp = path.join(SITE,"es","glosario","index.html");
+    let gt = await fs.readFile(gp,"utf8");
+    if (!gt.includes('<div id="glossary"></div>')) throw new Error("glosario: falta el marcador <div id=\"glossary\"></div>");
+    gt = gt.replace('<div id="glossary"></div>', `<div id="glossary">${table}</div>`);
+    await fs.writeFile(gp, gt, "utf8");
+    console.log("Glosario: " + Object.keys(dict).length + " símbolos generados en build");
+  })();
 
   for(const lang of langs){
     await writeFile(path.join(SITE,lang,"index.html"), render.indexPage({lang,base:"../",courses,totalLessons}));
