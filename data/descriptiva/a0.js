@@ -2017,12 +2017,12 @@ export default {
               "en": "Correct"
             },
             {
-              "es": "Falta un decimal (≈65,0 kg",
+              "es": "Falta un decimal (≈65,0 kg)",
               "en": "Missing a decimal (≈65.0 kg)"
             },
             {
-              "es": "Sobra un cero",
-              "en": "Extra zero"
+              "es": "Falta multiplicar por 10 (≈6.500 kg)",
+              "en": "Missing a factor of 10 (≈6,500 kg)"
             },
             {
               "es": "No se puede saber",

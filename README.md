@@ -33,9 +33,9 @@ y la teoría del casino, pero **aquí solo se apuesta conocimiento: las fichas n
 - **Español**, con traductor de Google bajo demanda para leerlo en cualquier idioma.
 - **Privado por diseño**: progreso en `localStorage`, sin cuenta y sin cookies propias. El traductor de Google solo se carga si el usuario lo pulsa y se rige por su política.
 - **Gamificación**: fichas, rachas, jackpots (recompensa variable), niveles casino, insignias, SRS (Leitner).
-- **SEO**: HTML estático prerenderizado, sitemap, schema JSON-LD (`Course`, `Quiz`, `FAQPage`), canonical absoluto.
-- **Accesible**: contraste, foco visible, `aria-live` en feedback, `prefers-reduced-motion` y paleta segura para daltonismo (auditoría WCAG 2.1 AA completa pendiente: `fieldset/legend`, skip link).
-- **CI/CD**: GitHub Actions valida el contenido y despliega a Pages en cada push a `main`.
+- **SEO**: HTML estático prerenderizado, sitemap, JSON-LD (`LearningResource`, `Course`, `WebSite`) y canonical absoluto.
+- **Accesible**: contraste AA en claro y oscuro, foco visible, `aria-live` en feedback, `prefers-reduced-motion`, skip link. Pendiente: prueba con lector de pantalla real y revisión humana.
+- **CI/CD**: GitHub Actions valida contenido, LaTeX (KaTeX), coherencia de ítems, calidad de ítems y accesibilidad estática; despliega a Pages en cada push a `main`.
 
 ---
 
@@ -86,20 +86,21 @@ y la teoría del casino, pero **aquí solo se apuesta conocimiento: las fichas n
 Requisitos: Node.js 20+.
 
 ```bash
-# 1. Validar el contenido (falla si hay errores)
-node scripts/validate.mjs
-
-# 2. Generar el sitio estático en _site/
-node scripts/generate.mjs
-
-# 3. Servir localmente
-npx serve _site
-# o: python -m http.server 8000 --directory _site
+npm ci                              # instala katex (validadores de LaTeX)
+npm run validate                    # node scripts/validate.mjs
+npm run content                     # validate-content --all
+npm run feedback                    # validate-feedback --strict
+npm run latex                       # lint-latex (KaTeX)
+npm run coherence                   # check-coherence
+npm run items                       # check-items
+npm run build                       # generate.mjs -> _site/
+node scripts/serve-site.mjs 4173    # sirve _site
+node scripts/serve-site.mjs 4173 --base=/aprende-estadistica-online-gratis-web/   # imita Pages
 ```
 
 Para preview con KaTeX local (opcional):
 ```bash
-npm i katex@0.16.9 --no-save
+npm ci
 mkdir -p vendor/katex
 cp -r node_modules/katex/dist/* vendor/katex/
 node scripts/generate.mjs
@@ -110,7 +111,7 @@ Sin `vendor/`, el engine cae automáticamente a CDN (perfecto para desarrollo).
 
 ## 📝 Contribuir contenido
 
-1. Edita los archivos en `data/` (un módulo por archivo, p. ej. `data/descriptiva/a3.js`).
+1. Edita el bundle `data/<curso>.js` (fuente publicada) o el módulo `data/<curso>/<mod>.js` y ejecuta `node scripts/split-bundle.mjs <curso>` (si editaste el módulo, antes `node scripts/sync-module.mjs <curso> <archivo> <MOD>`).
 2. Sigue las reglas de `CONTENT-GUIDE.md` (Definition of Done, tono, LaTeX, ejercicios).
 3. Ejecuta `node scripts/validate.mjs` (debe dar 0 errores).
 4. Abre PR; el workflow `validate.yml` bloquea contenido inválido.
@@ -121,7 +122,7 @@ Sin `vendor/`, el engine cae automáticamente a CDN (perfecto para desarrollo).
 - **Lección**: `A3-L1` (curso A, módulo 3, lección 1). Slug: `media-aritmetica`.
 - **Slugs**: minúsculas con guiones, sin acentos.
 - **LaTeX en JS**: duplica cada barra invertida (`\\frac`, `\\sum`).
-- **Ejercicios**: tipos `mcq`, `numeric` (con `tol`), `truefalse`, `order`. `xp: 10` por defecto.
+- **Ejercicios**: tipos `mcq`, `truefalse` (afirmación), `numeric` (con `tol`), `short` (con `answers`), `order` (soportado; 0 ítems). `xp: 10` por defecto. El banco actual tiene 3–5 por lección; el objetivo es ≥6 y ≥2 tipos.
 - **Texto**: los campos siguen siendo `{es, en}` en `data/`, pero solo se publica `es`; el inglés queda como legado. El contenido profundo se escribe en `content/es/`.
 
 ---
@@ -131,11 +132,11 @@ Sin `vendor/`, el engine cae automáticamente a CDN (perfecto para desarrollo).
 | Mecánica | Implementación |
 |---|---|
 | Fichas (chips) | +10 por acierto, multiplicador por racha (×1 → ×1.5 → ×2 → ×3) |
-| Jackpot | 5% de preguntas valen ×10 (recompensa variable, Skinner) |
-| Niveles | Novato → Aprendiz de Crupier → Contador de Cartas → Ballena Estadística |
+| Jackpot | ×10 con probabilidad del 5 % en los ítems marcados `jackpot` (hoy 1 ítem de repaso) |
+| Niveles | Novato → Aprendiz de Crupier → Contador de Cartas → Tiburón de Datos → Ballena Estadística → High Roller del Azar |
 | Rachas diarias | Aversión a la pérdida (no rompas la racha) |
-| Insignias | «Cerebro de Bayes», «Anti-p-hacking», «Matademartingalas» |
-| SRS | Cajas de Leitner (1/3/7/21 días) para repaso espaciado |
+| Insignias | 16 logros con referencia cultural (p. ej. «Elemental», «Sapere aude», «Ad astra», «Eppur si muove») |
+| SRS | Cajas de Leitner (1/3/7/21 días); fallo vence hoy; `/es/repaso/` con diario de errores y export/import del progreso |
 
 ---
 

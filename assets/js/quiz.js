@@ -4,11 +4,12 @@
   function renderMath(root){ if(window.katex && window.renderMathInElement){ try{ window.renderMathInElement(root,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false});}catch(e){} } }
   // Acepta coma o punto decimal y separador de miles español («3.200», «10 000», «12.345,6»)
   function checkNumeric(user,answer,tol=0.01){
-    let s=String(user).trim().replace(/\u00a0/g," ").replace(/\s+/g,"");
+    const s=String(user).trim().replace(/\u00a0/g," ").replace(/\s+/g,"");
     if(!s) return false;
-    if(/^-?\d{1,3}(\.\d{3})+(,\d+)?$/.test(s)) s=s.replace(/\./g,"").replace(",",".");   // 3.200 / 3.200,5
-    else if(/^-?\d+,\d+$/.test(s)) s=s.replace(",",".");                                // 0,125
-    const u=parseFloat(s); if(isNaN(u)) return false; return Math.abs(u-answer)<=tol;
+    const cands=[];
+    if(/^-?\d{1,3}(\.\d{3})+(,\d+)?$/.test(s)) cands.push(parseFloat(s.replace(/\./g,"").replace(",","."))); // miles: 3.200 / 3.200,5
+    cands.push(parseFloat(s.replace(",",".")));                                                                  // decimal: 0,125 o 0.125
+    return cands.some(u=>!isNaN(u) && Math.abs(u-answer)<=tol);
   }
   // normaliza texto libre: minúsculas, sin tildes, sin puntuación, espacios simples
   function norm(s){ return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim(); }

@@ -1020,8 +1020,8 @@ export default {
       },
       "formulas": [],
       "example": {
-        "es": "Dos gráficos de la misma subida del 5 %: uno con eje Y de 0 a 100 muestra una línea casi plana; otro de 0 a 10 muestra una subida dramática. Mismos datos.",
-        "en": "Two graphs of the same 5% rise: one with Y-axis 0 to 100 shows a nearly flat line; another 0 to 10 shows a dramatic rise. Same data."
+        "es": "Dos gráficos de la misma subida del 5 %: uno con eje Y de 0 a 110 muestra una línea casi plana; otro de 95 a 105 muestra una subida dramática. Mismos datos.",
+        "en": "Two charts of the same 5% rise: one with a Y axis from 0 to 110 shows an almost flat line; the other from 95 to 105 shows a dramatic rise. Same data."
       },
       "blueprint": [
         {
