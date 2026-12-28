@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Glosario de símbolos · Jackpot Estadístico</title>
 <meta name="description" content="Glosario interactivo de símbolos matemáticos y estadísticos.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffb703'/%3E%3Ctext x='32' y='47' font-size='42' text-anchor='middle' fill='%230b0d12'%3E%E2%99%A0%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../assets/css/main.css">
 <link rel="stylesheet" href="../../assets/css/lesson.css">
 <script>window.SITE_BASE="../../";window.SITE_LANG="es";</script>
@@ -28,7 +29,6 @@
 <script src="../../assets/js/quiz.js"></script>
 <script src="../../assets/js/diploma.js"></script>
 <script src="../../assets/js/symbols.js"></script>
-<script src="../../assets/js/casino-bg.js"></script>
 <script>
 document.addEventListener("DOMContentLoaded",()=>{
   const g=document.getElementById("glossary");
@@ -43,7 +43,7 @@ document.addEventListener("DOMContentLoaded",()=>{
   }
   html+="</tbody>";
   table.innerHTML=html;
-  g.appendChild(table);
+  const wrap=document.createElement("div"); wrap.className="table-wrap"; wrap.appendChild(table); g.appendChild(wrap);
 });
 </script>
 </body>
