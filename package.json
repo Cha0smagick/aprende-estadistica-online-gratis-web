@@ -1,0 +1,23 @@
+{
+  "name": "jackpot-estadistico",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Jackpot Estadístico — web estática en español para aprender estadística de cero a inferencial (4 cursos, 115 lecciones, 481 ejercicios).",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "content": "node scripts/validate-content.mjs --all",
+    "feedback": "node scripts/validate-feedback.mjs --strict",
+    "lint": "node scripts/lint-prose.mjs --strict && node scripts/lint-filler.mjs --strict",
+    "build": "node scripts/generate.mjs",
+    "serve": "node scripts/serve-site.mjs",
+    "test": "node scripts/check-links.mjs && node scripts/check-a11y.mjs"
+  },
+  "devDependencies": {
+    "katex": "0.16.9"
+  }
+}
