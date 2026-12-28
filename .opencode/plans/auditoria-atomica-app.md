@@ -79,6 +79,14 @@ Llevar `D:\13. PAGINAS WEB\Aprende-estadistica-online-gratis` de **47/100** a **
 4. ¿La estética Material 3 respeta la marca actual o se rediseña la identidad visual completa?
 5. ¿Se acepta un backend mínimo opcional (push, ranking, analítica sin cookies) o la regla «solo estático / sin tracking» es dura?
 
+### Decisiones del dueño (2026-12-28) — aprobadas
+
+1. **1A** — mantener «Jackpot Estadístico»; casino como capa de gamificación; bajar densidad visual de casino en pantallas de estudio; portada conserva el tono.
+2. **2A** — titular legal **Alejandro Quintero Ruiz** (nombre que ya figura en pies), proyecto «Jackpot Estadístico», alias técnico «Adeptus Vinictus II», país Colombia; correo de contacto: **pendiente de que lo facilite el dueño** → en F6.03/F6.04 usar `[correo]` hasta que lo dé.
+3. **3 — aplazada** — «no apps por el momento, pero tenlo en cuenta»: PWA/manifest/service-worker e «Instalar app» **no se hacen en este plan** (F8.06, F9.06-install, F9.05-notificación quedan como deuda anotada para un plan posterior). El diseño Material 3 (F8.01–F8.05, F8.07–F8.10) sí se hace.
+4. **4A** — evolución, no rediseño: Material 3 sobre tokens actuales (ámbar `#ffb703`/`#fb8500`, tinta oscura), superficies neutras; landing/casino en portada; lección/repaso/lab con apariencia de app.
+5. **5A** — 100 % estático y privado; sin backend, sin cuentas, sin terceros, sin push real; métricas locales + export.
+
 ---
 
 ## Pasos
