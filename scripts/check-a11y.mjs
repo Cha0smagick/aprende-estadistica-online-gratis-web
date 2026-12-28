@@ -76,9 +76,12 @@ console.log(`Páginas: ${pages.length} · incidencias: ${issues.length}`);
 for (const [k, n] of Object.entries(byKind).sort((a, b) => b[1] - a[1])) console.log(`  ${k}: ${n}`);
 for (const i of issues.slice(0, 15)) console.log(`  ${i.page} · ${i.kind} · ${i.detail}`);
 
+let browserFails = [];
 if (process.argv.includes("--browser")) {
   const { keyboardAudit } = await import("./lib/a11y-browser.mjs");
-  await keyboardAudit(Number(process.argv.find(a => a.startsWith("--limit="))?.slice(8) || 5));
+  browserFails = await keyboardAudit(Number(process.argv.find(a => a.startsWith("--limit="))?.slice(8) || 5), Number(process.argv.find(a => a.startsWith("--port="))?.slice(7) || 4178));
+  console.log(`\nNavegador: ${browserFails.length ? browserFails.length + " fallo(s)" : "ok"}`);
+  for (const f of browserFails.slice(0, 15)) console.log("  " + f);
 }
 
-process.exit(issues.length ? 1 : 0);
+process.exit(issues.length || browserFails.length ? 1 : 0);
