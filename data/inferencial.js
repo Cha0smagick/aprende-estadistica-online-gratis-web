@@ -2701,9 +2701,9 @@ export default {
               },
               "xp": 10,
               "answers": [
-                "s conocida",
                 "sigma conocida",
-                "desviacion conocida"
+                "σ conocida",
+                "desviacion poblacional conocida"
               ],
               "explain": {
                 "es": "Si respondiste «s desconocida», has invertido la condición. La z se usa cuando no hay que estimar la dispersión, por ejemplo en procesos calibrados. Cuando se estima, aparece una fuente adicional de incertidumbre y la distribución cambia a t. Ese requisito es el que separa el caso didáctico del análisis habitual."
@@ -2743,8 +2743,7 @@ export default {
               },
               "xp": 10,
               "answers": [
-                "cuantas se esta x barra de mu0",
-                "cuantas desviaciones estandar",
+                "cuantos errores estandar",
                 "distancia en errores estandar"
               ],
               "explain": {
@@ -3007,9 +3006,9 @@ export default {
               },
               "xp": 10,
               "answers": [
-                "s desconocida",
                 "sigma desconocida",
-                "desviacion desconocida"
+                "σ desconocida",
+                "desviacion poblacional desconocida"
               ],
               "explain": {
                 "es": "Si respondiste «s conocida», has descrito cuándo se usa z. La distinción no es formal: con muestras pequeñas, usar la distribución equivocada cambia el valor p de forma visible. La t existe precisamente para el caso en que la dispersión se estima."
@@ -4308,15 +4307,15 @@ export default {
               "id": "C6-L1-E3",
               "type": "truefalse",
               "prompt": {
-                "es": "La condicion E_i >= 5 debe cumplirse.",
-                "en": "Condition E_i >= 5 must hold."
+                "es": "La regla de Cochran exige que ninguna frecuencia esperada sea menor que 1 y que no más del 20 % sean menores que 5.",
+                "en": "Cochran's rule requires that no expected frequency is below 1 and that no more than 20% are below 5."
               },
               "answer": true,
               "hint": {
-                "es": "La aproximación chi-cuadrado exige frecuencias esperadas suficientes."
+                "es": "No exige que todas sean ≥ 5: mira la regla de Cochran."
               },
               "solution": {
-                "es": "Verdadero: la condición de que cada frecuencia esperada sea al menos 5 debe cumplirse para que la aproximación chi-cuadrado sea válida. Si falla, conviene agrupar categorías o usar una prueba exacta."
+                "es": "Verdadero: la regla de Cochran para la aproximación chi-cuadrado pide que ninguna esperada sea menor que 1 y que como mucho el 20 % sean menores que 5. Si se incumple, conviene agrupar categorías o usar una prueba exacta."
               },
               "xp": 10,
               "explain": {

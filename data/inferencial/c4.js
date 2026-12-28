@@ -200,9 +200,9 @@ export default {
           },
           "xp": 10,
           "answers": [
-            "s conocida",
             "sigma conocida",
-            "desviacion conocida"
+            "σ conocida",
+            "desviacion poblacional conocida"
           ],
           "explain": {
             "es": "Si respondiste «s desconocida», has invertido la condición. La z se usa cuando no hay que estimar la dispersión, por ejemplo en procesos calibrados. Cuando se estima, aparece una fuente adicional de incertidumbre y la distribución cambia a t. Ese requisito es el que separa el caso didáctico del análisis habitual."
@@ -242,8 +242,7 @@ export default {
           },
           "xp": 10,
           "answers": [
-            "cuantas se esta x barra de mu0",
-            "cuantas desviaciones estandar",
+            "cuantos errores estandar",
             "distancia en errores estandar"
           ],
           "explain": {
@@ -506,9 +505,9 @@ export default {
           },
           "xp": 10,
           "answers": [
-            "s desconocida",
             "sigma desconocida",
-            "desviacion desconocida"
+            "σ desconocida",
+            "desviacion poblacional desconocida"
           ],
           "explain": {
             "es": "Si respondiste «s conocida», has descrito cuándo se usa z. La distinción no es formal: con muestras pequeñas, usar la distribución equivocada cambia el valor p de forma visible. La t existe precisamente para el caso en que la dispersión se estima."

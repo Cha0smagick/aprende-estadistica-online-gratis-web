@@ -146,15 +146,15 @@ export default {
           "id": "C6-L1-E3",
           "type": "truefalse",
           "prompt": {
-            "es": "La condicion E_i >= 5 debe cumplirse.",
-            "en": "Condition E_i >= 5 must hold."
+            "es": "La regla de Cochran exige que ninguna frecuencia esperada sea menor que 1 y que no más del 20 % sean menores que 5.",
+            "en": "Cochran's rule requires that no expected frequency is below 1 and that no more than 20% are below 5."
           },
           "answer": true,
           "hint": {
-            "es": "La aproximación chi-cuadrado exige frecuencias esperadas suficientes."
+            "es": "No exige que todas sean ≥ 5: mira la regla de Cochran."
           },
           "solution": {
-            "es": "Verdadero: la condición de que cada frecuencia esperada sea al menos 5 debe cumplirse para que la aproximación chi-cuadrado sea válida. Si falla, conviene agrupar categorías o usar una prueba exacta."
+            "es": "Verdadero: la regla de Cochran para la aproximación chi-cuadrado pide que ninguna esperada sea menor que 1 y que como mucho el 20 % sean menores que 5. Si se incumple, conviene agrupar categorías o usar una prueba exacta."
           },
           "xp": 10,
           "explain": {
