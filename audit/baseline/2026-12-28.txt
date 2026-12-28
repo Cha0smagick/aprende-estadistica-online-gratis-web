@@ -1,0 +1,85 @@
+﻿# Línea base 2026-12-28 · commit 3b93349 · node v24.13.0
+
+### node scripts/validate.mjs  (EXIT 0)
+Validaci├│n: 0 errores, 0 avisos
+
+### node scripts/validate-content.mjs --all  (EXIT 0)
+
+=== Resumen por curso ===
+fundamentos    10/10 lecciones completas
+descriptiva    42/42 lecciones completas
+probabilidad   30/30 lecciones completas
+inferencial    33/33 lecciones completas
+
+Total: 115 completas ┬À 0 pendientes ┬À 0 con errores ┬À umbral 2500 palabras
+
+### node scripts/validate-feedback.mjs --strict  (EXIT 0)
+probabilidad       102          102           102             0          29
+inferencial        139          139           139             0          69
+
+Total 481 ejercicios
+Formato producci├│n (numeric/short/order/output): 241 (50.1%)
+Con explicaci├│n ÔëÑ40 palabras: 481 (100.0%)
+Con soluci├│n ÔëÑ60 caracteres: 481 (100.0%)
+Pistas que filtran la soluci├│n: 0
+
+### node scripts/audit-exercises.mjs  (EXIT 0)
+probabilidad    102            0             0              0
+inferencial     139            0             0              0
+
+TOTAL ejercicios: 481
+Sin explicaci├│n de error: 0 (0.0%)
+Soluci├│n <60 caracteres: 0 (0.0%)
+Pistas que filtran la soluci├│n: 0
+Formato "producci├│n" (numeric/order/short/output): 241 (50.1%)
+
+### node scripts/check-alignment.mjs  (EXIT 0)
+Lecciones: 115 ┬À desalineadas: 0
+
+### node scripts/lint-prose.mjs --strict  (EXIT 0)
+    2 ┬À content\es\A2-L3.md
+    2 ┬À content\es\B1-L1.md
+    2 ┬À content\es\B6-L1.md
+    2 ┬À content\es\B6-L4.md
+    2 ┬À content\es\B8-L5.md
+    2 ┬À content\es\B9-L2.md
+
+--strict: P0=0 ┬À P1=0 ┬À rayas/1000=0.30 ÔåÆ ok
+
+### node scripts/lint-filler.mjs --strict  (EXIT 0)
+    1 dup ┬À   4 frag ┬À 3101 palabras ┬À A5-L4.md
+    1 dup ┬À   2 frag ┬À 3708 palabras ┬À A3-L6.md
+    1 dup ┬À   2 frag ┬À 2953 palabras ┬À A4-L5.md
+    1 dup ┬À   1 frag ┬À 2738 palabras ┬À A6-L2.md
+
+Total de repeticiones: 76
+
+--strict: lecciones con relleno (>15 fragmentos)=0 ÔåÆ ok
+
+### node scripts/generate.mjs  (EXIT 0)
+Generated site in D:\13. PAGINAS WEB\Aprende-estadistica-online-gratis\_site
+
+### node scripts/check-a11y.mjs  (EXIT 0)
+P├íginas: 127 ┬À incidencias: 0
+
+### node scripts/check-links.mjs  (EXIT 0)
+HTML: 127 ┬À enlaces externos distintos: 125
+Enlaces internos: todos resuelven
+
+### node scripts/check-site.mjs  (EXIT 0)
+/es/estadistica-descriptiva/index.html ┬À skip-link:ok id="main":ok mastery-panel:ok exam-box:ok
+/es/estadistica-descriptiva/tendencia-central/media-aritmetica/index.html ┬À skip-link:ok id="main":ok assets/js/quiz.js:ok REVIEW_ITEMS:ok
+/es/repaso/index.html ┬À error-log:ok Errores recientes:ok
+/es/fundamentos-e-historia/historia-de-la-estadistica/origenes/index.html ┬À Or├¡genes:ok
+assets/js/quiz.js ┬À role:"radiogroup":ok aria-labelledby:ok
+repaso: A3-L5-E3, A3-L6-E2, A4-L1-E4, F1-L4-E1, F1-L5-E3
+
+### node audit/work/lint-latex.mjs es  (EXIT 0)
+
+TOTAL incidencias: 0 en D:\13. PAGINAS WEB\Aprende-estadistica-online-gratis\content\es
+
+### node audit/work/check-answers.mjs  (EXIT 0)
+numeric revisados: 62 ┬À sospechosos: 1
+
+A5-L2-E2  answer=-2  
+   solution: ...nos 2. El signo negativo indica que el valor est├í dos desviaciones por debajo de la media.
