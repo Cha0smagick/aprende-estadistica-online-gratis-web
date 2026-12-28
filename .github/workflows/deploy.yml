@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
       - run: npm ci --no-audit --no-fund
       - run: node scripts/validate.mjs
       - run: node scripts/validate-content.mjs --all
@@ -37,6 +37,7 @@ jobs:
       - run: node scripts/generate.mjs
       - run: node scripts/check-a11y.mjs
       - run: node scripts/check-links.mjs
+      - run: node scripts/check-ux.mjs --port=4180
 
   build:
     needs: validate

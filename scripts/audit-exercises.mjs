@@ -42,3 +42,5 @@ console.log(`Solución <60 caracteres: ${noSolution} (${(100 * noSolution / tota
 console.log(`Pistas que filtran la solución: ${leakyHints}`);
 const prod = (byType.numeric || 0) + (byType.order || 0) + (byType.short || 0) + (byType.output || 0);
 console.log(`Formato "producción" (numeric/order/short/output): ${prod} (${(100 * prod / total).toFixed(1)}%)`);
+// bloqueante: sin explicación, solución corta o pista que filtra no se publica
+if (noExplain || noSolution || leakyHints) process.exit(1);

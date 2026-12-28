@@ -13,6 +13,8 @@
   }
   // normaliza texto libre: minúsculas, sin tildes, sin puntuación, espacios simples
   function norm(s){ return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim(); }
+  // además ignora el artículo inicial: «media» = «la media», «0» = «el 0»
+  function normLoose(s){ return norm(s).replace(/^(el|la|los|las|un|una|unos|unas) /,"").trim(); }
 
   // Orden barajado y determinista de opciones por id del ejercicio: quita el sesgo de posición sin tocar los datos
   function optionOrder(id, n){
@@ -120,7 +122,7 @@
           if(q.type==="mcq") return ans===answerKey;
           if(q.type==="truefalse") return ans===q.answer;
           if(q.type==="numeric") return checkNumeric(ans,q.answer,q.tol||0.01);
-          if(q.type==="short"){ const list=[].concat(q.answers||q.answer||[]).map(norm); return list.includes(norm(ans)); }
+          if(q.type==="short"){ const src=[].concat(q.answers||q.answer||[]); return src.map(norm).includes(norm(ans)) || src.map(normLoose).includes(normLoose(ans)); }
           if(q.type==="order"){ if(!ans.every(n=>Number.isInteger(n)&&n>=1&&n<=q.choices.length)) return false; if(new Set(ans).size!==ans.length) return false; const order=ans.map((n,i)=>({n,i})).sort((a,b)=>a.n-b.n).map(x=>x.i); return JSON.stringify(order)===JSON.stringify(q.answer); }
           return false;
         }

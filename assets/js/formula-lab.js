@@ -115,9 +115,10 @@
       readout.innerHTML=`<span style="color:${PARAM_COLORS.p}">p=${p}</span> → Entropía H = <strong>${h.toFixed(3)}</strong> bits (máxima en p=0.5)`;
       chart.innerHTML=""; const bar=document.createElement("div"); bar.style.cssText="height:28px;background:var(--panel-2);border-radius:14px;overflow:hidden;margin:8px 0;position:relative";
       const fill=document.createElement("div"); fill.style.cssText=`height:100%;width:${h*100}%;background:linear-gradient(90deg,${PARAM_COLORS.p},var(--accent));border-radius:14px;transition:width .2s`;
-      const lbl=document.createElement("span"); lbl.style.cssText="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.85rem;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.5)";
+      // etiqueta fuera de la barra: encima del relleno el contraste cambiaba con p y fallaba en claro
+      const lbl=document.createElement("div"); lbl.style.cssText="font-weight:700;font-size:.85rem;color:var(--text);text-align:center;margin:2px 0 6px";
       lbl.textContent=h.toFixed(3)+" bits";
-      bar.appendChild(fill); bar.appendChild(lbl); chart.appendChild(bar);
+      bar.appendChild(fill); chart.appendChild(bar); chart.appendChild(lbl);
       if(window.katex && window.renderMathInElement) window.renderMathInElement(formula,{delimiters:[{left:"$$",right:"$$",display:true}],throwOnError:false});
     }
     container.appendChild(mkSlider("p","p (prob. éxito)", 0.01, 0.99, 0.01, p, v=>{p=v;redraw();grantXP();}));
