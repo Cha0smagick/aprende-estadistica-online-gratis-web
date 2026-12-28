@@ -34,6 +34,7 @@
   function renderMath(root){ if(window.katex && window.renderMathInElement){ try{ window.renderMathInElement(root,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false}); }catch(e){} } }
 
   function refreshChip(){
+    if(window.Progress && window.Progress.renderChip){ window.Progress.renderChip(); return; }
     const g=window.Progress.get();
     const c=document.getElementById("progress-chip");
     if(!c) return;
@@ -43,20 +44,25 @@
       <span class="chip">Lv<b>${g.level}</b> ${window.Game.levelName()}</span>`;
   }
 
-  // KaTeX loader with CDN fallback
+  // KaTeX loader with CDN fallback. Si nada carga, la lección se monta igual (sin fórmulas renderizadas).
   function ensureKatex(cb){
     if(window.katex && window.renderMathInElement){ cb(); return; }
+    let done=false; const finish=()=>{ if(done) return; done=true; cb(); };
+    setTimeout(finish, 2500);
+    const loadCdn=()=>{
+      const l=document.createElement("link"); l.rel="stylesheet"; l.href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"; document.head.appendChild(l);
+      const s=document.createElement("script"); s.src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js";
+      s.onload=()=>{ const a=document.createElement("script"); a.src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"; a.onload=finish; a.onerror=finish; document.head.appendChild(a); };
+      s.onerror=finish;
+      document.head.appendChild(s);
+    };
     const s=document.createElement("script");
     s.src = window.SITE_BASE+"vendor/katex/katex.min.js";
     s.onload=()=>{
-      const a=document.createElement("script"); a.src=window.SITE_BASE+"vendor/katex/contrib/auto-render.min.js"; a.onload=cb; a.onerror=()=>{ loadCdn(cb); }; document.head.appendChild(a);
+      const a=document.createElement("script"); a.src=window.SITE_BASE+"vendor/katex/contrib/auto-render.min.js"; a.onload=finish; a.onerror=loadCdn; document.head.appendChild(a);
     };
-    s.onerror=()=>loadCdn(cb);
+    s.onerror=loadCdn;
     document.head.appendChild(s);
-  }
-  function loadCdn(cb){
-    const l=document.createElement("link"); l.rel="stylesheet"; l.href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"; document.head.appendChild(l);
-    const s=document.createElement("script"); s.src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"; s.onload=()=>{ const a=document.createElement("script"); a.src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"; a.onload=cb; document.head.appendChild(a); }; document.head.appendChild(s);
   }
 
   function render(){
@@ -115,9 +121,18 @@
             }
           });
           if(window.Sound){ if(allOk) window.Sound.correct(); else window.Sound.wrong(); }
+          if(!allOk){
+            // al fallar un paso se muestra su solución (las soluciones no se ven hasta fallar o pedir pista)
+            document.querySelectorAll(".bp-step").forEach((st,i)=>{
+              if(st.querySelector(".bad,.wrong")){ const so=document.getElementById("sol-"+i); if(so) so.style.display="block"; }
+            });
+          }
         });
         btnH.addEventListener("click",()=>{
-          (L.blueprint||[]).forEach((s,i)=>{ const h=document.getElementById("hint-"+i); if(h) h.style.display="block"; });
+          (L.blueprint||[]).forEach((s,i)=>{
+            const h=document.getElementById("hint-"+i); if(h) h.style.display="block";
+            const so=document.getElementById("sol-"+i); if(so) so.style.display="block";
+          });
         });
       }
     }
@@ -170,7 +185,7 @@
     // el template emite <div class="next-lesson"><a class="next-title">; el enlace es el <a>, no el div
     const nextBox=document.querySelector(".next-lesson");
     const nextA=nextBox&&nextBox.querySelector(".next-title");
-    if(nextBox && nextA && NAV.next){ nextA.href=window.SITE_BASE+NAV.next.url; nextA.textContent=tt2(NAV.next.title); }
+    if(nextBox && nextA && NAV.next){ nextA.href=NAV.next.url; nextA.textContent=tt2(NAV.next.title); }
     else if(nextBox){ nextBox.style.display="none"; }
 
     refreshChip();
@@ -180,7 +195,8 @@
     setTimeout(()=>{ if(window.Symbols && window.Symbols.wrap) window.Symbols.wrap(document.body); },600);
   }
 
+  window.refreshChip = refreshChip;
+  if(!L) return; // portada y portadas de curso: sin lección; el chip lo pinta Progress.renderChip()
   // KaTeX load then render
   ensureKatex(()=>{ if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",render); else render(); });
-  window.refreshChip = refreshChip;
 })();

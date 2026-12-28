@@ -108,12 +108,16 @@
         btnCheck.addEventListener("click",()=>{
           if(btnCheck.disabled) return;
           const ans=collectAnswer();
+          // sin respuesta no hay intento: no debe contar como fallo de primer intento ni romper la racha
+          if(ans===null || ans===undefined || (typeof ans==="string" && ans.trim()==="")){
+            fb.classList.remove("hidden","ok","bad"); fb.textContent=window.t("answerFirst"); return;
+          }
           const ok=isCorrect(ans);
           const prevAttempt=window.Progress && window.Progress.attemptInfo ? window.Progress.attemptInfo(q.id) : null;
           const recovered=!!(ok && prevAttempt && prevAttempt.first===false);
           if(state[i].firstOk===null){
             state[i].firstOk=ok;
-            if(window.Progress && window.Progress.recordAttempt) window.Progress.recordAttempt(q.id, ok, true);
+            if(window.Progress && window.Progress.recordAttempt) window.Progress.recordAttempt(q.id, ok, !prevAttempt || !prevAttempt.tries);
             if(!ok && window.Progress && window.Progress.recordError) window.Progress.recordError(q.id);
           } else if(window.Progress && window.Progress.recordAttempt){
             window.Progress.recordAttempt(q.id, ok, false);
@@ -152,6 +156,7 @@
           const m=mastery();
           if(opts.onProgress) opts.onProgress(m.seen, m.total);
           if(m.seen===m.total && opts.onFinish) opts.onFinish(m);
+          if(window.refreshChip) window.refreshChip();
           renderMath(fb);
         });
         btnHint.addEventListener("click",()=>{

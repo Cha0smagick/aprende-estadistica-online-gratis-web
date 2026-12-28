@@ -1,6 +1,7 @@
 /* Interactive formula lab: sliders -> live KaTeX + chart update + clickable params + gamification. */
 (function(){
-  const PARAM_COLORS = {mu:"#ffb703", sigma:"#34d399", x:"#60a5fa", n:"#a78bfa", p:"#f472b6", slope:"#fb923c", intercept:"#facc15", noise:"#94a3b8", conf:"#38bdf8", d:"#f87171", sd:"#4ade80", prior:"#c084fc", sens:"#22d3ee", spec:"#fbbf24", mean:"#38bdf8"};
+  // Colores por parámetro como tokens CSS (main.css): cambian con el tema claro/oscuro y pasan contraste AA
+  const PARAM_COLORS = {mu:"var(--pc-mu)", sigma:"var(--pc-sigma)", x:"var(--pc-x)", n:"var(--pc-n)", p:"var(--pc-p)", slope:"var(--pc-slope)", intercept:"var(--pc-intercept)", noise:"var(--pc-noise)", conf:"var(--pc-conf)", d:"var(--pc-d)", sd:"var(--pc-sd)", prior:"var(--pc-prior)", sens:"var(--pc-sens)", spec:"var(--pc-spec)", mean:"var(--pc-mean)"};
 
   function mkSlider(key, label, min, max, step, val, onChange){
     const wrap=document.createElement("div"); wrap.className="lab-slider"; wrap.style.display="flex"; wrap.style.alignItems="center"; wrap.style.gap="8px"; wrap.style.margin="6px 0";
@@ -72,10 +73,10 @@
         const px=pad+(x-xmin)/(xmax-xmin)*(w-2*pad);
         const ns=document.createElementNS("http://www.w3.org/2000/svg","line");
         ns.setAttribute("x1",px); ns.setAttribute("y1",pad); ns.setAttribute("x2",px); ns.setAttribute("y2",h-pad);
-        ns.setAttribute("stroke", PARAM_COLORS.x); ns.setAttribute("stroke-width","2"); ns.setAttribute("stroke-dasharray","4,3");
+        ns.style.stroke = PARAM_COLORS.x; ns.setAttribute("stroke-width","2"); ns.setAttribute("stroke-dasharray","4,3");
         svg.appendChild(ns);
         const c=document.createElementNS("http://www.w3.org/2000/svg","circle");
-        c.setAttribute("cx",px); c.setAttribute("cy",h-pad); c.setAttribute("r","5"); c.setAttribute("fill",PARAM_COLORS.x);
+        c.setAttribute("cx",px); c.setAttribute("cy",h-pad); c.setAttribute("r","5"); c.style.fill = PARAM_COLORS.x;
         svg.appendChild(c);
       }
       readout.innerHTML=`<span style="color:${PARAM_COLORS.x}">x=${x}</span>, <span style="color:${PARAM_COLORS.mu}">μ=${mu}</span>, <span style="color:${PARAM_COLORS.sigma}">σ=${sd}</span> → <strong style="color:${unusual?"var(--bad)":"var(--ok)"}">z = ${z.toFixed(2)}</strong> · ${unusual?"⚠️ valor inusual (|z|>2)":"✅ valor típico"}`;
@@ -181,7 +182,7 @@
     if(df<=30) return T_CRIT[df-4];
     if(df>=60) return 2.000;
     const lo=Math.floor(df/5)*5;
-    const anchors={30:2.042,35:2.030,40:2.021,45:2.014,50:2.009,55:2.004};
+    const anchors={30:2.042,35:2.030,40:2.021,45:2.014,50:2.009,55:2.004,60:2.000};
     return anchors[lo]+(anchors[lo+5]-anchors[lo])*(df-lo)/5;
   }
 
@@ -248,11 +249,12 @@
     const inp=document.createElement("input"); inp.type="number"; inp.style.padding="8px"; inp.style.marginRight="8px"; inp.style.background="var(--panel)"; inp.style.color="var(--text)"; inp.style.border="1px solid var(--line)"; inp.style.borderRadius="6px";
     const btn=document.createElement("button"); btn.className="btn btn-primary btn-sm"; btn.textContent="Comprobar";
     const fb=document.createElement("div"); fb.className="feedback hidden"; box.appendChild(inp); box.appendChild(btn); box.appendChild(fb);
+    let rewarded=false; // una sola recompensa por widget: sin esto se podía farmear XP repitiendo clic
     btn.addEventListener("click",()=>{
       const v=parseFloat(inp.value); const real=data.reduce((a,b)=>a+b,0)/data.length;
       fb.classList.remove("hidden","ok","bad");
-      if(Math.abs(v-real)<0.5){ fb.classList.add("ok"); fb.innerHTML=`¡Correcto! La media es ${real.toFixed(2)}. Fórmula: x̄ = (Σxᵢ)/n`; if(window.Game) window.Game.onCorrect({base:15,jackpot:false}); if(window.Game) window.Game.confetti(); }
-      else { fb.classList.add("bad"); fb.innerHTML=`No exactamente. La media real es ${real.toFixed(2)}. Fórmula: x̄ = (Σxᵢ)/n`; if(window.Game) window.Game.onWrong(); }
+      if(Math.abs(v-real)<0.5){ fb.classList.add("ok"); fb.innerHTML=`¡Correcto! La media es ${real.toFixed(2)}. Fórmula: x̄ = (Σxᵢ)/n`; if(!rewarded){ rewarded=true; if(window.Game) window.Game.onCorrect({base:15,jackpot:false}); if(window.Game) window.Game.confetti(); } if(window.refreshChip) window.refreshChip(); }
+      else { fb.classList.add("bad"); fb.innerHTML=`No exactamente. La media real es ${real.toFixed(2)}. Fórmula: x̄ = (Σxᵢ)/n`; if(window.Game) window.Game.onWrong(); if(window.refreshChip) window.refreshChip(); }
       if(window.katex && window.renderMathInElement) window.renderMathInElement(fb,{delimiters:[{left:"$",right:"$",display:false}]});
     });
     container.appendChild(box);
@@ -316,15 +318,18 @@
   function mountAll(){ document.querySelectorAll("[data-lab]").forEach(el=>{ if(window.FormulaLab && !el.dataset.mounted){ el.dataset.mounted="1"; window.FormulaLab.mount(el, el.getAttribute("data-lab")); } }); if(window.Symbols && window.Symbols.wrap) window.Symbols.wrap(document.body); }
   function ensureKatex(cb){
     if(window.katex && window.renderMathInElement){ cb(); return; }
+    let done=false; const finish=()=>{ if(done) return; done=true; cb(); };
+    setTimeout(finish, 2500); // si KaTeX no carga, el lab se monta igual (sin fórmulas)
+    const loadCdn=()=>{
+      const l=document.createElement("link"); l.rel="stylesheet"; l.href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"; document.head.appendChild(l);
+      const s=document.createElement("script"); s.src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js";
+      s.onload=()=>{ const a=document.createElement("script"); a.src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"; a.onload=finish; a.onerror=finish; document.head.appendChild(a); };
+      s.onerror=finish;
+      document.head.appendChild(s);
+    };
     const s=document.createElement("script"); s.src = window.SITE_BASE+"vendor/katex/katex.min.js";
-    s.onload=()=>{ const a=document.createElement("script"); a.src=window.SITE_BASE+"vendor/katex/contrib/auto-render.min.js"; a.onload=cb; a.onerror=()=>loadCdn(cb); document.head.appendChild(a); };
-    s.onerror=()=>loadCdn(cb); document.head.appendChild(s);
-  }
-  function loadCdn(cb){
-    const l=document.createElement("link"); l.rel="stylesheet"; l.href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"; document.head.appendChild(l);
-    const s=document.createElement("script"); s.src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js";
-    s.onload=()=>{ const a=document.createElement("script"); a.src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"; a.onload=cb; document.head.appendChild(a); };
-    document.head.appendChild(s);
+    s.onload=()=>{ const a=document.createElement("script"); a.src=window.SITE_BASE+"vendor/katex/contrib/auto-render.min.js"; a.onload=finish; a.onerror=loadCdn; document.head.appendChild(a); };
+    s.onerror=loadCdn; document.head.appendChild(s);
   }
   ensureKatex(()=>{ if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",()=>setTimeout(mountAll,100)); else setTimeout(mountAll,100); });
 })();

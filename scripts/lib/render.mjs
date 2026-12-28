@@ -28,7 +28,8 @@ const J=o=>JSON.stringify(o).replace(/</g,"\\u003c");
 function t(obj,lang){ if(obj==null) return ""; if(typeof obj==="string") return obj; return obj[lang]||obj.es||obj.en||""; }
 function basePrefix(base){ return base||""; }
 
-function head({lang,title,desc,canonical,jsonLd,base}){
+const FAVICON="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffb703'/%3E%3Ctext x='32' y='47' font-size='42' text-anchor='middle' fill='%230b0d12'%3E%E2%99%A0%3C/text%3E%3C/svg%3E";
+function head({lang,title,desc,canonical,jsonLd,base,totalLessons}){
   const b=base||"";
   return `<!doctype html>
 <html lang="${lang}">
@@ -37,6 +38,7 @@ function head({lang,title,desc,canonical,jsonLd,base}){
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
+<link rel="icon" href="${FAVICON}">
 <link rel="canonical" href="${esc(canonical)}">
 <meta property="og:url" content="${esc(canonical)}">
 <meta property="og:title" content="${esc(title)}">
@@ -45,7 +47,7 @@ function head({lang,title,desc,canonical,jsonLd,base}){
 <link rel="stylesheet" href="${b}assets/css/main.css">
 <link rel="stylesheet" href="${b}assets/css/lesson.css">
 <link rel="stylesheet" href="${b}vendor/katex/katex.min.css">
-<script>window.SITE_BASE="${b}";window.SITE_LANG="${lang}";</script>
+<script>window.SITE_BASE="${b}";window.SITE_LANG="${lang}";window.TOTAL_LESSONS=${Number(totalLessons)||0};</script>
 ${jsonLd?`<script type="application/ld+json">${jsonLd}</script>`:""}
 </head>`;
 }
@@ -65,7 +67,7 @@ function nav({lang,base,courseTitle}){
     <button id="translate-toggle" class="btn btn-ghost btn-sm" type="button" aria-expanded="false" aria-controls="google_translate_element">🌐 Traducir</button>
     <div id="google_translate_element" style="display:none"></div>
     <div id="progress-chip" class="progress-chip"></div>
-    <button id="sound-toggle" class="btn btn-ghost btn-sm" aria-label="Sound" type="button">🔊</button>
+    <button id="sound-toggle" class="btn btn-ghost btn-sm" aria-label="Sonido" type="button">🔊</button>
   </nav>
 </header>`;
 }
@@ -86,14 +88,13 @@ function footer({lang,base}){
 <script src="${b}assets/js/quiz.js"></script>
 <script src="${b}assets/js/diploma.js"></script>
 <script src="${b}assets/js/symbols.js"></script>
-<script src="${b}assets/js/casino-bg.js"></script>
 <script src="${b}assets/js/translate.js"></script>
 <script>
 (function(){function upd(){var b=document.getElementById("review-badge");if(!b||!window.Progress)return;var n=window.Progress.dueSrs().length;if(n>0){b.textContent=n;b.style.display="inline";}else b.style.display="none";}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",()=>setTimeout(upd,300));else setTimeout(upd,300);})();
 </script>`;
 }
 
-export function indexPage({lang,base,courses}){
+export function indexPage({lang,base,courses,totalLessons}){
   const b=base||"";
   const title = lang==="es"?"Jackpot Estadístico — Cursos":"Jackpot Statistical — Courses";
   const desc = lang==="es"?`${courses.length} cursos interactivos de estadística de cero a hero.`:`${courses.length} interactive statistics courses from zero to hero.`;
@@ -113,7 +114,7 @@ export function indexPage({lang,base,courses}){
   }
   const compact = courses.map(c=>({id:c.id, title:c.title, modules:c.modules.map(m=>({id:m.id,lessons:m.lessons.map(l=>l.id)}))}));
   const embed=J(compact);
-  return `${head({lang,title,desc,canonical:SITE_URL+"/"+lang+"/",jsonLd:J({"@context":"https://schema.org","@type":"WebSite","name":"Jackpot Estadístico","inLanguage":[lang]}),base:b})}
+  return `${head({lang,title,desc,canonical:SITE_URL+"/"+lang+"/",jsonLd:J({"@context":"https://schema.org","@type":"WebSite","name":"Jackpot Estadístico","inLanguage":[lang]}),base:b,totalLessons})}
 <body class="landing">
 ${nav({lang,base})}
 <main id="main">
@@ -130,8 +131,6 @@ ${nav({lang,base})}
 </main>
 ${footer({lang,base})}
 <script>window.COURSES_COMPACT=${embed};</script>
-<script src="${b}assets/js/lesson-engine.js"></script>
-<script src="${b}assets/js/diploma.js"></script>
 <script>
 (function(){
   if(!window.COURSES_COMPACT) return;
@@ -140,6 +139,7 @@ ${footer({lang,base})}
   const g=window.Progress.get();
   const done=allIds.filter(id=>!!g.completed[id]).length;
   const total=allIds.length;
+  if(total && done===total && window.Game) window.Game.unlock("biblioteca");
   const banner=document.getElementById("mega-banner");
   if(banner && done>0){
     banner.innerHTML="<div class='level-banner'>Progreso global: "+done+"/"+total+" lecciones ("+Math.round(done/total*100)+"%)</div><div class='progress-bar'><div class='progress-fill' style='width:"+Math.round(done/total*100)+"%'></div></div>";
@@ -155,7 +155,7 @@ ${footer({lang,base})}
 </body></html>`;
 }
 
-export function coursePage({lang,base,course}){
+export function coursePage({lang,base,course,totalLessons}){
   const b=base||"";
   const title = `${t(course.title,lang)} — Jackpot Estadístico`;
   const desc = t(course.description,lang);
@@ -169,7 +169,7 @@ export function coursePage({lang,base,course}){
     const moduleTitle=rawTitle.startsWith(m.id) ? rawTitle.slice(m.id.length).replace(/^\s*[—–-]\s*/,"") : rawTitle;
     for(const ls of m.lessons){
       const u=`${b}${lang}/${course.slug}/${m.slug}/${ls.slug}/`;
-      lessons+=`<li><a href="${u}">${esc(t(ls.title,lang))}</a> <span class="muted">· ${ls.minutes} min</span></li>`;
+      lessons+=`<li data-lesson="${ls.id}"><a href="${u}">${esc(t(ls.title,lang))}</a> <span class="muted">· ${ls.minutes} min</span></li>`;
     }
     modulesHtml+=`<section class="block" id="${m.id}">
       <h2>${esc(m.id)} · ${esc(moduleTitle)}</h2>
@@ -178,7 +178,7 @@ export function coursePage({lang,base,course}){
     </section>`;
   }
   const embedCourse=J(course);
-  return `${head({lang,title,desc,canonical:SITE_URL+"/"+lang+"/"+course.slug+"/",jsonLd,base:b})}
+  return `${head({lang,title,desc,canonical:SITE_URL+"/"+lang+"/"+course.slug+"/",jsonLd,base:b,totalLessons})}
 <body>
 ${nav({lang,base,courseTitle:t(course.title,lang)})}
 <main id="main" class="container" style="padding-top:24px">
@@ -200,7 +200,6 @@ ${nav({lang,base,courseTitle:t(course.title,lang)})}
 </main>
 ${footer({lang,base:b})}
 <script>window.COURSE_DATA=${embedCourse};</script>
-<script src="${b}assets/js/lesson-engine.js"></script>
 <script src="${b}assets/js/exam.js"></script>
 <script>
 (function(){
@@ -213,10 +212,14 @@ ${footer({lang,base:b})}
     const ids=[]; for(const m of window.COURSE_DATA.modules) for(const l of m.lessons) ids.push(l.id);
     const g=window.Progress.get();
     if(ids.length && ids.every(id=>!!g.completed[id])) window.Game.unlock("curso");
+    // CTA: la primera lección no completada es la acción primaria; el examen espera a completar el curso.
+    const doneAll=ids.length && ids.every(id=>!!g.completed[id]);
+    const nextA=[...document.querySelectorAll("li[data-lesson] a")].find(a=>{ const li=a.closest("li"); return li && !g.completed[li.dataset.lesson]; });
+    if(nextA){ nextA.classList.add("btn","btn-primary","btn-sm"); nextA.textContent="▶ "+(doneAll?"Repasar: ":"Continuar: ")+nextA.textContent; }
+    if(!doneAll){ const eb=document.querySelector("#exam-box .btn-primary"); if(eb){ eb.classList.remove("btn-primary"); eb.classList.add("btn-ghost"); } }
   }
 })();
 </script>
-<script src="${b}assets/js/diploma.js"></script>
 <script>
 (function(){
   if(!window.COURSE_DATA) return;
@@ -310,7 +313,7 @@ function mdDeep(src){
   return out.join("\n");
 }
 
-export function lessonPage({lang,base,lesson,course,module,navInfo,reviewItems,deepDive}){
+export function lessonPage({lang,base,lesson,course,module,navInfo,reviewItems,deepDive,totalLessons}){
   const b=base||"";
   const title = `${t(lesson.title,lang)} — ${t(course.title,lang)}`;
   const desc = t(lesson.hook,lang).replace(/<[^>]+>/g,"").slice(0,160);
@@ -323,7 +326,7 @@ export function lessonPage({lang,base,lesson,course,module,navInfo,reviewItems,d
   const embedCourse=J({id:course.id,title:course.title,slug:course.slug});
   const embedNav=J({prev,next,courseUrl: (navInfo&&navInfo.courseUrl)? navInfo.courseUrl : `${lang}/${course.slug}/`});
   const embedReview=J(reviewItems||[]);
-  return `${head({lang,title,desc,canonical:SITE_URL+"/"+lang+"/"+course.slug+"/"+module.slug+"/"+lesson.slug+"/",jsonLd,base:b})}
+  return `${head({lang,title,desc,canonical:SITE_URL+"/"+lang+"/"+course.slug+"/"+module.slug+"/"+lesson.slug+"/",jsonLd,base:b,totalLessons})}
 <body>
 ${nav({lang,base,courseTitle:t(course.title,lang)})}
 <main id="main" class="lesson-wrap">
@@ -376,8 +379,8 @@ ${nav({lang,base,courseTitle:t(course.title,lang)})}
       <div class="review-content"></div>
     </div>
     <div class="level-banner" id="complete-bar" style="display:flex;justify-content:space-between;align-items:center;gap:12px">
-      <span>${windowT(lang,"done")}</span>
-      <button id="btn-complete" class="btn btn-primary btn-sm">${windowT(lang,"done")}</button>
+      <span>${lang==="es"?"¿Terminaste esta lección?":"Finished this lesson?"}</span>
+      <button id="btn-complete" class="btn btn-primary btn-sm">${lang==="es"?"Marcar como completada":"Mark as complete"}</button>
     </div>
     ${next?`<div class="next-lesson">
       <span>${lang==="es"?"Siguiente:":"Next:"}</span>

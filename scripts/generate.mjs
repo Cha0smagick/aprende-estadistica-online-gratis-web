@@ -75,11 +75,12 @@ async function main(){
     const mod = await import(pathToFileURL(path.join(ROOT,"data",f)).href);
     courses.push(mod.default);
   }
+  const totalLessons = courses.reduce((s,c)=>s+(c.modules||[]).reduce((s2,m)=>s2+(m.lessons||[]).length,0),0);
 
   for(const lang of langs){
-    await writeFile(path.join(SITE,lang,"index.html"), render.indexPage({lang,base:"../",courses}));
+    await writeFile(path.join(SITE,lang,"index.html"), render.indexPage({lang,base:"../",courses,totalLessons}));
     for(const [ci,course] of courses.entries()){
-      await writeFile(path.join(SITE,lang,course.slug,"index.html"), render.coursePage({lang,base:"../../",course}));
+      await writeFile(path.join(SITE,lang,course.slug,"index.html"), render.coursePage({lang,base:"../../",course,totalLessons}));
       const flat=flatLessons(course);
       for(let i=0;i<flat.length;i++){
         const item=flat[i];
@@ -99,7 +100,7 @@ async function main(){
         const deepDive = await loadDeepDive(lang, lesson.id);
         const page = render.lessonPage({
           lang, base:b, lesson, course, module,
-          navInfo: navObj, reviewItems: review, deepDive
+          navInfo: navObj, reviewItems: review, deepDive, totalLessons
         });
         await writeFile(path.join(SITE,lang,course.slug,module.slug,lesson.slug,"index.html"), page);
       }
@@ -112,7 +113,7 @@ async function main(){
     for(const m of course.modules){
       for(const l of m.lessons){
         for(const q of (l.exercises||[])){
-          exIndex[q.id]={id:q.id,type:q.type,prompt:q.prompt,choices:q.choices,answer:q.answer,tol:q.tol,hint:q.hint,solution:q.solution,xp:q.xp||10,jackpot:!!q.jackpot,course:course.id,lesson:l.id};
+          exIndex[q.id]={id:q.id,type:q.type,prompt:q.prompt,choices:q.choices,answers:q.answers,answer:q.answer,tol:q.tol,hint:q.hint,solution:q.solution,explain:q.explain,xp:q.xp||10,jackpot:!!q.jackpot,course:course.id,lesson:l.id};
         }
       }
     }

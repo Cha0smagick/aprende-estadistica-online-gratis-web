@@ -3,26 +3,52 @@
   const KEY = "jackpot-progress-v1";
   const defaults = { xp:0, chips:0, streak:0, bestStreak:0, level:1,
     badges:[], srs:{}, completed:{}, diplomas:[], lastDay:null, answers:{} };
-  function load(){ try{ const r=localStorage.getItem(KEY); return r? Object.assign({},defaults,JSON.parse(r)): {...defaults}; }catch(e){ return {...defaults}; } }
+  // un localStorage con JSON válido pero forma inválida no debe romper la página: se sanea campo a campo
+  function load(){
+    const d=JSON.parse(JSON.stringify(defaults));
+    try{
+      const r=localStorage.getItem(KEY); if(!r) return d;
+      const p=JSON.parse(r); if(!p||typeof p!=="object"||Array.isArray(p)) return d;
+      ["xp","chips","streak","bestStreak","level"].forEach(k=>{ if(typeof p[k]==="number"&&isFinite(p[k])) d[k]=p[k]; });
+      ["badges","diplomas"].forEach(k=>{ if(Array.isArray(p[k])) d[k]=p[k]; });
+      ["srs","completed","answers","exams"].forEach(k=>{ if(p[k]&&typeof p[k]==="object"&&!Array.isArray(p[k])) d[k]=p[k]; });
+      if(typeof p.lastDay==="string"||p.lastDay===null) d.lastDay=p.lastDay;
+      if(Array.isArray(p.errors)) d.errors=p.errors;
+      if(p.project&&typeof p.project==="object") d.project=p.project;
+      return d;
+    }catch(e){ return d; }
+  }
   function save(s){ try{ localStorage.setItem(KEY, JSON.stringify(s)); }catch(e){} }
   const S = load();
   // fecha YYYY-MM-DD en calendario LOCAL (mezclar con toISOString() desplazaba un dia por zona horaria)
   function localDate(d){ return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); }
+  function renderChip(){
+    const c=document.getElementById("progress-chip"); if(!c) return;
+    const t=(k)=> (typeof window.t==="function" ? window.t(k) : k);
+    const lv=(window.Game && window.Game.levelName) ? window.Game.levelName() : S.level;
+    c.innerHTML=`<span class="chip">♠ <b>${S.chips}</b> ${t("chips")}</span>
+      <span class="chip">⚡ <b>${S.xp}</b> ${t("xp")}</span>
+      <span class="chip">🔥 <b>${S.streak}</b></span>
+      <span class="chip">Lv<b>${S.level}</b> ${lv}</span>`;
+  }
+  window.refreshChip = renderChip;
   window.Progress = {
     get:()=>S,
     save:()=>save(S),
+    renderChip,
     addXp(n){ S.xp+=n; this.recalcLevel(); save(S); },
     addChips(n){ S.chips+=n; save(S); },
     incStreak(){ const today=new Date().toDateString(); if(S.lastDay!==today){ S.streak=(S.lastDay===new Date(Date.now()-86400000).toDateString())? S.streak+1:1; S.lastDay=today; if(S.streak>S.bestStreak) S.bestStreak=S.streak; } save(S); },
     breakStreak(){ S.streak=0; S.lastDay=null; save(S); },
     recalcLevel(){ const thresholds=[0,100,260,500,900,1500,2400,3800,6000]; let L=1; for(let i=0;i<thresholds.length;i++){ if(S.xp>=thresholds[i]) L=i+1; } S.level=L; },
-    completeLesson(id){ S.completed[id]=Date.now(); save(S); },
+    completeLesson(id){ S.completed[id]=Date.now(); save(S);
+      if(window.Game && window.TOTAL_LESSONS && Object.keys(S.completed).length>=window.TOTAL_LESSONS) window.Game.unlock("biblioteca"); },
     isCompleted(id){ return !!S.completed[id]; },
     markSrs(id,days){ const d=new Date(); d.setDate(d.getDate()+(days||0)); S.srs[id]={due:localDate(d),days:days||0}; save(S); },
     srsInfo(id){ return S.srs[id]||null; },
     // primer intento vs intentos posteriores (fase 5, E4)
     recordAttempt(id,ok,first){ S.answers[id]=S.answers[id]||{first:null,last:null,tries:0};
-      const a=S.answers[id]; a.tries++; a.last=!!ok; if(first) a.first=!!ok; save(S); },
+      const a=S.answers[id]; a.tries++; a.last=!!ok; if(first && a.first===null) a.first=!!ok; save(S); },
     attemptInfo(id){ return S.answers[id]||null; },
     // diario de errores (fase 6, R4): últimos 50 fallos, sin duplicados
     recordError(id){ S.errors=S.errors||[]; S.errors=S.errors.filter(e=>e!==id); S.errors.unshift(id); S.errors=S.errors.slice(0,50); save(S); },
@@ -58,6 +84,6 @@
     b.style.display=n?"inline":"none";
     b.setAttribute("aria-label", n+(document.documentElement.lang==="en"?" reviews due today":" repasos pendientes hoy"));
   }
-  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",updateReviewBadge);
-  else updateReviewBadge();
+  if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",()=>{ renderChip(); updateReviewBadge(); });
+  else { renderChip(); updateReviewBadge(); }
 })();
