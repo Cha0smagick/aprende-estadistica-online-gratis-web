@@ -43,8 +43,8 @@ export default {
         }
       ],
       "example": {
-        "es": "Datos: 1,2,3,4,100. Rango = 99 (engañosa por el outlier). Q1=2, Q3=4, IQR=2. Límites: 2-3 = -1 y 4+3=7. El 100 es outlier.",
-        "en": "Data: 1,2,3,4,100. Range = 99 (misleading due to outlier). Q1=2, Q3=4, IQR=2. Fences: 2-3=-1 and 4+3=7. 100 is an outlier."
+        "es": "Datos: 1,2,3,4,100 (mitades excluyentes): rango = 99; Q1 = 1,5, Q3 = 52, IQR = 50,5. Con Tukey (límites −74,25 y 127,75) el 100 no se marca con solo cinco datos; con 1..9 y 100, Q1 = 3, Q3 = 8, IQR = 5 y límite superior 15,5: el 100 sí es atípico.",
+        "en": "Data: 1,2,3,4,100 (exclusive halves): range = 99; Q1 = 1.5, Q3 = 52, IQR = 50.5. With Tukey (limits −74.25 and 127.75) the 100 is not flagged with only five points; with 1..9 and 100, Q1 = 3, Q3 = 8, IQR = 5 and upper limit 15.5: the 100 is an outlier."
       },
       "blueprint": [
         {

@@ -534,8 +534,8 @@ export default {
                   "en": "1/5"
                 },
                 {
-                  "es": "12,5 %",
-                  "en": "12.5%"
+                  "es": "1,25 %",
+                  "en": "1.25%"
                 }
               ],
               "answer": 1,
@@ -543,7 +543,7 @@ export default {
                 "es": "Piensa en una fracción cuyo denominador sea una potencia de dos."
               },
               "solution": {
-                "es": "0,125 equivale a 1/8, porque 1 dividido entre 8 da 0,125. También equivale al 12,5 %, que es la misma cantidad expresada como porcentaje."
+                "es": "0,125 equivale a 1/8, porque 1 dividido entre 8 da 0,125. El 1,25 % de la última opción es 0,0125, diez veces menor."
               },
               "explain": {
                 "es": "Si elegiste 1/4, has duplicado el valor: 1/4 es 0,25. La confusión es frecuente porque 0,125 parece cercano a 0,25, pero basta dividir para comprobar que 1/8 es la mitad de 1/4. Conocer las equivalencias básicas entre fracciones y decimales ahorra cálculos y errores."
@@ -731,8 +731,8 @@ export default {
                   "en": "0.54 × 10⁷"
                 },
                 {
-                  "es": "5,4 × 10",
-                  "en": "5.4 × 10"
+                  "es": "0,54 × 10⁴",
+                  "en": "0.54 × 10⁴"
                 }
               ],
               "answer": 1,
@@ -976,7 +976,7 @@ export default {
                 "en": "Round 3.14159 to 3 decimals."
               },
               "answer": 3.142,
-              "tol": 0.001,
+              "tol": 0.0001,
               "hint": {
                 "es": "Mira la cuarta cifra decimal para decidir."
               },
@@ -996,7 +996,7 @@ export default {
                 "en": "Round 7.849 to 1 decimal."
               },
               "answer": 7.8,
-              "tol": 0.05,
+              "tol": 0.001,
               "hint": {
                 "es": "La segunda cifra decimal es menor que cinco."
               },
@@ -1072,7 +1072,7 @@ export default {
                 "en": "Round 12.345 to 2 decimals."
               },
               "answer": 12.35,
-              "tol": 0.005,
+              "tol": 0.0001,
               "hint": {
                 "es": "La tercera cifra decimal decide."
               },
@@ -2076,7 +2076,7 @@ export default {
                 "es": "Redondea ambos factores y multiplica."
               },
               "solution": {
-                "es": "199 por 51 se aproxima a 200 por 50, que da 10 000. La estimación es algo mayor que el valor real, porque ambos factores se redondearon al alza, pero sirve para comprobar el orden de magnitud."
+                "es": "199 por 51 se aproxima a 200 por 50, que da 10 000. La estimación es algo menor que el valor real (10 149): 199 subió a 200 (+0,5 %) pero 51 bajó a 50 (−2 %), y la bajada pesa más. Sirve para comprobar el orden de magnitud, no como resultado exacto."
               },
               "explain": {
                 "es": "Si calculaste 10 000 y te parece exacto, recuerda que es una estimación. Redondear 199 a 200 y 51 a 50 introduce un error pequeño que conviene declarar cuando el resultado se usa para decidir. La estimación sirve para detectar errores de coma en el cálculo exacto, no para sustituirlo."
@@ -4025,12 +4025,12 @@ export default {
                 "en": "Sturges for n=100: k ≈ (1+3.322·log10(100))."
               },
               "answer": 7.644,
-              "tol": 0.1,
+              "tol": 0.5,
               "hint": {
                 "es": "Sustituye n por 100 y calcula el logaritmo decimal."
               },
               "solution": {
-                "es": "El logaritmo decimal de 100 es 2, así que 1 más 3,322 por 2 da 7,644. La regla de Sturges sugiere unos ocho intervalos para cien observaciones."
+                "es": "El logaritmo decimal de 100 es 2, así que 1 más 3,322 por 2 da 7,644. La regla de Sturges sugiere unos ocho intervalos para cien observaciones. El número de intervalos es entero: 7,644 se redondea a 8, así que se aceptan tanto 7,644 como 8."
               },
               "explain": {
                 "es": "Si obtuviste 4,644, olvidaste el término inicial. Si obtuviste un número muy distinto, usaste logaritmo natural en lugar de decimal. La regla es una orientación, no una obligación: el número de intervalos se ajusta después según la forma de los datos."
@@ -6704,8 +6704,8 @@ export default {
             }
           ],
           "example": {
-            "es": "Datos: 1,2,3,4,100. Rango = 99 (engañosa por el outlier). Q1=2, Q3=4, IQR=2. Límites: 2-3 = -1 y 4+3=7. El 100 es outlier.",
-            "en": "Data: 1,2,3,4,100. Range = 99 (misleading due to outlier). Q1=2, Q3=4, IQR=2. Fences: 2-3=-1 and 4+3=7. 100 is an outlier."
+            "es": "Datos: 1,2,3,4,100 (mitades excluyentes): rango = 99; Q1 = 1,5, Q3 = 52, IQR = 50,5. Con Tukey (límites −74,25 y 127,75) el 100 no se marca con solo cinco datos; con 1..9 y 100, Q1 = 3, Q3 = 8, IQR = 5 y límite superior 15,5: el 100 sí es atípico.",
+            "en": "Data: 1,2,3,4,100 (exclusive halves): range = 99; Q1 = 1.5, Q3 = 52, IQR = 50.5. With Tukey (limits −74.25 and 127.75) the 100 is not flagged with only five points; with 1..9 and 100, Q1 = 3, Q3 = 8, IQR = 5 and upper limit 15.5: the 100 is an outlier."
           },
           "blueprint": [
             {
@@ -7980,7 +7980,7 @@ export default {
             "en": "'You're at the 90th percentile' means you beat 90% of people. Percentiles are the basis of rankings."
           },
           "theory": {
-            "es": "**Cuartiles**: $Q_1$ (percentil 25), $Q_2$ = mediana (percentil 50), $Q_3$ (percentil 75).\n**Percentil $p$**: valor por debajo del cual está el $p$ % de los datos.\n\n**Boxplot (diagrama de caja)**: dibuja mínimo, $Q_1$, mediana, $Q_3$, máximo (y outliers como puntos). Resume la distribución en 5 números.",
+            "es": "**Cuartiles**: $Q_1$ (percentil 25), $Q_2$ = mediana (percentil 50), $Q_3$ (percentil 75).\n**Percentil $p$**: valor por debajo del cual está el $p$ % de los datos.\n\n**Boxplot (diagrama de caja)**: caja de $Q_1$ a $Q_3$ con línea en la mediana; los bigotes llegan hasta el último valor dentro de los límites de Tukey ($Q_1-1{,}5\\,IQR$, $Q_3+1{,}5\\,IQR$) y los valores fuera se dibujan como puntos. Resume la distribución en 5 números más los atípicos.",
             "en": "**Quartiles**: $Q_1$ (25th percentile), $Q_2$ = median (50th), $Q_3$ (75th).\n**Percentile $p$**: value below which $p$% of data lies.\n\n**Boxplot (box-and-whisker)**: draws min, $Q_1$, median, $Q_3$, max (and outliers as points). Summarizes distribution in 5 numbers."
           },
           "formulas": [
@@ -7993,7 +7993,7 @@ export default {
             }
           ],
           "example": {
-            "es": "Alturas: Q1=165, mediana=170, Q3=175. Boxplot: caja de 165 a 175, línea en 170, bigotes hasta min/max.",
+            "es": "Alturas: Q1=165, mediana=170, Q3=175. Boxplot: caja de 165 a 175, línea en 170, bigotes hasta los valores no atípicos (aquí, mínimo y máximo: los límites de Tukey son 150 y 190).",
             "en": "Heights: Q1=165, median=170, Q3=175. Boxplot: box 165-175, line at 170, whiskers to min/max."
           },
           "blueprint": [
@@ -8488,9 +8488,9 @@ export default {
           },
           "formulas": [
             {
-              "latex": "$g_1 = \\frac{\\frac{1}{n}\\sum(x_i-\\bar x)^3}{s^3}$",
+              "latex": "$g_1 = \\frac{3(\\bar x - \\text{mediana})}{s}$",
               "name": {
-                "es": "Asimetría",
+                "es": "Asimetría (índice de Pearson)",
                 "en": "Skewness"
               }
             },

@@ -407,12 +407,12 @@ export default {
             "en": "Sturges for n=100: k ≈ (1+3.322·log10(100))."
           },
           "answer": 7.644,
-          "tol": 0.1,
+          "tol": 0.5,
           "hint": {
             "es": "Sustituye n por 100 y calcula el logaritmo decimal."
           },
           "solution": {
-            "es": "El logaritmo decimal de 100 es 2, así que 1 más 3,322 por 2 da 7,644. La regla de Sturges sugiere unos ocho intervalos para cien observaciones."
+            "es": "El logaritmo decimal de 100 es 2, así que 1 más 3,322 por 2 da 7,644. La regla de Sturges sugiere unos ocho intervalos para cien observaciones. El número de intervalos es entero: 7,644 se redondea a 8, así que se aceptan tanto 7,644 como 8."
           },
           "explain": {
             "es": "Si obtuviste 4,644, olvidaste el término inicial. Si obtuviste un número muy distinto, usaste logaritmo natural en lugar de decimal. La regla es una orientación, no una obligación: el número de intervalos se ajusta después según la forma de los datos."

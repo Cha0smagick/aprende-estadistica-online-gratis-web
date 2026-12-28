@@ -512,8 +512,8 @@ export default {
               "en": "1/5"
             },
             {
-              "es": "12,5 %",
-              "en": "12.5%"
+              "es": "1,25 %",
+              "en": "1.25%"
             }
           ],
           "answer": 1,
@@ -521,7 +521,7 @@ export default {
             "es": "Piensa en una fracción cuyo denominador sea una potencia de dos."
           },
           "solution": {
-            "es": "0,125 equivale a 1/8, porque 1 dividido entre 8 da 0,125. También equivale al 12,5 %, que es la misma cantidad expresada como porcentaje."
+            "es": "0,125 equivale a 1/8, porque 1 dividido entre 8 da 0,125. El 1,25 % de la última opción es 0,0125, diez veces menor."
           },
           "explain": {
             "es": "Si elegiste 1/4, has duplicado el valor: 1/4 es 0,25. La confusión es frecuente porque 0,125 parece cercano a 0,25, pero basta dividir para comprobar que 1/8 es la mitad de 1/4. Conocer las equivalencias básicas entre fracciones y decimales ahorra cálculos y errores."
@@ -709,8 +709,8 @@ export default {
               "en": "0.54 × 10⁷"
             },
             {
-              "es": "5,4 × 10",
-              "en": "5.4 × 10"
+              "es": "0,54 × 10⁴",
+              "en": "0.54 × 10⁴"
             }
           ],
           "answer": 1,
@@ -954,7 +954,7 @@ export default {
             "en": "Round 3.14159 to 3 decimals."
           },
           "answer": 3.142,
-          "tol": 0.001,
+          "tol": 0.0001,
           "hint": {
             "es": "Mira la cuarta cifra decimal para decidir."
           },
@@ -974,7 +974,7 @@ export default {
             "en": "Round 7.849 to 1 decimal."
           },
           "answer": 7.8,
-          "tol": 0.05,
+          "tol": 0.001,
           "hint": {
             "es": "La segunda cifra decimal es menor que cinco."
           },
@@ -1050,7 +1050,7 @@ export default {
             "en": "Round 12.345 to 2 decimals."
           },
           "answer": 12.35,
-          "tol": 0.005,
+          "tol": 0.0001,
           "hint": {
             "es": "La tercera cifra decimal decide."
           },
@@ -2054,7 +2054,7 @@ export default {
             "es": "Redondea ambos factores y multiplica."
           },
           "solution": {
-            "es": "199 por 51 se aproxima a 200 por 50, que da 10 000. La estimación es algo mayor que el valor real, porque ambos factores se redondearon al alza, pero sirve para comprobar el orden de magnitud."
+            "es": "199 por 51 se aproxima a 200 por 50, que da 10 000. La estimación es algo menor que el valor real (10 149): 199 subió a 200 (+0,5 %) pero 51 bajó a 50 (−2 %), y la bajada pesa más. Sirve para comprobar el orden de magnitud, no como resultado exacto."
           },
           "explain": {
             "es": "Si calculaste 10 000 y te parece exacto, recuerda que es una estimación. Redondear 199 a 200 y 51 a 50 introduce un error pequeño que conviene declarar cuando el resultado se usa para decidir. La estimación sirve para detectar errores de coma en el cálculo exacto, no para sustituirlo."

@@ -992,7 +992,7 @@ export default {
             "es": "n para media: z=1,96, σ=10, E=2.",
             "en": "n for mean: z=1.96, σ=10, E=2."
           },
-          "answer": 2,
+          "answer": 0,
           "tol": 0.5,
           "hint": {
             "es": "Eleva al cuadrado el cociente entre z por sigma y el margen."
@@ -1003,8 +1003,8 @@ export default {
           "xp": 10,
           "choices": [
             {
-              "es": "97.04",
-              "en": "97.04"
+              "es": "97",
+              "en": "97"
             },
             {
               "es": "192.08",
@@ -1020,7 +1020,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 9,8, has dejado el cociente sin elevar. La fórmula del tamaño incluye un cuadrado porque la precisión crece con la raíz del tamaño: para reducir el margen a la mitad hace falta cuatro veces más muestra. Olvidar el cuadrado subestima el tamaño de forma sistemática."
+            "es": "Si respondiste 96,04, has dejado el número sin redondear: el tamaño de muestra se redondea siempre hacia arriba (97 personas). Si te quedaste en 9,8, has dejado el cociente sin elevar: la fórmula incluye un cuadrado porque la precisión crece con la raíz del tamaño."
           }
         },
         {
@@ -1030,7 +1030,7 @@ export default {
             "es": "n para proporción: z=1,96, p=0,5, E=0,05.",
             "en": "n for proportion: z=1.96, p=0.5, E=0.05."
           },
-          "answer": 2,
+          "answer": 0,
           "tol": 1,
           "hint": {
             "es": "Aplica la fórmula de proporción con p igual a medio."
@@ -1041,8 +1041,8 @@ export default {
           "xp": 10,
           "choices": [
             {
-              "es": "768.32",
-              "en": "768.32"
+              "es": "385",
+              "en": "385"
             },
             {
               "es": "383.16",
@@ -1058,7 +1058,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste 96, has usado la fórmula de la media. Para proporciones, la varianza se calcula con p por uno menos p, y su máximo está en 0,5. Ese caso conservador garantiza el tamaño suficiente para cualquier proporción real, a costa de encuestar algo más si el valor verdadero está en los extremos."
+            "es": "Si respondiste 384,16, has dejado el número sin redondear: se redondea hacia arriba a 385 personas. La fórmula de proporciones usa p(1−p), y su máximo está en p = 0,5: ese caso conservador garantiza el tamaño suficiente para cualquier proporción real, a costa de encuestar algo más si el valor verdadero está en los extremos."
           }
         },
         {

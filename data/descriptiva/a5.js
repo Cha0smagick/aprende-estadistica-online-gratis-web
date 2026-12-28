@@ -23,7 +23,7 @@ export default {
         "en": "'You're at the 90th percentile' means you beat 90% of people. Percentiles are the basis of rankings."
       },
       "theory": {
-        "es": "**Cuartiles**: $Q_1$ (percentil 25), $Q_2$ = mediana (percentil 50), $Q_3$ (percentil 75).\n**Percentil $p$**: valor por debajo del cual está el $p$ % de los datos.\n\n**Boxplot (diagrama de caja)**: dibuja mínimo, $Q_1$, mediana, $Q_3$, máximo (y outliers como puntos). Resume la distribución en 5 números.",
+        "es": "**Cuartiles**: $Q_1$ (percentil 25), $Q_2$ = mediana (percentil 50), $Q_3$ (percentil 75).\n**Percentil $p$**: valor por debajo del cual está el $p$ % de los datos.\n\n**Boxplot (diagrama de caja)**: caja de $Q_1$ a $Q_3$ con línea en la mediana; los bigotes llegan hasta el último valor dentro de los límites de Tukey ($Q_1-1{,}5\\,IQR$, $Q_3+1{,}5\\,IQR$) y los valores fuera se dibujan como puntos. Resume la distribución en 5 números más los atípicos.",
         "en": "**Quartiles**: $Q_1$ (25th percentile), $Q_2$ = median (50th), $Q_3$ (75th).\n**Percentile $p$**: value below which $p$% of data lies.\n\n**Boxplot (box-and-whisker)**: draws min, $Q_1$, median, $Q_3$, max (and outliers as points). Summarizes distribution in 5 numbers."
       },
       "formulas": [
@@ -36,7 +36,7 @@ export default {
         }
       ],
       "example": {
-        "es": "Alturas: Q1=165, mediana=170, Q3=175. Boxplot: caja de 165 a 175, línea en 170, bigotes hasta min/max.",
+        "es": "Alturas: Q1=165, mediana=170, Q3=175. Boxplot: caja de 165 a 175, línea en 170, bigotes hasta los valores no atípicos (aquí, mínimo y máximo: los límites de Tukey son 150 y 190).",
         "en": "Heights: Q1=165, median=170, Q3=175. Boxplot: box 165-175, line at 170, whiskers to min/max."
       },
       "blueprint": [
@@ -531,9 +531,9 @@ export default {
       },
       "formulas": [
         {
-          "latex": "$g_1 = \\frac{\\frac{1}{n}\\sum(x_i-\\bar x)^3}{s^3}$",
+          "latex": "$g_1 = \\frac{3(\\bar x - \\text{mediana})}{s}$",
           "name": {
-            "es": "Asimetría",
+            "es": "Asimetría (índice de Pearson)",
             "en": "Skewness"
           }
         },

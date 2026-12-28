@@ -253,15 +253,15 @@ export default {
           "id": "B8-L1-E4",
           "type": "mcq",
           "prompt": {
-            "es": "La house edge es la misma para todas las apuestas de la ruleta.",
-            "en": "House edge is the same for all roulette bets."
+            "es": "En la ruleta europea, las apuestas estándar (pleno, color, docena) tienen la misma ventaja de la casa: 1/37.",
+            "en": "In European roulette, standard bets (straight, color, dozen) have the same house edge: 1/37."
           },
           "answer": 0,
           "hint": {
-            "es": "Todas las apuestas se pagan con las mismas 37 casillas."
+            "es": "Compara la esperanza de un pleno (1/37 × 35 − 36/37) con la de un color (18/37 − 19/37)."
           },
           "solution": {
-            "es": "Verdadero: en la ruleta, la ventaja de la casa es prácticamente la misma en todas las apuestas, porque todas se calculan sobre el mismo conjunto de casillas. La excepción es la regla de «prisión» en algunas mesas europeas."
+            "es": "Verdadero: en la ruleta europea todas las apuestas estándar se calculan sobre las mismas 37 casillas y dejan la misma pérdida esperada, 1/37 (2,70 %) por euro apostado. Hay dos excepciones que conviene conocer: la apuesta de cinco números de la ruleta americana paga 6 a 1 y tiene 7,89 % de ventaja, y la regla «en prison» de algunas mesas europeas reduce la ventaja en las apuestas simples."
           },
           "xp": 10,
           "choices": [
@@ -275,7 +275,7 @@ export default {
             }
           ],
           "explain": {
-            "es": "Si respondiste «falso», conviene comparar una apuesta simple y una docena: los pagos cambian, pero la proporción entre lo que se paga y lo que se debería pagar se mantiene. Esa uniformidad es una propiedad matemática del juego, no una coincidencia."
+            "es": "Si respondiste «falso», probablemente pensabas en las excepciones: la apuesta de cinco números americana (0, 00, 1, 2, 3) y la regla «en prison». Para las apuestas estándar europeas (pleno, caballo, cuadro, línea, color, par/impar, docena, columna) los pagos compensan la probabilidad y la ventaja es la misma: 1/37."
           }
         },
         {
