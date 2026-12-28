@@ -319,7 +319,7 @@ export default {
         }
       ],
       "example": {
-        "es": "Probabilidad de que el punto sea 4 y se repita antes que 7: (3/36)/(3/36+6/36) = 3/9 = 1/3.",
+        "es": "Dado que el punto es 4, la probabilidad de repetirlo antes que 7 es (3/36)/(3/36+6/36)=3/9=1/3. La probabilidad conjunta de que el come-out marque 4 y luego se repita es (3/36)×(1/3)=1/36.",
         "en": "Probability point is 4 and repeats before 7: (3/36)/(3/36+6/36) = 3/9 = 1/3."
       },
       "blueprint": [
@@ -532,14 +532,14 @@ export default {
           "id": "B8-L2-E4",
           "type": "short",
           "prompt": {
-            "es": "La apuesta con menor house edge en craps:",
-            "en": "Bet with lowest house edge in craps:"
+            "es": "La apuesta de línea del craps que paga 1 a 1 y tiene un house edge de ≈1,41 % es:",
+            "en": "The craps line bet that pays 1:1 and has a house edge of ≈1.41% is:"
           },
           "hint": {
-            "es": "Es la apuesta básica, con margen de aproximadamente 1,4 %."
+            "es": "Es la apuesta básica a la que se suma un 1 en el come-out."
           },
           "solution": {
-            "es": "Entre las opciones, la línea de pase es la de menor ventaja de la casa, en torno al 1,4 %. Las apuestas de siete y las duras tienen márgenes mucho mayores."
+            "es": "Es la línea de pase (pass line): se paga 1 a 1 y su house edge es ≈1,41 %. Ojo con los matices: don't pass tiene 1,36 % (algo menor) y las apuestas de odds son justas (EV 0), pero solo pueden apostarse junto a una línea."
           },
           "xp": 10,
           "answers": [
@@ -1275,8 +1275,8 @@ export default {
           "id": "B8-L5-E1",
           "type": "truefalse",
           "prompt": {
-            "es": "Todo juego de casino tiene EV negativo para el jugador.",
-            "en": "Every casino game has negative EV for the player."
+            "es": "En condiciones normales, los juegos de casino de banca tienen EV negativo para el jugador.",
+            "en": "Under normal conditions, house casino games have negative EV for the player."
           },
           "answer": true,
           "hint": {
