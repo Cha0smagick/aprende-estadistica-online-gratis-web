@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Repaso espaciado · Jackpot Estadístico</title>
 <meta name="description" content="Repaso espaciado de lo aprendido.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffb703'/%3E%3Ctext x='32' y='47' font-size='42' text-anchor='middle' fill='%230b0d12'%3E%E2%99%A0%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../assets/css/main.css">
 <link rel="stylesheet" href="../../assets/css/lesson.css">
 <script>window.SITE_BASE="../../";window.SITE_LANG="es";</script>
@@ -20,6 +21,16 @@
   <p class="lead">Las preguntas que debes repasar hoy según tu calendario de repetición espaciada (cajas de Leitner).</p>
   <div id="review-status" class="block"></div>
   <div id="error-log" class="block"></div>
+  <div class="block" id="progress-tools">
+    <h2>Tu progreso</h2>
+    <p class="muted">Se guarda solo en este navegador (localStorage). Exporta una copia si cambias de dispositivo o quieres respaldarlo.</p>
+    <div class="quiz-actions">
+      <button class="btn btn-ghost btn-sm" id="btn-export" type="button">Exportar progreso</button>
+      <label class="btn btn-ghost btn-sm" for="file-import">Importar progreso</label>
+      <input id="file-import" class="hidden" type="file" accept="application/json,.json">
+      <button class="btn btn-ghost btn-sm" id="btn-reset" type="button">Reiniciar progreso</button>
+    </div>
+  </div>
   <div id="review-quiz" class="block"></div>
 </main>
 <footer class="site-foot"><p>Jackpot Estadístico</p><p class="fineprint">Curso diseñado por el Prof. Alejandro Quintero Ruiz (<a href="https://www.linkedin.com/in/alejandroquinteroruiz/" target="_blank" rel="noopener">LinkedIn</a>).</p></footer>
@@ -30,10 +41,12 @@
 <script src="../../assets/js/quiz.js"></script>
 <script src="../../assets/js/diploma.js"></script>
 <script src="../../assets/js/symbols.js"></script>
-<script src="../../assets/js/casino-bg.js"></script>
 <script src="../../exercises-index.js"></script>
 <script>
 document.addEventListener("DOMContentLoaded",()=>{
+  const be=document.getElementById("btn-export"); if(be) be.addEventListener("click",()=>window.Progress.exportJSON());
+  const fi=document.getElementById("file-import"); if(fi) fi.addEventListener("change",e=>{ const f=e.target.files&&e.target.files[0]; if(f) window.Progress.importJSON(f); });
+  const br=document.getElementById("btn-reset"); if(br) br.addEventListener("click",()=>window.Progress.reset());
   const status=document.getElementById("review-status");
   const quiz=document.getElementById("review-quiz");
   const logBox=document.getElementById("error-log");
@@ -60,7 +73,7 @@ document.addEventListener("DOMContentLoaded",()=>{
     return;
   }
   status.innerHTML="<p class='score-line'>Tienes <strong>"+items.length+"</strong> pregunta(s) para repasar hoy.</p>";
-  window.Quiz.render(quiz, items);
+  window.Quiz.render(quiz, items, {onFinish(){ if(window.Game&&window.Game.unlock) window.Game.unlock("marmota"); }});
 });
 </script>
 </body>
