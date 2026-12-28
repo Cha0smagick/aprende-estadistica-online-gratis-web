@@ -35,6 +35,7 @@ jobs:
       - run: node scripts/generate.mjs
       - run: node scripts/check-a11y.mjs
       - run: node scripts/check-links.mjs
+      - run: node scripts/check-legal.mjs
       - name: UX (contraste AA + movil 360)
         run: |
           node scripts/check-ux.mjs --port=4180 > ux.log 2>&1 || { tail -n 30 ux.log | sed 's/^/::error::/'; exit 1; }

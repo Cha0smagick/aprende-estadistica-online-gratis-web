@@ -124,7 +124,7 @@ async function main(){
   const urls=["/"];
   for(const lang of langs){
     urls.push(`/${lang}/`);
-    for(const p of ["lab","glosario","repaso","proyecto","datos"]) urls.push(`/${lang}/${p}/`);
+    for(const p of ["lab","glosario","repaso","proyecto","datos","privacidad","aviso-legal"]) urls.push(`/${lang}/${p}/`);
     for(const course of courses){
       urls.push(`/${lang}/${course.slug}/`);
       for(const m of course.modules) for(const l of m.lessons) urls.push(`/${lang}/${course.slug}/${m.slug}/${l.slug}/`);
@@ -133,7 +133,7 @@ async function main(){
   await writeFile(path.join(SITE,"sitemap.xml"), render.sitemap(urls.map(u=>SITE_URL+u)));
 
   // copy static assets
-  for(const f of ["index.html","404.html","robots.txt",".nojekyll"]){
+  for(const f of ["index.html","404.html","robots.txt",".nojekyll","LICENSE","THIRD-PARTY-NOTICES.md"]){
     if(await exists(path.join(ROOT,f))) await copyFile(path.join(ROOT,f), path.join(SITE,f));
   }
   await copyDir(path.join(ROOT,"assets"), path.join(SITE,"assets"));

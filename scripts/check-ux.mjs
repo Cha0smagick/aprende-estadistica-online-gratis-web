@@ -12,7 +12,7 @@ const arg = (name, def) => { const a = process.argv.find((x) => x.startsWith("--
 const HTTP_PORT = Number(arg("port", 4180));
 const CDP_PORT = Number(arg("cdp", 9337));
 const base = `http://localhost:${HTTP_PORT}`;
-const pages = ["/", "/es/", "/es/estadistica-descriptiva/", "/es/estadistica-descriptiva/tendencia-central/media-aritmetica/", "/es/datos/", "/es/repaso/", "/es/lab/", "/es/glosario/", "/es/proyecto/"];
+const pages = ["/", "/es/", "/es/estadistica-descriptiva/", "/es/estadistica-descriptiva/tendencia-central/media-aritmetica/", "/es/datos/", "/es/repaso/", "/es/lab/", "/es/glosario/", "/es/proyecto/", "/es/privacidad/"];
 
 function findChrome() {
   const c = [process.env.CHROME_PATH, "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe", "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe", "C:\\Program Files\\Microsoft\\Edge\\Application\\msedge.exe",

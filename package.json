@@ -16,6 +16,7 @@
     "coherence": "node scripts/check-coherence.mjs",
     "boilerplate": "node scripts/lint-boilerplate.mjs",
     "items": "node scripts/check-items.mjs",
+    "legal": "node scripts/check-legal.mjs",
     "lint": "node scripts/lint-prose.mjs --strict && node scripts/lint-filler.mjs --strict",
     "build": "node scripts/generate.mjs",
     "serve": "node scripts/serve-site.mjs",

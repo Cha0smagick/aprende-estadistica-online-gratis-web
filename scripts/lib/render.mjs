@@ -44,6 +44,10 @@ function head({lang,title,desc,canonical,jsonLd,base,totalLessons}){
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:type" content="article">
+<meta property="og:image" content="${SITE_URL}/assets/img/og.png">
+<meta property="og:site_name" content="Jackpot Estadístico">
+<meta property="og:locale" content="es_CO">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="${b}assets/css/main.css">
 <link rel="stylesheet" href="${b}assets/css/lesson.css">
 <link rel="stylesheet" href="${b}vendor/katex/katex.min.css">
@@ -77,7 +81,7 @@ function footer({lang,base}){
   <p>Jackpot Estadístico — aprende estadística gratis. <a href="${b}es/">ES</a></p>
   <p class="fineprint">Curso diseñado por el Prof. Alejandro Quintero Ruiz · Ing. de Sistemas · Antropólogo · Estadístico
     (<a href="https://www.linkedin.com/in/alejandroquinteroruiz/" target="_blank" rel="noopener">LinkedIn</a>).</p>
-  <p class="fineprint">Juego responsable: aquí solo se apuesta conocimiento. Las fichas no valen dinero.</p>
+  <p class="fineprint">Juego responsable: aquí solo se apuesta conocimiento. Las fichas no valen dinero. · <a href="${b}es/privacidad/">Privacidad</a> · <a href="${b}es/aviso-legal/">Aviso legal</a></p>
 </footer>
 <script src="${b}assets/js/i18n.js"></script>
 <script src="${b}assets/js/progress.js"></script>
