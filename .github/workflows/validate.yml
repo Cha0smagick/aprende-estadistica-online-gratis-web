@@ -14,6 +14,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      # katex es dependencia de los validadores (lint-latex, check-coherence): instalar desde el lockfile
+      - run: npm ci --no-audit --no-fund
       - run: node scripts/validate.mjs
       # bloqueante desde 115/115 deep dives (2026-11-10)
       - run: node scripts/validate-content.mjs --all
